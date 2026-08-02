@@ -88,48 +88,80 @@ const loadingText = document.getElementById('loading-text');
 
 regenerateBtn.addEventListener('click', async () => {
   loadingOverlay.classList.remove('hidden');
+  document.getElementById('loading-spinner').style.display = 'block';
+  document.getElementById('progress-wrapper').classList.add('hidden');
+  document.getElementById('loading-title').textContent = "Sincronizzazione in corso";
+  
   signalsGrid.style.opacity = '0.3';
   regenerateBtn.disabled = true;
   
-  // Determina se siamo in locale (usa FastAPI) o online (usa Vercel Serverless Function)
   const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
   const endpoint = isLocal ? 'http://localhost:8000/api/regenerate' : '/api/regenerate';
   
-  if (isLocal) {
-    loadingText.textContent = "Scaricando e calcolando nuovi dati storici sul tuo Mac...";
-  } else {
-    loadingText.textContent = "Invio richiesta a GitHub per calcolare i dati...";
-  }
+  loadingText.textContent = isLocal 
+    ? "Scaricando e calcolando nuovi dati storici sul tuo Mac..." 
+    : "Invio richiesta a GitHub per calcolare i dati...";
   
   try {
-    const res = await fetch(endpoint, {
-      method: 'POST'
-    });
+    const res = await fetch(endpoint, { method: 'POST' });
     const result = await res.json();
     
     if (result.status === 'success') {
       if (isLocal) {
         loadingText.textContent = "Dati caricati! Aggiornamento dashboard...";
         await loadData();
+        closeOverlay();
       } else {
-        // Se online, l'azione GitHub richiede 1-2 minuti. Diciamo all'utente di aspettare e chiudiamo il popup.
-        alert(result.message);
+        startCloudProgress();
       }
     } else {
-      alert("Errore durante la rigenerazione:\n" + result.message);
+      alert("Errore durante la rigenerazione:\n" + (result.message || result.error));
+      closeOverlay();
     }
   } catch (err) {
     console.error(err);
-    if (isLocal) {
-      alert("Impossibile contattare il backend. Assicurati che il server Python sia in esecuzione (./start.sh).");
-    } else {
-      alert("Errore di rete. Riprova più tardi.");
-    }
-  } finally {
-    loadingOverlay.classList.add('hidden');
-    signalsGrid.style.opacity = '1';
-    regenerateBtn.disabled = false;
+    alert(isLocal ? "Impossibile contattare il backend (./start.sh)." : "Errore di rete. Riprova più tardi.");
+    closeOverlay();
   }
 });
+
+function closeOverlay() {
+  loadingOverlay.classList.add('hidden');
+  signalsGrid.style.opacity = '1';
+  regenerateBtn.disabled = false;
+}
+
+function startCloudProgress() {
+  document.getElementById('loading-spinner').style.display = 'none';
+  document.getElementById('loading-title').textContent = "Calcolo Cloud Avviato";
+  loadingText.textContent = "I server stanno elaborando 500 titoli...";
+  
+  const progressWrapper = document.getElementById('progress-wrapper');
+  const progressBar = document.getElementById('progress-bar');
+  progressWrapper.classList.remove('hidden');
+  progressBar.style.width = '0%';
+  
+  let progress = 0;
+  const totalSeconds = 120; // 2 minutes estimation for GitHub Actions + Vercel deploy
+  
+  const interval = setInterval(() => {
+    progress += 1;
+    const percentage = Math.min((progress / totalSeconds) * 100, 99);
+    progressBar.style.width = `${percentage}%`;
+    
+    if (progress === 30) loadingText.textContent = "Analisi Supertrend in corso...";
+    if (progress === 60) loadingText.textContent = "Generazione segnali e backtest...";
+    if (progress === 90) loadingText.textContent = "Salvando i dati e pubblicando...";
+    
+    if (progress >= totalSeconds) {
+      clearInterval(interval);
+      loadingText.textContent = "Completato! Ricaricando la dashboard...";
+      progressBar.style.width = `100%`;
+      setTimeout(() => {
+         window.location.reload(true);
+      }, 2000);
+    }
+  }, 1000);
+}
 
 loadData();

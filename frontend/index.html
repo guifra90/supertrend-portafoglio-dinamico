@@ -22,8 +22,12 @@
       
       <!-- Loading Overlay -->
       <div id="loading-overlay" class="loading-overlay hidden">
-        <div class="spinner"></div>
+        <div class="spinner" id="loading-spinner"></div>
+        <h2 id="loading-title" style="margin-bottom: 0.5rem;">Sincronizzazione in corso</h2>
         <p id="loading-text">Scaricando e calcolando nuovi dati storici...</p>
+        <div id="progress-wrapper" class="progress-container hidden">
+           <div id="progress-bar" class="progress-bar"></div>
+        </div>
       </div>
       
       <div class="stats-container">

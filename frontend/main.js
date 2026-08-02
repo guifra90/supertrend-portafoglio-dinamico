@@ -8,9 +8,6 @@ async function loadData() {
     // Support sia al vecchio formato (array) che al nuovo formato (oggetto con metrics e signals)
     if (data.signals) {
       allData = data.signals;
-      if (data.metrics && data.metrics.cagr !== undefined) {
-        document.getElementById('cagr-value').textContent = data.metrics.cagr + "%";
-      }
     } else {
       allData = data;
     }

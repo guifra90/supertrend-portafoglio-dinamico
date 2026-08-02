@@ -43,6 +43,7 @@ async def regenerate_strategy():
         
         # 3. Copia il file JSON aggiornato nella cartella public del frontend
         subprocess.run(["cp", "output/current_signals.json", "frontend/public/"])
+        subprocess.run(["cp", "output/performance_report.html", "frontend/public/"])
         
         return {"status": "success", "message": "Strategia rigenerata con successo e dati aggiornati!"}
         

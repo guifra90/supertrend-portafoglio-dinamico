@@ -49,6 +49,12 @@ header {
   gap: 1rem;
 }
 
+.header-buttons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
 h1 {
   font-size: 3rem;
   font-weight: 700;
@@ -61,21 +67,25 @@ h1 {
   -webkit-text-fill-color: transparent;
 }
 
-.regenerate-btn {
+.regenerate-btn, .stats-btn {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: linear-gradient(135deg, var(--accent), #6366f1);
-  color: white;
-  border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 30px;
   font-family: inherit;
   font-weight: 600;
   font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
   cursor: pointer;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
   transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.regenerate-btn {
+  background: linear-gradient(135deg, var(--accent), #6366f1);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
 }
 
 .regenerate-btn:hover {
@@ -83,7 +93,20 @@ h1 {
   box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
 }
 
-.regenerate-btn:active {
+.stats-btn {
+  background: var(--panel-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(5px);
+}
+
+.stats-btn:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-2px);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.regenerate-btn:active, .stats-btn:active {
   transform: translateY(0);
 }
 

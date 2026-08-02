@@ -37,81 +37,75 @@ def simulate_portfolio(data_dict, wishlist_tickers, initial_capital=100000.0, ma
             elif sig < 0:
                 events.append({'Date': date, 'Ticker': ticker, 'Type': 'SELL', 'Price': row['Open']})
                 
-    # Ordiniamo gli eventi cronologicamente
+    # Creazione della timeline continua (tutte le date disponibili nei dati)
+    all_dates = pd.DatetimeIndex([])
+    for df in data_dict.values():
+        all_dates = all_dates.union(df.index)
+    all_dates = all_dates.sort_values().unique()
+
+    # Ordiniamo gli eventi cronologicamente e raggruppiamo per data
     events_df = pd.DataFrame(events)
-    if events_df.empty:
-        print("Nessun evento generato sulla wishlist.")
-        return None, None
-        
-    events_df.sort_values(by='Date', inplace=True)
+    has_events = not events_df.empty
     
     # Stato del portafoglio
     capital = initial_capital
-    positions = {} # {ticker: {'shares': float, 'buy_price': float, 'allocated_capital': float}}
+    positions = {} # {ticker: {'shares': float, 'buy_price': float, 'last_known_price': float}}
     portfolio_history = []
     
-    for date, group in events_df.groupby('Date'):
-        # Prima gestiamo tutte le vendite di questo giorno (per liberare capitale e slot)
-        sells = group[group['Type'] == 'SELL']
-        for _, sell_event in sells.iterrows():
-            ticker = sell_event['Ticker']
-            sell_price = sell_event['Price']
+    for date in all_dates:
+        # Se ci sono eventi in questa data, processiamoli
+        if has_events:
+            daily_events = events_df[events_df['Date'] == date]
             
-            if ticker in positions:
-                shares = positions[ticker]['shares']
-                revenue = shares * sell_price
-                capital += revenue
-                del positions[ticker]
-                
-        # Poi gestiamo gli acquisti
-        buys = group[group['Type'] == 'BUY']
-        for _, buy_event in buys.iterrows():
-            ticker = buy_event['Ticker']
-            buy_price = buy_event['Price']
-            
-            # Se non abbiamo già il titolo e abbiamo slot liberi
-            if ticker not in positions and len(positions) < max_positions:
-                # Calcoliamo quanto allocare (5% del capitale disponibile/corrente)
-                # NOTA: qui si può intendere 5% del "capitale totale (inclusivo del controvalore dei titoli a mercato)"
-                # oppure 5% dell'equity corrente calcolata mark-to-market. 
-                # Per semplicità algoritmica computazionale, usiamo una stima rapida:
-                # Equity corrente = Capitale Liquido + Somma(allocated_capital) -> approccio base
-                # Per calcolare il VERO mark-to-market servirebbe il prezzo close di ieri per tutti i titoli aperti.
-                # Simuliamo un 5% sul balance al netto, o sull'equity iniziale per un calcolo rapido.
-                # Per fare le cose per bene, stimiamo l'equity sui prezzi passati:
-                current_equity = capital
-                for pos_ticker, pos_data in positions.items():
-                    # stima del valore usando l'ultimo open price (approssimazione)
-                    # Ideally we look up data_dict[pos_ticker].loc[date]['Open'] ma qui è costoso, 
-                    # usiamo buy_price come placeholder di valore per ora.
-                    # Approccio standard: l'allocation_pct è sull'equity totale (cash + controvalore)
-                    try:
-                        current_price_of_pos = data_dict[pos_ticker].loc[date]['Open']
-                    except:
-                        current_price_of_pos = pos_data['buy_price']
-                    current_equity += pos_data['shares'] * current_price_of_pos
+            if not daily_events.empty:
+                # 1. Gestiamo le vendite (per liberare capitale)
+                sells = daily_events[daily_events['Type'] == 'SELL']
+                for _, sell_event in sells.iterrows():
+                    ticker = sell_event['Ticker']
+                    sell_price = sell_event['Price']
                     
-                allocation = current_equity * allocation_pct
-                
-                # Se abbiamo abbastanza capitale liquido per questa allocazione
-                if capital >= allocation and buy_price > 0:
-                    shares = allocation / buy_price
-                    positions[ticker] = {
-                        'shares': shares,
-                        'buy_price': buy_price,
-                        'allocated_capital': allocation
-                    }
-                    capital -= allocation
+                    if ticker in positions:
+                        shares = positions[ticker]['shares']
+                        revenue = shares * sell_price
+                        capital += revenue
+                        del positions[ticker]
+                        
+                # 2. Gestiamo gli acquisti
+                buys = daily_events[daily_events['Type'] == 'BUY']
+                for _, buy_event in buys.iterrows():
+                    ticker = buy_event['Ticker']
+                    buy_price = buy_event['Price']
                     
-        # Registriamo lo storico dell'equity a fine giornata (usando le Close)
+                    if ticker not in positions and len(positions) < max_positions:
+                        # Stima del capitale totale corrente (mark-to-market)
+                        current_equity = capital
+                        for pos_ticker, pos_data in positions.items():
+                            try:
+                                current_price = data_dict[pos_ticker].loc[date]['Open']
+                            except KeyError:
+                                current_price = pos_data['last_known_price']
+                            current_equity += pos_data['shares'] * current_price
+                            
+                        allocation = current_equity * allocation_pct
+                        
+                        if capital >= allocation and buy_price > 0:
+                            shares = allocation / buy_price
+                            positions[ticker] = {
+                                'shares': shares,
+                                'buy_price': buy_price,
+                                'last_known_price': buy_price
+                            }
+                            capital -= allocation
+                            
+        # Fine della giornata/settimana: MTM (Mark-to-Market)
         end_of_day_equity = capital
         for pos_ticker, pos_data in positions.items():
             try:
-                # Close price del giorno per il mark to market
                 close_price = data_dict[pos_ticker].loc[date]['Close']
+                pos_data['last_known_price'] = close_price # Aggiorna il prezzo noto
                 end_of_day_equity += pos_data['shares'] * close_price
             except KeyError:
-                end_of_day_equity += pos_data['allocated_capital']
+                end_of_day_equity += pos_data['shares'] * pos_data['last_known_price']
                 
         portfolio_history.append({
             'Date': date,
@@ -121,6 +115,7 @@ def simulate_portfolio(data_dict, wishlist_tickers, initial_capital=100000.0, ma
         })
         
     history_df = pd.DataFrame(portfolio_history)
-    history_df.set_index('Date', inplace=True)
+    if not history_df.empty:
+        history_df.set_index('Date', inplace=True)
     
     return history_df, positions

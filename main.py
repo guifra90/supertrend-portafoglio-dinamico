@@ -39,13 +39,16 @@ def main():
     print("\nAvvio backtest sui singoli titoli per creazione Wishlist...")
     results = []
     for ticker, df in data_dict.items():
-        num_trades, gross_profit, gross_loss, profit_factor = backtest_single_stock(df)
+        num_trades, gross_profit, gross_loss, profit_factor, win_rate, avg_profit, avg_giveback = backtest_single_stock(df)
         results.append({
             'Ticker': ticker,
             'Num_Trades': num_trades,
             'Gross_Profit': gross_profit,
             'Gross_Loss': gross_loss,
-            'Profit_Factor': profit_factor
+            'Profit_Factor': profit_factor,
+            'Win_Rate': win_rate,
+            'Avg_Profit': avg_profit,
+            'Avg_Giveback': avg_giveback
         })
         
     results_df = pd.DataFrame(results)
@@ -172,12 +175,24 @@ def main():
             if pd.isna(price): price = 0
             if pd.isna(supertrend_val): supertrend_val = 0
             
+            # Estrazione delle metriche storiche per questo titolo dal dataframe della wishlist
+            ticker_stats = wishlist_df[wishlist_df['Ticker'] == ticker]
+            if not ticker_stats.empty:
+                w_rate = float(ticker_stats['Win_Rate'].iloc[0])
+                a_profit = float(ticker_stats['Avg_Profit'].iloc[0])
+                a_giveback = float(ticker_stats['Avg_Giveback'].iloc[0])
+            else:
+                w_rate, a_profit, a_giveback = 0.0, 0.0, 0.0
+            
             frontend_data.append({
                 'ticker': ticker,
                 'signal': signal,
                 'price': float(price),
                 'supertrend': float(supertrend_val),
-                'date': str(df.index[-1].date())
+                'date': str(df.index[-1].date()),
+                'win_rate': w_rate,
+                'avg_profit': a_profit,
+                'avg_giveback': a_giveback
             })
             
     # Prepara il payload esportato con anche le metriche

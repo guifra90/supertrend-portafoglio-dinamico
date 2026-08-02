@@ -8,23 +8,20 @@ def backtest_single_stock(df):
     - BUY: apertura della candela successiva al primo segnale verde (Direction passa a 1)
     - SELL: apertura della candela successiva al primo segnale rosso (Direction passa a -1)
     
-    Ritorna le metriche del backtest: number_of_trades, gross_profit, gross_loss, profit_factor
+    Ritorna le metriche del backtest: 
+    num_trades, gross_profit, gross_loss, profit_factor, win_rate, avg_profit, avg_giveback
     """
     if 'Direction' not in df.columns or len(df) < 2:
-        return 0, 0.0, 0.0, 0.0
+        return 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
         
     trades = []
+    givebacks = []
     in_position = False
     buy_price = 0.0
+    max_price = 0.0
     
     # Identifica i cambi di direzione (segnali)
-    # df['Direction'].shift(1) prende il valore della riga precedente
     signals = df['Direction'].diff()
-    # signals > 0 significa che si è passati da -1 a 1 (BUY)
-    # signals < 0 significa che si è passati da 1 a -1 (SELL)
-    
-    # Per gestire l'ingresso alla "candela successiva", shiftiamo i segnali in avanti di 1
-    # Così il segnale generato al giorno T sarà applicato all'apertura del giorno T+1
     trade_signals = signals.shift(1)
     
     for date, row in df.iterrows():
@@ -33,29 +30,43 @@ def backtest_single_stock(df):
         if pd.isna(signal):
             continue
             
-        # Segnale di BUY (passaggio da -1 a 1 significa differenza = 2, ma controlliamo solo > 0)
+        # Segnale di BUY
         if signal > 0 and not in_position:
             buy_price = row['Open']
+            max_price = row['High']
             in_position = True
             
-        # Segnale di SELL (passaggio da 1 a -1 significa differenza = -2, ma controlliamo < 0)
+        # Segnale di SELL
         elif signal < 0 and in_position:
             sell_price = row['Open']
-            # Calcoliamo il rendimento percentuale del trade
             trade_return = (sell_price - buy_price) / buy_price
             trades.append(trade_return)
+            
+            # Calcolo giveback solo per trade che sono andati in profitto
+            if max_price > buy_price:
+                giveback = (max_price - sell_price) / max_price
+                givebacks.append(giveback)
+                
             in_position = False
             
-    # Se a fine periodo abbiamo ancora una posizione aperta, la chiudiamo fittiziamente 
-    # all'ultimo prezzo di chiusura per valutarne la performance (opzionale, ma consigliato per i test storici)
+        # Aggiornamento picco massimo durante il trade
+        if in_position:
+            if row['High'] > max_price:
+                max_price = row['High']
+            
+    # Trade aperto a fine simulazione
     if in_position:
         sell_price = df.iloc[-1]['Close']
         trade_return = (sell_price - buy_price) / buy_price
         trades.append(trade_return)
+        # Anche qui diamo un'idea del giveback latente se in profitto
+        if max_price > buy_price:
+            giveback = (max_price - sell_price) / max_price
+            givebacks.append(giveback)
         
     num_trades = len(trades)
     if num_trades == 0:
-        return 0, 0.0, 0.0, 0.0
+        return 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
         
     trades_arr = np.array(trades)
     winning_trades = trades_arr[trades_arr > 0]
@@ -69,7 +80,12 @@ def backtest_single_stock(df):
     else:
         profit_factor = gross_profit / gross_loss
         
-    return num_trades, gross_profit, gross_loss, profit_factor
+    # Nuove Metriche Statistiche
+    win_rate = (len(winning_trades) / num_trades * 100) if num_trades > 0 else 0.0
+    avg_profit = (trades_arr.mean() * 100) if num_trades > 0 else 0.0
+    avg_giveback = -(np.mean(givebacks) * 100) if len(givebacks) > 0 else 0.0 # Valore negativo
+        
+    return num_trades, gross_profit, gross_loss, profit_factor, win_rate, avg_profit, avg_giveback
 
 def filter_wishlist(results_df, min_pf=3.0, min_trades=3):
     """

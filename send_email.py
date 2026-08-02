@@ -51,14 +51,20 @@ def send_email():
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Ticker</th>
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Prezzo Close</th>
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Supertrend</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Win Rate</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Profitto Medio</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Giveback</th>
           </tr>
         """
         for s in new_buys:
             html += f"""
             <tr>
               <td style="border: 1px solid #ddd; padding: 8px;"><b>{s.get('ticker')}</b></td>
-              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('price'):.2f}</td>
-              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('supertrend'):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('price', 0):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('supertrend', 0):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">{s.get('win_rate', 0):.0f}%</td>
+              <td style="border: 1px solid #ddd; padding: 8px; color: #10B981;">{'+' if s.get('avg_profit', 0) > 0 else ''}{s.get('avg_profit', 0):.1f}%</td>
+              <td style="border: 1px solid #ddd; padding: 8px; color: #EF4444;">{s.get('avg_giveback', 0):.1f}%</td>
             </tr>
             """
         html += "</table>"
@@ -71,14 +77,20 @@ def send_email():
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Ticker</th>
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Prezzo Close</th>
             <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Supertrend</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Win Rate</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Profitto Medio</th>
+            <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Giveback</th>
           </tr>
         """
         for s in new_sells:
             html += f"""
             <tr>
               <td style="border: 1px solid #ddd; padding: 8px;"><b>{s.get('ticker')}</b></td>
-              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('price'):.2f}</td>
-              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('supertrend'):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('price', 0):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">${s.get('supertrend', 0):.2f}</td>
+              <td style="border: 1px solid #ddd; padding: 8px;">{s.get('win_rate', 0):.0f}%</td>
+              <td style="border: 1px solid #ddd; padding: 8px; color: #10B981;">{'+' if s.get('avg_profit', 0) > 0 else ''}{s.get('avg_profit', 0):.1f}%</td>
+              <td style="border: 1px solid #ddd; padding: 8px; color: #EF4444;">{s.get('avg_giveback', 0):.1f}%</td>
             </tr>
             """
         html += "</table>"

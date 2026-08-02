@@ -8,14 +8,14 @@
             "ticker": "MSFT",
             "signal": "LONG",
             "price": 464.7200012207031,
-            "supertrend": 350.00885524244507,
+            "supertrend": 350.00885412974174,
             "date": "2026-07-27"
         },
         {
             "ticker": "FANG",
             "signal": "LONG",
             "price": 202.9499969482422,
-            "supertrend": 157.87401777997536,
+            "supertrend": 157.87401773946038,
             "date": "2026-07-27"
         },
         {
@@ -29,77 +29,77 @@
             "ticker": "JPM",
             "signal": "LONG",
             "price": 351.7900085449219,
-            "supertrend": 303.97873342007875,
+            "supertrend": 303.978734005839,
             "date": "2026-07-27"
         },
         {
             "ticker": "SYK",
             "signal": "SHORT",
             "price": 325.70001220703125,
-            "supertrend": 351.3141729899217,
+            "supertrend": 351.3141699651835,
             "date": "2026-07-27"
         },
         {
             "ticker": "V",
             "signal": "LONG",
             "price": 366.1300048828125,
-            "supertrend": 316.30952591039505,
+            "supertrend": 316.3095262642381,
             "date": "2026-07-27"
         },
         {
             "ticker": "WELL",
             "signal": "LONG",
             "price": 234.44000244140625,
-            "supertrend": 209.7098737958728,
+            "supertrend": 209.70987431021166,
             "date": "2026-07-27"
         },
         {
             "ticker": "HLT",
             "signal": "LONG",
             "price": 320.489990234375,
-            "supertrend": 298.9493845130571,
+            "supertrend": 298.9493844520507,
             "date": "2026-07-27"
         },
         {
             "ticker": "NVDA",
             "signal": "LONG",
             "price": 200.75,
-            "supertrend": 176.32644037149277,
+            "supertrend": 176.3264403556161,
             "date": "2026-07-27"
         },
         {
             "ticker": "AJG",
             "signal": "LONG",
             "price": 249.4199981689453,
-            "supertrend": 207.2926477593514,
+            "supertrend": 207.29264771682392,
             "date": "2026-07-27"
         },
         {
             "ticker": "AFL",
             "signal": "LONG",
             "price": 127.4800033569336,
-            "supertrend": 114.23232257580167,
+            "supertrend": 114.2323225844496,
             "date": "2026-07-27"
         },
         {
             "ticker": "MOS",
             "signal": "SHORT",
             "price": 22.1200008392334,
-            "supertrend": 27.826841595464174,
+            "supertrend": 27.82684164682206,
             "date": "2026-07-27"
         },
         {
             "ticker": "CMS",
             "signal": "LONG",
             "price": 71.98999786376953,
-            "supertrend": 69.96467283237621,
+            "supertrend": 69.96467312153884,
             "date": "2026-07-27"
         },
         {
             "ticker": "KLAC",
             "signal": "LONG",
             "price": 182.82000732421875,
-            "supertrend": 182.46643587432695,
+            "supertrend": 182.46643596238954,
             "date": "2026-07-27"
         },
         {
@@ -113,35 +113,35 @@
             "ticker": "AVGO",
             "signal": "LONG",
             "price": 389.2799987792969,
-            "supertrend": 333.82214860653187,
+            "supertrend": 333.82214871220924,
             "date": "2026-07-27"
         },
         {
             "ticker": "NDAQ",
             "signal": "SHORT",
-            "price": 94.19000244140624,
-            "supertrend": 96.17441829885335,
+            "price": 94.19000244140625,
+            "supertrend": 96.17441829294664,
             "date": "2026-07-27"
         },
         {
             "ticker": "EME",
             "signal": "LONG",
             "price": 797.4299926757812,
-            "supertrend": 743.0695661957556,
+            "supertrend": 743.0695664444247,
             "date": "2026-07-27"
         },
         {
             "ticker": "WRB",
             "signal": "LONG",
             "price": 72.54000091552734,
-            "supertrend": 64.10760381470341,
+            "supertrend": 64.10760419246509,
             "date": "2026-07-27"
         },
         {
             "ticker": "OXY",
             "signal": "SHORT",
             "price": 57.06999969482422,
-            "supertrend": 62.08903218891301,
+            "supertrend": 62.08903218886648,
             "date": "2026-07-27"
         },
         {
@@ -155,35 +155,35 @@
             "ticker": "D",
             "signal": "LONG",
             "price": 69.16999816894531,
-            "supertrend": 63.3189004151425,
+            "supertrend": 63.31890039701855,
             "date": "2026-07-27"
         },
         {
             "ticker": "META",
             "signal": "SHORT",
             "price": 556.7100219726562,
-            "supertrend": 696.5509488116372,
+            "supertrend": 696.5509493455208,
             "date": "2026-07-27"
         },
         {
             "ticker": "MU",
             "signal": "LONG",
             "price": 823.030029296875,
-            "supertrend": 725.0393655260143,
+            "supertrend": 725.0393647128074,
             "date": "2026-07-27"
         },
         {
             "ticker": "TFC",
             "signal": "LONG",
             "price": 51.84000015258789,
-            "supertrend": 44.66102001671696,
+            "supertrend": 44.66101989030048,
             "date": "2026-07-27"
         },
         {
             "ticker": "STX",
             "signal": "LONG",
             "price": 856.1300048828125,
-            "supertrend": 765.3036591785117,
+            "supertrend": 765.3036631895168,
             "date": "2026-07-27"
         },
         {
@@ -204,56 +204,56 @@
             "ticker": "GRMN",
             "signal": "LONG",
             "price": 293.7799987792969,
-            "supertrend": 214.7563119442418,
+            "supertrend": 214.7563118957022,
             "date": "2026-07-27"
         },
         {
             "ticker": "GL",
             "signal": "LONG",
             "price": 182.25,
-            "supertrend": 159.56365053749153,
+            "supertrend": 159.5636512422764,
             "date": "2026-07-27"
         },
         {
             "ticker": "CRH",
             "signal": "SHORT",
-            "price": 95.01000213623048,
-            "supertrend": 122.93112331726698,
+            "price": 95.01000213623047,
+            "supertrend": 122.93112325058834,
             "date": "2026-07-27"
         },
         {
             "ticker": "STT",
             "signal": "LONG",
-            "price": 184.16000366210935,
-            "supertrend": 158.34568278456018,
+            "price": 184.16000366210938,
+            "supertrend": 158.34568231982198,
             "date": "2026-07-27"
         },
         {
             "ticker": "INTU",
             "signal": "SHORT",
             "price": 316.07000732421875,
-            "supertrend": 397.36130407451526,
+            "supertrend": 397.36130499007254,
             "date": "2026-07-27"
         },
         {
             "ticker": "TRV",
             "signal": "LONG",
             "price": 374.3599853515625,
-            "supertrend": 327.25781724520044,
+            "supertrend": 327.25781739489724,
             "date": "2026-07-27"
         },
         {
             "ticker": "WSM",
             "signal": "LONG",
-            "price": 228.66000366210935,
-            "supertrend": 185.59408314041212,
+            "price": 228.66000366210938,
+            "supertrend": 185.59408228485125,
             "date": "2026-07-27"
         },
         {
             "ticker": "LRCX",
             "signal": "LONG",
             "price": 293.0199890136719,
-            "supertrend": 281.0313980990859,
+            "supertrend": 281.03139756531425,
             "date": "2026-07-27"
         },
         {
@@ -267,13 +267,13 @@
             "ticker": "BR",
             "signal": "SHORT",
             "price": 153.9499969482422,
-            "supertrend": 170.87446294349223,
+            "supertrend": 170.8744628850174,
             "date": "2026-07-27"
         },
         {
             "ticker": "FISV",
             "signal": "SHORT",
-            "price": 53.93999862670898,
+            "price": 53.939998626708984,
             "supertrend": 62.66859794776819,
             "date": "2026-07-27"
         },
@@ -281,49 +281,49 @@
             "ticker": "VRT",
             "signal": "NEW SELL",
             "price": 241.57000732421875,
-            "supertrend": 386.7416969414532,
+            "supertrend": 386.7416969351892,
             "date": "2026-07-27"
         },
         {
             "ticker": "AMAT",
             "signal": "LONG",
             "price": 507.6700134277344,
-            "supertrend": 465.3360001928586,
+            "supertrend": 465.33599941479827,
             "date": "2026-07-27"
         },
         {
             "ticker": "GWW",
             "signal": "LONG",
             "price": 1382.219970703125,
-            "supertrend": 1197.118556568219,
+            "supertrend": 1197.1185569627219,
             "date": "2026-07-27"
         },
         {
             "ticker": "FIX",
             "signal": "LONG",
             "price": 1729.68994140625,
-            "supertrend": 1545.0878197021552,
+            "supertrend": 1545.0878208112738,
             "date": "2026-07-27"
         },
         {
             "ticker": "ARES",
             "signal": "SHORT",
             "price": 128.08999633789062,
-            "supertrend": 140.05945236340023,
+            "supertrend": 140.05945260631606,
             "date": "2026-07-27"
         },
         {
             "ticker": "WDC",
             "signal": "SHORT",
             "price": 544.8400268554688,
-            "supertrend": 808.1937458173445,
+            "supertrend": 808.1937458206869,
             "date": "2026-07-27"
         },
         {
             "ticker": "TRGP",
             "signal": "LONG",
             "price": 270.3699951171875,
-            "supertrend": 233.55451982629867,
+            "supertrend": 233.5545198661336,
             "date": "2026-07-27"
         },
         {
@@ -336,8 +336,8 @@
         {
             "ticker": "OKE",
             "signal": "LONG",
-            "price": 90.80999755859376,
-            "supertrend": 76.54459948962348,
+            "price": 90.80999755859375,
+            "supertrend": 76.54459947964938,
             "date": "2026-07-27"
         },
         {
@@ -350,29 +350,29 @@
         {
             "ticker": "CPT",
             "signal": "LONG",
-            "price": 110.80999755859376,
-            "supertrend": 100.94519252970025,
+            "price": 110.80999755859375,
+            "supertrend": 100.94519280210103,
             "date": "2026-07-27"
         },
         {
             "ticker": "MAA",
             "signal": "LONG",
             "price": 132.33999633789062,
-            "supertrend": 120.52316690512131,
+            "supertrend": 120.52316688497203,
             "date": "2026-07-27"
         },
         {
             "ticker": "KKR",
             "signal": "SHORT",
             "price": 101.43000030517578,
-            "supertrend": 116.81887157128398,
+            "supertrend": 116.81887168587963,
             "date": "2026-07-27"
         },
         {
             "ticker": "ETR",
             "signal": "LONG",
-            "price": 107.62000274658205,
-            "supertrend": 100.42333936647495,
+            "price": 107.62000274658203,
+            "supertrend": 100.42333941277596,
             "date": "2026-07-27"
         },
         {
@@ -386,112 +386,112 @@
             "ticker": "FITB",
             "signal": "LONG",
             "price": 56.5,
-            "supertrend": 48.55089518052064,
+            "supertrend": 48.55089498885388,
             "date": "2026-07-27"
         },
         {
             "ticker": "TDG",
             "signal": "SHORT",
             "price": 1254.3800048828125,
-            "supertrend": 1376.027172532745,
+            "supertrend": 1376.027172532743,
             "date": "2026-07-27"
         },
         {
             "ticker": "HIG",
             "signal": "LONG",
             "price": 141.91000366210938,
-            "supertrend": 124.79185721580303,
+            "supertrend": 124.79187502740899,
             "date": "2026-07-27"
         },
         {
             "ticker": "KO",
             "signal": "LONG",
             "price": 87.58999633789062,
-            "supertrend": 75.20203935291242,
+            "supertrend": 75.20203912587236,
             "date": "2026-07-27"
         },
         {
             "ticker": "LLY",
             "signal": "LONG",
             "price": 1148.8399658203125,
-            "supertrend": 975.2976200069052,
+            "supertrend": 975.2976201518204,
             "date": "2026-07-27"
         },
         {
             "ticker": "ANET",
             "signal": "LONG",
-            "price": 180.3500061035156,
+            "price": 180.35000610351562,
             "supertrend": 126.1062597242885,
             "date": "2026-07-27"
         },
         {
             "ticker": "GS",
             "signal": "LONG",
-            "price": 1018.3800048828124,
-            "supertrend": 915.318270342191,
+            "price": 1018.3800048828125,
+            "supertrend": 915.3182706598789,
             "date": "2026-07-27"
         },
         {
             "ticker": "CRM",
             "signal": "SHORT",
-            "price": 184.0200042724609,
-            "supertrend": 208.54792726760593,
+            "price": 184.02000427246094,
+            "supertrend": 208.54792724588827,
             "date": "2026-07-27"
         },
         {
             "ticker": "JBL",
             "signal": "LONG",
             "price": 315.04998779296875,
-            "supertrend": 297.0319399777979,
+            "supertrend": 297.0319402835928,
             "date": "2026-07-27"
         },
         {
             "ticker": "TSN",
             "signal": "SHORT",
             "price": 57.959999084472656,
-            "supertrend": 66.64025058120261,
+            "supertrend": 66.6402505051531,
             "date": "2026-07-27"
         },
         {
             "ticker": "WMB",
             "signal": "LONG",
             "price": 71.54000091552734,
-            "supertrend": 66.58571766792573,
+            "supertrend": 66.58571700563596,
             "date": "2026-07-27"
         },
         {
             "ticker": "ON",
             "signal": "SHORT",
             "price": 81.61000061035156,
-            "supertrend": 125.60329177996621,
+            "supertrend": 125.6032917799662,
             "date": "2026-07-27"
         },
         {
             "ticker": "TT",
             "signal": "LONG",
-            "price": 454.9500122070313,
-            "supertrend": 405.7386687174354,
+            "price": 454.95001220703125,
+            "supertrend": 405.73866878046556,
             "date": "2026-07-27"
         },
         {
             "ticker": "COR",
             "signal": "SHORT",
             "price": 311.3399963378906,
-            "supertrend": 323.91449678055153,
+            "supertrend": 323.91449680015546,
             "date": "2026-07-27"
         },
         {
             "ticker": "MPC",
             "signal": "LONG",
             "price": 316.4700012207031,
-            "supertrend": 257.21652359013154,
+            "supertrend": 257.2165235977323,
             "date": "2026-07-27"
         },
         {
             "ticker": "DELL",
             "signal": "LONG",
             "price": 405.3699951171875,
-            "supertrend": 299.0973085227753,
+            "supertrend": 299.0973090369963,
             "date": "2026-07-27"
         },
         {
@@ -512,7 +512,7 @@
             "ticker": "AIZ",
             "signal": "LONG",
             "price": 279.19000244140625,
-            "supertrend": 248.2707367161616,
+            "supertrend": 248.2707367385676,
             "date": "2026-07-27"
         },
         {
@@ -526,21 +526,21 @@
             "ticker": "ROST",
             "signal": "LONG",
             "price": 251.07000732421875,
-            "supertrend": 206.70699226032758,
+            "supertrend": 206.7069921179459,
             "date": "2026-07-27"
         },
         {
             "ticker": "BX",
             "signal": "SHORT",
             "price": 127.75,
-            "supertrend": 139.67450909206707,
+            "supertrend": 139.6745077982528,
             "date": "2026-07-27"
         },
         {
             "ticker": "BRO",
             "signal": "LONG",
             "price": 70.4000015258789,
-            "supertrend": 57.02692312653526,
+            "supertrend": 57.026923255230386,
             "date": "2026-07-27"
         },
         {
@@ -554,49 +554,49 @@
             "ticker": "AMP",
             "signal": "LONG",
             "price": 545.8400268554688,
-            "supertrend": 459.0945069503092,
+            "supertrend": 459.0945072820936,
             "date": "2026-07-27"
         },
         {
             "ticker": "ERIE",
             "signal": "SHORT",
             "price": 242.0399932861328,
-            "supertrend": 266.575545500974,
+            "supertrend": 266.5755403546553,
             "date": "2026-07-27"
         },
         {
             "ticker": "COST",
             "signal": "SHORT",
-            "price": 951.8900146484376,
-            "supertrend": 1072.1875785289556,
+            "price": 951.8900146484375,
+            "supertrend": 1072.187576856151,
             "date": "2026-07-27"
         },
         {
             "ticker": "SMCI",
             "signal": "SHORT",
-            "price": 28.399999618530277,
-            "supertrend": 44.829698773647436,
+            "price": 28.399999618530273,
+            "supertrend": 44.82969877364744,
             "date": "2026-07-27"
         },
         {
             "ticker": "URI",
             "signal": "LONG",
             "price": 1079.260009765625,
-            "supertrend": 906.0622349769528,
+            "supertrend": 906.0622352435425,
             "date": "2026-07-27"
         },
         {
             "ticker": "WEC",
             "signal": "LONG",
-            "price": 109.41999816894533,
-            "supertrend": 104.25219257605283,
+            "price": 109.41999816894531,
+            "supertrend": 104.25219257483819,
             "date": "2026-07-27"
         },
         {
             "ticker": "PWR",
             "signal": "LONG",
             "price": 667.3599853515625,
-            "supertrend": 623.9571217008479,
+            "supertrend": 623.9571199762227,
             "date": "2026-07-27"
         },
         {
@@ -610,21 +610,21 @@
             "ticker": "CINF",
             "signal": "LONG",
             "price": 177.67999267578125,
-            "supertrend": 162.43356086465968,
+            "supertrend": 162.43356086205984,
             "date": "2026-07-27"
         },
         {
             "ticker": "CME",
             "signal": "SHORT",
             "price": 267.7900085449219,
-            "supertrend": 284.6972470058221,
+            "supertrend": 284.69724703911874,
             "date": "2026-07-27"
         },
         {
             "ticker": "CB",
             "signal": "LONG",
             "price": 350.67999267578125,
-            "supertrend": 308.56382217989926,
+            "supertrend": 308.5638221676346,
             "date": "2026-07-27"
         },
         {
@@ -638,62 +638,62 @@
             "ticker": "NUE",
             "signal": "LONG",
             "price": 257.2900085449219,
-            "supertrend": 212.38604119198322,
+            "supertrend": 212.3860411918464,
             "date": "2026-07-27"
         },
         {
             "ticker": "LIN",
             "signal": "LONG",
             "price": 478.3800048828125,
-            "supertrend": 461.65267301122185,
+            "supertrend": 461.65267334061934,
             "date": "2026-07-27"
         },
         {
             "ticker": "ABT",
             "signal": "LONG",
-            "price": 105.6999969482422,
-            "supertrend": 87.6770520863881,
+            "price": 105.69999694824219,
+            "supertrend": 87.67705204324028,
             "date": "2026-07-27"
         },
         {
             "ticker": "WFC",
             "signal": "SHORT",
             "price": 86.44999694824219,
-            "supertrend": 88.7390900166094,
+            "supertrend": 88.73909000882064,
             "date": "2026-07-27"
         },
         {
             "ticker": "CSCO",
             "signal": "LONG",
-            "price": 115.98999786376952,
-            "supertrend": 102.4276508760278,
+            "price": 115.98999786376953,
+            "supertrend": 102.42765087578368,
             "date": "2026-07-27"
         },
         {
             "ticker": "EVRG",
             "signal": "LONG",
             "price": 83.01000213623047,
-            "supertrend": 76.86675573219703,
+            "supertrend": 76.86675574881998,
             "date": "2026-07-27"
         },
         {
             "ticker": "HUBB",
             "signal": "LONG",
-            "price": 472.5499877929688,
-            "supertrend": 446.6861849864191,
+            "price": 472.54998779296875,
+            "supertrend": 446.68618483340987,
             "date": "2026-07-27"
         },
         {
             "ticker": "NTRS",
             "signal": "LONG",
             "price": 182.19000244140625,
-            "supertrend": 163.1653498144774,
+            "supertrend": 163.16534975614744,
             "date": "2026-07-27"
         },
         {
             "ticker": "GNRC",
             "signal": "SHORT",
-            "price": 197.1100006103516,
+            "price": 197.11000061035156,
             "supertrend": 280.20306677786687,
             "date": "2026-07-27"
         },
@@ -701,14 +701,14 @@
             "ticker": "MCK",
             "signal": "SHORT",
             "price": 856.1900024414062,
-            "supertrend": 895.806854392983,
+            "supertrend": 895.8068543850479,
             "date": "2026-07-27"
         },
         {
             "ticker": "CRL",
             "signal": "LONG",
-            "price": 232.50999450683597,
-            "supertrend": 171.36493036489486,
+            "price": 232.50999450683594,
+            "supertrend": 171.3649303648948,
             "date": "2026-07-27"
         },
         {
@@ -722,84 +722,84 @@
             "ticker": "NEM",
             "signal": "SHORT",
             "price": 93.70999908447266,
-            "supertrend": 121.25133977351146,
+            "supertrend": 121.25133978248957,
             "date": "2026-07-27"
         },
         {
             "ticker": "CASY",
             "signal": "LONG",
             "price": 871.0,
-            "supertrend": 741.7933740101703,
+            "supertrend": 741.793375792593,
             "date": "2026-07-27"
         },
         {
             "ticker": "TJX",
             "signal": "LONG",
             "price": 157.33999633789062,
-            "supertrend": 144.26535380378144,
+            "supertrend": 144.26535372917618,
             "date": "2026-07-27"
         },
         {
             "ticker": "TMO",
             "signal": "LONG",
             "price": 574.2999877929688,
-            "supertrend": 458.0965785808076,
+            "supertrend": 458.0965782228569,
             "date": "2026-07-27"
         },
         {
             "ticker": "TXT",
             "signal": "LONG",
             "price": 85.26000213623047,
-            "supertrend": 84.24955168335222,
+            "supertrend": 84.24955175987077,
             "date": "2026-07-27"
         },
         {
             "ticker": "ODFL",
             "signal": "LONG",
             "price": 212.13999938964844,
-            "supertrend": 182.9714039682174,
+            "supertrend": 182.97140382704077,
             "date": "2026-07-27"
         },
         {
             "ticker": "PHM",
             "signal": "SHORT",
             "price": 126.47000122070312,
-            "supertrend": 138.66325338256758,
+            "supertrend": 138.66325337637585,
             "date": "2026-07-27"
         },
         {
             "ticker": "EXC",
             "signal": "SHORT",
             "price": 45.81999969482422,
-            "supertrend": 50.20502248924196,
+            "supertrend": 50.20502248576329,
             "date": "2026-07-27"
         },
         {
             "ticker": "CMI",
             "signal": "LONG",
             "price": 634.2000122070312,
-            "supertrend": 569.0377730732988,
+            "supertrend": 569.0377722762237,
             "date": "2026-07-27"
         },
         {
             "ticker": "DECK",
             "signal": "LONG",
-            "price": 96.87999725341795,
+            "price": 96.87999725341797,
             "supertrend": 93.33147430904441,
             "date": "2026-07-27"
         },
         {
             "ticker": "INTC",
             "signal": "LONG",
-            "price": 90.1999969482422,
-            "supertrend": 84.53100795227617,
+            "price": 90.19999694824219,
+            "supertrend": 84.53100795227472,
             "date": "2026-07-27"
         },
         {
             "ticker": "RMD",
             "signal": "SHORT",
-            "price": 210.97999572753903,
-            "supertrend": 231.6947576429016,
+            "price": 210.97999572753906,
+            "supertrend": 231.694757880702,
             "date": "2026-07-27"
         },
         {
@@ -813,48 +813,48 @@
             "ticker": "LEN",
             "signal": "SHORT",
             "price": 82.3499984741211,
-            "supertrend": 103.08877253308007,
+            "supertrend": 103.08877215887301,
             "date": "2026-07-27"
         },
         {
             "ticker": "GE",
             "signal": "LONG",
             "price": 360.07000732421875,
-            "supertrend": 304.1881672829538,
+            "supertrend": 304.18816787412067,
             "date": "2026-07-27"
         },
         {
             "ticker": "TSCO",
             "signal": "SHORT",
             "price": 30.770000457763672,
-            "supertrend": 37.88910952225376,
+            "supertrend": 37.88910952779734,
             "date": "2026-07-27"
         },
         {
             "ticker": "XOM",
             "signal": "SHORT",
             "price": 155.44000244140625,
-            "supertrend": 164.16740464342615,
+            "supertrend": 164.16740491895476,
             "date": "2026-07-27"
         },
         {
             "ticker": "TPL",
             "signal": "SHORT",
             "price": 402.5799865722656,
-            "supertrend": 480.79818477261426,
+            "supertrend": 480.79818467837583,
             "date": "2026-07-27"
         },
         {
             "ticker": "HWM",
             "signal": "LONG",
             "price": 282.260009765625,
-            "supertrend": 226.53417371001404,
+            "supertrend": 226.5341737096702,
             "date": "2026-07-27"
         },
         {
             "ticker": "DASH",
             "signal": "SHORT",
-            "price": 196.16000366210935,
+            "price": 196.16000366210938,
             "supertrend": 210.09301970315033,
             "date": "2026-07-27"
         },
@@ -862,105 +862,105 @@
             "ticker": "PSX",
             "signal": "LONG",
             "price": 211.67999267578125,
-            "supertrend": 172.42098798951193,
+            "supertrend": 172.4209877671358,
             "date": "2026-07-27"
         },
         {
             "ticker": "LULU",
             "signal": "SHORT",
-            "price": 118.87000274658205,
+            "price": 118.87000274658203,
             "supertrend": 151.4803352503364,
             "date": "2026-07-27"
         },
         {
             "ticker": "SPGI",
             "signal": "SHORT",
-            "price": 411.9299926757813,
-            "supertrend": 455.28336765299935,
+            "price": 411.92999267578125,
+            "supertrend": 455.28336763485225,
             "date": "2026-07-27"
         },
         {
             "ticker": "MCO",
             "signal": "SHORT",
             "price": 478.3800048828125,
-            "supertrend": 518.2748224444086,
+            "supertrend": 518.2748519497655,
             "date": "2026-07-27"
         },
         {
             "ticker": "TER",
             "signal": "LONG",
-            "price": 367.6900024414063,
-            "supertrend": 292.6360139666885,
+            "price": 367.69000244140625,
+            "supertrend": 292.63601388468015,
             "date": "2026-07-27"
         },
         {
             "ticker": "HCA",
             "signal": "SHORT",
             "price": 402.5899963378906,
-            "supertrend": 455.2181436838174,
+            "supertrend": 455.2181454884652,
             "date": "2026-07-27"
         },
         {
             "ticker": "ALL",
             "signal": "LONG",
             "price": 264.0799865722656,
-            "supertrend": 228.231667965519,
+            "supertrend": 228.23166799558368,
             "date": "2026-07-27"
         },
         {
             "ticker": "RSG",
             "signal": "SHORT",
             "price": 210.5500030517578,
-            "supertrend": 229.46463501793227,
+            "supertrend": 229.46463209818805,
             "date": "2026-07-27"
         },
         {
             "ticker": "CTVA",
             "signal": "LONG",
             "price": 78.70999908447266,
-            "supertrend": 75.83412475885314,
+            "supertrend": 75.83412487540936,
             "date": "2026-07-27"
         },
         {
             "ticker": "FE",
             "signal": "SHORT",
             "price": 48.310001373291016,
-            "supertrend": 50.77454818177837,
+            "supertrend": 50.77454819040862,
             "date": "2026-07-27"
         },
         {
             "ticker": "NI",
             "signal": "LONG",
             "price": 44.43000030517578,
-            "supertrend": 42.370595598302856,
+            "supertrend": 42.37059648652462,
             "date": "2026-07-27"
         },
         {
             "ticker": "DHI",
             "signal": "SHORT",
             "price": 143.05999755859375,
-            "supertrend": 168.5701887657342,
+            "supertrend": 168.5701895035259,
             "date": "2026-07-27"
         },
         {
             "ticker": "BNY",
             "signal": "LONG",
             "price": 156.3300018310547,
-            "supertrend": 137.79803020701817,
+            "supertrend": 137.79803020411433,
             "date": "2026-07-27"
         },
         {
             "ticker": "AME",
             "signal": "LONG",
             "price": 241.7100067138672,
-            "supertrend": 206.70918255448873,
+            "supertrend": 206.7091822573916,
             "date": "2026-07-27"
         },
         {
             "ticker": "LNT",
             "signal": "LONG",
             "price": 70.77999877929688,
-            "supertrend": 67.82540240916325,
+            "supertrend": 67.82540249892196,
             "date": "2026-07-27"
         },
         {
@@ -974,69 +974,69 @@
             "ticker": "ESS",
             "signal": "LONG",
             "price": 284.1400146484375,
-            "supertrend": 261.90502717064214,
+            "supertrend": 261.9050271182756,
             "date": "2026-07-27"
         },
         {
             "ticker": "PNC",
             "signal": "LONG",
             "price": 249.8699951171875,
-            "supertrend": 220.18337545245618,
+            "supertrend": 220.1833754515458,
             "date": "2026-07-27"
         },
         {
             "ticker": "C",
             "signal": "LONG",
             "price": 132.4499969482422,
-            "supertrend": 120.64338065103192,
+            "supertrend": 120.6433809281179,
             "date": "2026-07-27"
         },
         {
             "ticker": "APO",
             "signal": "LONG",
             "price": 125.58999633789062,
-            "supertrend": 109.95413181524971,
+            "supertrend": 109.95413184458678,
             "date": "2026-07-27"
         },
         {
             "ticker": "EBAY",
             "signal": "LONG",
-            "price": 114.01000213623048,
-            "supertrend": 94.62022152945781,
+            "price": 114.01000213623047,
+            "supertrend": 94.62022152945681,
             "date": "2026-07-27"
         },
         {
             "ticker": "VST",
             "signal": "SHORT",
             "price": 148.19000244140625,
-            "supertrend": 192.36185069556672,
+            "supertrend": 192.3618506081549,
             "date": "2026-07-27"
         },
         {
             "ticker": "VICI",
             "signal": "SHORT",
             "price": 26.350000381469727,
-            "supertrend": 29.97347220262779,
+            "supertrend": 29.973475030130466,
             "date": "2026-07-27"
         },
         {
             "ticker": "EQR",
             "signal": "LONG",
             "price": 66.44999694824219,
-            "supertrend": 60.65369128620627,
+            "supertrend": 60.65369165937882,
             "date": "2026-07-27"
         },
         {
             "ticker": "DGX",
             "signal": "LONG",
-            "price": 233.00999450683597,
-            "supertrend": 192.02470076605545,
+            "price": 233.00999450683594,
+            "supertrend": 192.02470096500278,
             "date": "2026-07-27"
         },
         {
             "ticker": "FFIV",
             "signal": "LONG",
-            "price": 402.5700073242188,
+            "price": 402.57000732421875,
             "supertrend": 343.8347432106792,
             "date": "2026-07-27"
         },
@@ -1044,70 +1044,70 @@
             "ticker": "DD",
             "signal": "SHORT",
             "price": 137.0,
-            "supertrend": 159.79113701701164,
+            "supertrend": 159.7911358000515,
             "date": "2026-07-27"
         },
         {
             "ticker": "CHD",
             "signal": "LONG",
-            "price": 98.80999755859376,
-            "supertrend": 90.943793789718,
+            "price": 98.80999755859375,
+            "supertrend": 90.94379368069478,
             "date": "2026-07-27"
         },
         {
             "ticker": "MRVL",
             "signal": "SHORT",
-            "price": 187.55999755859372,
-            "supertrend": 300.35846423878786,
+            "price": 187.55999755859375,
+            "supertrend": 300.3584644665116,
             "date": "2026-07-27"
         },
         {
             "ticker": "MS",
             "signal": "LONG",
             "price": 210.4199981689453,
-            "supertrend": 187.05646063515258,
+            "supertrend": 187.05646061540503,
             "date": "2026-07-27"
         },
         {
             "ticker": "SHW",
             "signal": "SHORT",
             "price": 340.8500061035156,
-            "supertrend": 357.5057590975305,
+            "supertrend": 357.50575914485063,
             "date": "2026-07-27"
         },
         {
             "ticker": "TKO",
             "signal": "LONG",
-            "price": 181.80999755859372,
-            "supertrend": 178.1822013610433,
+            "price": 181.80999755859375,
+            "supertrend": 178.18220309499281,
             "date": "2026-07-27"
         },
         {
             "ticker": "PNR",
             "signal": "SHORT",
             "price": 65.44000244140625,
-            "supertrend": 80.75611495256604,
+            "supertrend": 80.75611491453246,
             "date": "2026-07-27"
         },
         {
             "ticker": "NTAP",
             "signal": "LONG",
             "price": 178.5,
-            "supertrend": 132.91624196640032,
+            "supertrend": 132.9162419717956,
             "date": "2026-07-27"
         },
         {
             "ticker": "MPWR",
             "signal": "LONG",
             "price": 1426.030029296875,
-            "supertrend": 1224.2594277980604,
+            "supertrend": 1224.2594277986395,
             "date": "2026-07-27"
         },
         {
             "ticker": "CNP",
             "signal": "LONG",
             "price": 42.040000915527344,
-            "supertrend": 39.391899763151905,
+            "supertrend": 39.391899762746554,
             "date": "2026-07-27"
         },
         {
@@ -1121,41 +1121,41 @@
             "ticker": "RTX",
             "signal": "LONG",
             "price": 215.22000122070312,
-            "supertrend": 181.16542359450804,
+            "supertrend": 181.1654235393227,
             "date": "2026-07-27"
         },
         {
             "ticker": "L",
             "signal": "LONG",
-            "price": 116.01000213623048,
-            "supertrend": 103.51851937109888,
+            "price": 116.01000213623047,
+            "supertrend": 103.5185194003711,
             "date": "2026-07-27"
         },
         {
             "ticker": "AAPL",
             "signal": "LONG",
             "price": 308.9100036621094,
-            "supertrend": 275.60294894840086,
+            "supertrend": 275.6029489699915,
             "date": "2026-07-27"
         },
         {
             "ticker": "DVN",
             "signal": "LONG",
             "price": 45.130001068115234,
-            "supertrend": 39.76968914794174,
+            "supertrend": 39.76968904698201,
             "date": "2026-07-27"
         },
         {
             "ticker": "FRT",
             "signal": "LONG",
             "price": 124.08999633789062,
-            "supertrend": 112.21935350518719,
+            "supertrend": 112.21935348805019,
             "date": "2026-07-27"
         },
         {
             "ticker": "CIEN",
             "signal": "SHORT",
-            "price": 377.0499877929688,
+            "price": 377.04998779296875,
             "supertrend": 580.8914966255998,
             "date": "2026-07-27"
         },
@@ -1163,56 +1163,56 @@
             "ticker": "UDR",
             "signal": "LONG",
             "price": 38.15999984741211,
-            "supertrend": 35.04383619646215,
+            "supertrend": 35.04383617446442,
             "date": "2026-07-27"
         },
         {
             "ticker": "AVB",
             "signal": "LONG",
-            "price": 185.6100006103516,
-            "supertrend": 168.66775466238425,
+            "price": 185.61000061035156,
+            "supertrend": 168.66775465127915,
             "date": "2026-07-27"
         },
         {
             "ticker": "SRE",
             "signal": "LONG",
             "price": 88.55000305175781,
-            "supertrend": 84.4785260283602,
+            "supertrend": 84.47852643010185,
             "date": "2026-07-27"
         },
         {
             "ticker": "ALB",
             "signal": "SHORT",
             "price": 117.63999938964844,
-            "supertrend": 167.64835081064575,
+            "supertrend": 167.6483508789335,
             "date": "2026-07-27"
         },
         {
             "ticker": "AEP",
             "signal": "LONG",
             "price": 127.8499984741211,
-            "supertrend": 120.40909071442518,
+            "supertrend": 120.40909069165028,
             "date": "2026-07-27"
         },
         {
             "ticker": "IBKR",
             "signal": "LONG",
             "price": 87.98999786376953,
-            "supertrend": 73.54377208227223,
+            "supertrend": 73.54377195660147,
             "date": "2026-07-27"
         },
         {
             "ticker": "CF",
             "signal": "LONG",
-            "price": 125.19000244140624,
-            "supertrend": 97.35259617529483,
+            "price": 125.19000244140625,
+            "supertrend": 97.35259674322029,
             "date": "2026-07-27"
         },
         {
             "ticker": "A",
             "signal": "LONG",
             "price": 138.3699951171875,
-            "supertrend": 110.47943453143863,
+            "supertrend": 110.47943454538375,
             "date": "2026-07-27"
         },
         {
@@ -1226,14 +1226,14 @@
             "ticker": "CTAS",
             "signal": "LONG",
             "price": 204.6300048828125,
-            "supertrend": 175.58450951479168,
+            "supertrend": 175.5845095184215,
             "date": "2026-07-27"
         },
         {
             "ticker": "LII",
             "signal": "SHORT",
             "price": 415.8800048828125,
-            "supertrend": 632.918409059319,
+            "supertrend": 632.9184079712763,
             "date": "2026-07-27"
         },
         {
@@ -1261,63 +1261,63 @@
             "ticker": "DTE",
             "signal": "LONG",
             "price": 141.8699951171875,
-            "supertrend": 135.65503342222416,
+            "supertrend": 135.65503314492918,
             "date": "2026-07-27"
         },
         {
             "ticker": "DRI",
             "signal": "LONG",
             "price": 203.5800018310547,
-            "supertrend": 178.5094559833186,
+            "supertrend": 178.50945592813588,
             "date": "2026-07-27"
         },
         {
             "ticker": "MRSH",
             "signal": "NEW BUY",
             "price": 189.69000244140625,
-            "supertrend": 157.941584211984,
+            "supertrend": 157.9415841886927,
             "date": "2026-07-27"
         },
         {
             "ticker": "GOOGL",
             "signal": "SHORT",
             "price": 356.1300048828125,
-            "supertrend": 418.03683210305337,
+            "supertrend": 418.03683215890544,
             "date": "2026-07-27"
         },
         {
             "ticker": "CFG",
             "signal": "LONG",
             "price": 71.6500015258789,
-            "supertrend": 60.757143825419185,
+            "supertrend": 60.75714386655342,
             "date": "2026-07-27"
         },
         {
             "ticker": "AVY",
             "signal": "SHORT",
             "price": 169.72999572753906,
-            "supertrend": 181.31061610088642,
+            "supertrend": 181.310615775855,
             "date": "2026-07-27"
         },
         {
             "ticker": "ITW",
             "signal": "LONG",
             "price": 286.95001220703125,
-            "supertrend": 253.41285455717605,
+            "supertrend": 253.41285459900098,
             "date": "2026-07-27"
         },
         {
             "ticker": "HSY",
             "signal": "SHORT",
             "price": 175.0500030517578,
-            "supertrend": 205.02037701252817,
+            "supertrend": 205.02037744472423,
             "date": "2026-07-27"
         },
         {
             "ticker": "TPR",
             "signal": "LONG",
             "price": 152.3699951171875,
-            "supertrend": 127.15876579216737,
+            "supertrend": 127.15876574692318,
             "date": "2026-07-27"
         },
         {
@@ -1331,7 +1331,7 @@
             "ticker": "AIG",
             "signal": "SHORT",
             "price": 78.58000183105469,
-            "supertrend": 83.5876773770577,
+            "supertrend": 83.58767709706018,
             "date": "2026-07-27"
         },
         {
@@ -1345,27 +1345,27 @@
             "ticker": "GLW",
             "signal": "NEW SELL",
             "price": 138.25,
-            "supertrend": 225.4467562670282,
+            "supertrend": 225.44675622785974,
             "date": "2026-07-27"
         },
         {
             "ticker": "SO",
             "signal": "LONG",
             "price": 94.54000091552734,
-            "supertrend": 86.24192506179946,
+            "supertrend": 86.24192489839268,
             "date": "2026-07-27"
         },
         {
             "ticker": "MRK",
             "signal": "LONG",
             "price": 130.1999969482422,
-            "supertrend": 108.16661525235702,
+            "supertrend": 108.16661525637308,
             "date": "2026-07-27"
         },
         {
             "ticker": "CRWD",
             "signal": "LONG",
-            "price": 190.8600006103516,
+            "price": 190.86000061035156,
             "supertrend": 145.41969446051883,
             "date": "2026-07-27"
         },
@@ -1373,126 +1373,126 @@
             "ticker": "JCI",
             "signal": "LONG",
             "price": 146.66000366210938,
-            "supertrend": 122.2126255802868,
+            "supertrend": 122.21262680139213,
             "date": "2026-07-27"
         },
         {
             "ticker": "EQT",
             "signal": "SHORT",
             "price": 53.290000915527344,
-            "supertrend": 59.4671358932747,
+            "supertrend": 59.467135886436225,
             "date": "2026-07-27"
         },
         {
             "ticker": "PG",
             "signal": "SHORT",
             "price": 144.49000549316406,
-            "supertrend": 159.89601915702448,
+            "supertrend": 159.89601911693688,
             "date": "2026-07-27"
         },
         {
             "ticker": "WDAY",
             "signal": "SHORT",
             "price": 160.33999633789062,
-            "supertrend": 169.60936877423782,
+            "supertrend": 169.6093687742378,
             "date": "2026-07-27"
         },
         {
             "ticker": "BKNG",
             "signal": "SHORT",
-            "price": 192.8999938964844,
-            "supertrend": 201.19064328738247,
+            "price": 192.89999389648438,
+            "supertrend": 201.19064303512363,
             "date": "2026-07-27"
         },
         {
             "ticker": "ECHO",
             "signal": "SHORT",
             "price": 84.08999633789062,
-            "supertrend": 123.20330543566511,
+            "supertrend": 123.2033054356651,
             "date": "2026-07-27"
         },
         {
             "ticker": "AMZN",
             "signal": "LONG",
             "price": 271.5799865722656,
-            "supertrend": 224.56949751792953,
+            "supertrend": 224.5694975179295,
             "date": "2026-07-27"
         },
         {
             "ticker": "PKG",
             "signal": "LONG",
-            "price": 245.83999633789065,
-            "supertrend": 206.6236734104117,
+            "price": 245.83999633789062,
+            "supertrend": 206.623673463197,
             "date": "2026-07-27"
         },
         {
             "ticker": "DVA",
             "signal": "LONG",
-            "price": 240.08999633789065,
-            "supertrend": 200.68601195440607,
+            "price": 240.08999633789062,
+            "supertrend": 200.68601195440613,
             "date": "2026-07-27"
         },
         {
             "ticker": "YUM",
             "signal": "LONG",
             "price": 153.27999877929688,
-            "supertrend": 145.64162059128017,
+            "supertrend": 145.64162064900626,
             "date": "2026-07-27"
         },
         {
             "ticker": "PYPL",
             "signal": "LONG",
             "price": 57.209999084472656,
-            "supertrend": 45.7103718026116,
+            "supertrend": 45.710371826949995,
             "date": "2026-07-27"
         },
         {
             "ticker": "ACN",
             "signal": "SHORT",
             "price": 165.9199981689453,
-            "supertrend": 184.5250339713213,
+            "supertrend": 184.52503285586226,
             "date": "2026-07-27"
         },
         {
             "ticker": "SPG",
             "signal": "LONG",
             "price": 229.3699951171875,
-            "supertrend": 203.36548388275537,
+            "supertrend": 203.3654840098575,
             "date": "2026-07-27"
         },
         {
             "ticker": "TRMB",
             "signal": "SHORT",
             "price": 56.58000183105469,
-            "supertrend": 63.617333577515005,
+            "supertrend": 63.617333577515,
             "date": "2026-07-27"
         },
         {
             "ticker": "PGR",
             "signal": "LONG",
             "price": 211.4199981689453,
-            "supertrend": 199.344857714137,
+            "supertrend": 199.3448575804334,
             "date": "2026-07-27"
         },
         {
             "ticker": "MAR",
             "signal": "LONG",
             "price": 372.8299865722656,
-            "supertrend": 339.1547519205593,
+            "supertrend": 339.1547519200757,
             "date": "2026-07-27"
         },
         {
             "ticker": "WTW",
             "signal": "NEW BUY",
             "price": 335.9200134277344,
-            "supertrend": 256.623844398095,
+            "supertrend": 256.6238444842677,
             "date": "2026-07-27"
         },
         {
             "ticker": "DHR",
             "signal": "LONG",
-            "price": 194.97999572753903,
-            "supertrend": 165.32072178019038,
+            "price": 194.97999572753906,
+            "supertrend": 165.320721034311,
             "date": "2026-07-27"
         },
         {
@@ -1506,139 +1506,139 @@
             "ticker": "NWS",
             "signal": "LONG",
             "price": 31.270000457763672,
-            "supertrend": 26.598148101384606,
+            "supertrend": 26.5981480989707,
             "date": "2026-07-27"
         },
         {
             "ticker": "PODD",
             "signal": "SHORT",
             "price": 165.35000610351562,
-            "supertrend": 197.70956170032952,
+            "supertrend": 197.7095617003295,
             "date": "2026-07-27"
         },
         {
             "ticker": "VTR",
             "signal": "LONG",
-            "price": 93.51000213623048,
-            "supertrend": 83.11579894504041,
+            "price": 93.51000213623047,
+            "supertrend": 83.11579890852092,
             "date": "2026-07-27"
         },
         {
             "ticker": "LDOS",
             "signal": "SHORT",
             "price": 115.5999984741211,
-            "supertrend": 134.62780702488254,
+            "supertrend": 134.62780593860995,
             "date": "2026-07-27"
         },
         {
             "ticker": "TGT",
             "signal": "LONG",
             "price": 144.49000549316406,
-            "supertrend": 112.68717760746986,
+            "supertrend": 112.68717755035811,
             "date": "2026-07-27"
         },
         {
             "ticker": "COP",
             "signal": "SHORT",
             "price": 120.4800033569336,
-            "supertrend": 127.7941907859755,
+            "supertrend": 127.79419053087248,
             "date": "2026-07-27"
         },
         {
             "ticker": "GOOG",
             "signal": "SHORT",
             "price": 356.6499938964844,
-            "supertrend": 416.13184350562426,
+            "supertrend": 416.1318435016989,
             "date": "2026-07-27"
         },
         {
             "ticker": "KIM",
             "signal": "LONG",
             "price": 25.479999542236328,
-            "supertrend": 22.81474687178023,
+            "supertrend": 22.814746858540033,
             "date": "2026-07-27"
         },
         {
             "ticker": "CEG",
             "signal": "SHORT",
             "price": 262.75,
-            "supertrend": 334.1746211891799,
+            "supertrend": 334.17462140191816,
             "date": "2026-07-27"
         },
         {
             "ticker": "MSI",
             "signal": "SHORT",
             "price": 435.75,
-            "supertrend": 463.1466490154893,
+            "supertrend": 463.1466486603511,
             "date": "2026-07-27"
         },
         {
             "ticker": "FCX",
             "signal": "LONG",
             "price": 62.630001068115234,
-            "supertrend": 51.445153048570944,
+            "supertrend": 51.44515308849759,
             "date": "2026-07-27"
         },
         {
             "ticker": "CAT",
             "signal": "LONG",
             "price": 814.8099975585938,
-            "supertrend": 812.3180537140872,
+            "supertrend": 812.3180540040157,
             "date": "2026-07-27"
         },
         {
             "ticker": "PEG",
             "signal": "SHORT",
             "price": 76.68000030517578,
-            "supertrend": 85.86898423246376,
+            "supertrend": 85.8689907599394,
             "date": "2026-07-27"
         },
         {
             "ticker": "STLD",
             "signal": "LONG",
-            "price": 251.25999450683597,
-            "supertrend": 217.5904011645327,
+            "price": 251.25999450683594,
+            "supertrend": 217.59040111841247,
             "date": "2026-07-27"
         },
         {
             "ticker": "CDNS",
             "signal": "LONG",
             "price": 340.0199890136719,
-            "supertrend": 312.5779977532803,
+            "supertrend": 312.57799775328033,
             "date": "2026-07-27"
         },
         {
             "ticker": "ED",
             "signal": "LONG",
             "price": 108.8499984741211,
-            "supertrend": 99.17657489242117,
+            "supertrend": 99.17657533425923,
             "date": "2026-07-27"
         },
         {
             "ticker": "EXR",
             "signal": "LONG",
             "price": 148.0399932861328,
-            "supertrend": 129.59406949402,
+            "supertrend": 129.5940693373291,
             "date": "2026-07-27"
         },
         {
             "ticker": "GIS",
             "signal": "SHORT",
             "price": 35.75,
-            "supertrend": 38.66355352136272,
+            "supertrend": 38.66355361503433,
             "date": "2026-07-27"
         },
         {
             "ticker": "COF",
             "signal": "SHORT",
-            "price": 209.00999450683597,
-            "supertrend": 216.45495384744746,
+            "price": 209.00999450683594,
+            "supertrend": 216.45495375379963,
             "date": "2026-07-27"
         },
         {
             "ticker": "CSGP",
             "signal": "SHORT",
-            "price": 28.76000022888184,
+            "price": 28.760000228881836,
             "supertrend": 39.60304073994378,
             "date": "2026-07-27"
         },
@@ -1646,7 +1646,7 @@
             "ticker": "SNA",
             "signal": "LONG",
             "price": 410.4100036621094,
-            "supertrend": 358.54140200101307,
+            "supertrend": 358.54140188742684,
             "date": "2026-07-27"
         }
     ]

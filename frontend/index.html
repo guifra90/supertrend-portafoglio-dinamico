@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supertrend Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="dashboard">
+      <header>
+        <div class="header-top">
+          <h1>Supertrend <span class="gradient-text">Signals</span></h1>
+          <button id="regenerate-btn" class="regenerate-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.59-9.21l5.25 5.25"/></svg>
+            Rigenera Strategia
+          </button>
+        </div>
+        <p class="subtitle">S&P 500 Algorithmic Wishlist</p>
+      </header>
+      
+      <!-- Loading Overlay -->
+      <div id="loading-overlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+        <p id="loading-text">Scaricando e calcolando nuovi dati storici...</p>
+      </div>
+      
+      <div class="stats-container">
+        <div class="stat-card">
+            <h3>Total Wishlist</h3>
+            <p id="total-count">0</p>
+        </div>
+        <div class="stat-card new-buy-stat">
+            <h3>New BUY Signals</h3>
+            <p id="new-buy-count">0</p>
+        </div>
+        <div class="stat-card new-sell-stat">
+            <h3>New SELL Signals</h3>
+            <p id="new-sell-count">0</p>
+        </div>
+        <div class="stat-card long-stat">
+            <h3>Active LONGs</h3>
+            <p id="long-count">0</p>
+        </div>
+        <div class="stat-card short-stat">
+            <h3>Active SHORTs</h3>
+            <p id="short-count">0</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Signals</button>
+        <button class="filter-btn" data-filter="NEW BUY">New BUY</button>
+        <button class="filter-btn" data-filter="NEW SELL">New SELL</button>
+        <button class="filter-btn" data-filter="LONG">Long</button>
+        <button class="filter-btn" data-filter="SHORT">Short</button>
+      </div>
+
+      <div class="grid-container" id="signals-grid">
+        <!-- Signals injected here -->
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

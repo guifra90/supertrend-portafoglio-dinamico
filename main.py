@@ -108,13 +108,17 @@ def main():
         import quantstats as qs
         import yfinance as yf
         
-        # Calcoliamo i rendimenti del portafoglio (che ha un index 'Date')
+        # Calcoliamo i rendimenti del portafoglio convertendo la history settimanale in giornaliera lavorativa
+        # Questo è un trucco FONDAMENTALE per far calcolare a QuantStats i CAGR e le Volatilità corrette
+        # Usa freq='B' (Business days - 252 all'anno) che è il default implicito di QuantStats.
         history.index = pd.to_datetime(history.index)
-        returns = history['Equity'].pct_change().dropna()
+        daily_idx = pd.date_range(start=history.index[0], end=history.index[-1], freq='B')
+        daily_equity = history['Equity'].reindex(daily_idx).ffill()
+        returns = daily_equity.pct_change().dropna()
         
-        # Scarichiamo il benchmark
-        print("Scaricando il benchmark S&P 500 (^GSPC)...")
-        benchmark_data = yf.download('^GSPC', start=returns.index[0], end=returns.index[-1], interval='1wk', progress=False)
+        # Scarichiamo il benchmark in formato GIORNALIERO ('1d')
+        print("Scaricando il benchmark S&P 500 (^GSPC) per il calcolo delle statistiche...")
+        benchmark_data = yf.download('^GSPC', start=returns.index[0], end=returns.index[-1], interval='1d', progress=False)
         if isinstance(benchmark_data.columns, pd.MultiIndex):
             benchmark_close = benchmark_data.xs('^GSPC', level='Ticker', axis=1, drop_level=True)['Close'] if '^GSPC' in benchmark_data.columns.get_level_values(0) else benchmark_data['Close']
             if isinstance(benchmark_close, pd.DataFrame):
@@ -124,12 +128,14 @@ def main():
             
         benchmark_returns = benchmark_close.pct_change().dropna()
         
-        # Assicuriamoci che l'indice sia datetime privo di fuso orario per compatibilità
+        # Allineamento perfetto degli indici (potrebbero mancare giorni festivi nel benchmark)
         returns.index = returns.index.tz_localize(None)
         benchmark_returns.index = benchmark_returns.index.tz_localize(None)
+        # Re-index the benchmark to match our 365-day calendar exactly (ffill per i festivi)
+        benchmark_returns = benchmark_returns.reindex(returns.index).fillna(0)
         
         try:
-            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend Portfolio vs S&P 500", output='output/performance_report.html', periods=52)
+            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend Portfolio vs S&P 500", output='output/performance_report.html')
             print("Report HTML di performance generato in 'output/performance_report.html'!")
         except Exception as e:
             print(f"Errore nella generazione del report quantstats: {e}")

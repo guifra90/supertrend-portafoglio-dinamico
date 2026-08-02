@@ -1,13 +1,23 @@
-let allSignals = [];
+let allData = [];
 
 async function loadData() {
   try {
-    const res = await fetch('/current_signals.json');
-    if (!res.ok) throw new Error("File not found");
-    allSignals = await res.json();
+    const response = await fetch('/current_signals.json');
+    const data = await response.json();
+    
+    // Support sia al vecchio formato (array) che al nuovo formato (oggetto con metrics e signals)
+    if (data.signals) {
+      allData = data.signals;
+      if (data.metrics && data.metrics.cagr !== undefined) {
+        document.getElementById('cagr-value').textContent = data.metrics.cagr + "%";
+      }
+    } else {
+      allData = data;
+    }
+    
     updateDashboard('all');
-  } catch (err) {
-    console.error("Error loading signals:", err);
+  } catch (error) {
+    console.error('Error loading signals:', error);
     document.getElementById('signals-grid').innerHTML = `<p style="color:var(--sell-color); text-align:center; grid-column: 1/-1">Error loading data. Ensure the Python script has run and copied current_signals.json to frontend/public/.</p>`;
   }
 }
@@ -16,9 +26,9 @@ function updateDashboard(filter) {
   const grid = document.getElementById('signals-grid');
   grid.innerHTML = '';
 
-  let filtered = allSignals;
+  let filtered = allData;
   if (filter !== 'all') {
-    filtered = allSignals.filter(s => s.signal === filter);
+    filtered = allData.filter(s => s.signal === filter);
   }
 
   // Sort by NEW BUY, LONG, NEW SELL, SHORT
@@ -64,11 +74,11 @@ function updateDashboard(filter) {
 
   // Update Stats
   if (filter === 'all') {
-    document.getElementById('total-count').textContent = allSignals.length;
-    document.getElementById('new-buy-count').textContent = allSignals.filter(s => s.signal === 'NEW BUY').length;
-    document.getElementById('new-sell-count').textContent = allSignals.filter(s => s.signal === 'NEW SELL').length;
-    document.getElementById('long-count').textContent = allSignals.filter(s => s.signal === 'LONG').length;
-    document.getElementById('short-count').textContent = allSignals.filter(s => s.signal === 'SHORT').length;
+    document.getElementById('total-count').textContent = allData.length;
+    document.getElementById('new-buy-count').textContent = allData.filter(s => s.signal === 'NEW BUY').length;
+    document.getElementById('new-sell-count').textContent = allData.filter(s => s.signal === 'NEW SELL').length;
+    document.getElementById('long-count').textContent = allData.filter(s => s.signal === 'LONG').length;
+    document.getElementById('short-count').textContent = allData.filter(s => s.signal === 'SHORT').length;
   }
 }
 

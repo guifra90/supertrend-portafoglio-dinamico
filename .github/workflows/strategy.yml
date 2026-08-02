@@ -44,6 +44,12 @@ jobs:
           cp output/current_signals.json frontend/public/
           cp output/performance_report.html frontend/public/
 
+      - name: Invia Notifica Email
+        env:
+          EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+        run: python send_email.py
+
       - name: Commit and push changes
         run: |
           git config --global user.name "github-actions[bot]"

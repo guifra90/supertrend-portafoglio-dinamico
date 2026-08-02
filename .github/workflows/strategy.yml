@@ -1,0 +1,52 @@
+name: Supertrend Strategy Automation
+
+on:
+  schedule:
+    # Esegue ogni Sabato alle 04:00 UTC (dopo la chiusura settimanale dei mercati USA)
+    - cron: '0 4 * * 6'
+  workflow_dispatch:
+    # Permette di avviarlo manualmente dal bottone "Run workflow" su GitHub, o tramite API
+
+jobs:
+  run-strategy:
+    runs-on: ubuntu-latest
+    
+    # Questo permesso serve per poter pushare i nuovi file sul repository
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Elimina la cache precedente
+        run: |
+          if [ -f data/sp500_weekly.csv ]; then
+            rm data/sp500_weekly.csv
+            echo "Cache eliminata per scaricare i dati freschi."
+          fi
+
+      - name: Esegui lo script della strategia (main.py)
+        run: python main.py
+
+      - name: Copia i risultati nel frontend
+        run: cp output/current_signals.json frontend/public/
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/
+          git add frontend/public/current_signals.json
+          # Commit solo se ci sono modifiche effettive
+          git diff --staged --quiet || (git commit -m "Auto-update strategy data [skip ci]" && git push)

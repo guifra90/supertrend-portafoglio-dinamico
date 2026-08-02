@@ -57,5 +57,5 @@ jobs:
           git add output/
           git add frontend/public/current_signals.json
           git add frontend/public/performance_report.html
-          # Commit solo se ci sono modifiche effettive
-          git diff --staged --quiet || (git commit -m "Auto-update strategy data [skip ci]" && git push)
+          # Commit solo se ci sono modifiche effettive, raggruppiamo ed eseguiamo rebase prima del push
+          git diff --staged --quiet || (git commit -m "Auto-update strategy data [skip ci]" && git pull --rebase origin main && git push)

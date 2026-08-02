@@ -90,24 +90,41 @@ regenerateBtn.addEventListener('click', async () => {
   loadingOverlay.classList.remove('hidden');
   signalsGrid.style.opacity = '0.3';
   regenerateBtn.disabled = true;
-  loadingText.textContent = "Scaricando e calcolando nuovi dati storici...";
+  
+  // Determina se siamo in locale (usa FastAPI) o online (usa Vercel Serverless Function)
+  const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+  const endpoint = isLocal ? 'http://localhost:8000/api/regenerate' : '/api/regenerate';
+  
+  if (isLocal) {
+    loadingText.textContent = "Scaricando e calcolando nuovi dati storici sul tuo Mac...";
+  } else {
+    loadingText.textContent = "Invio richiesta a GitHub per calcolare i dati...";
+  }
   
   try {
-    const res = await fetch('http://localhost:8000/api/regenerate', {
+    const res = await fetch(endpoint, {
       method: 'POST'
     });
     const result = await res.json();
     
     if (result.status === 'success') {
-      loadingText.textContent = "Dati caricati! Aggiornamento dashboard...";
-      // Reload the data from the newly generated JSON
-      await loadData();
+      if (isLocal) {
+        loadingText.textContent = "Dati caricati! Aggiornamento dashboard...";
+        await loadData();
+      } else {
+        // Se online, l'azione GitHub richiede 1-2 minuti. Diciamo all'utente di aspettare e chiudiamo il popup.
+        alert(result.message);
+      }
     } else {
       alert("Errore durante la rigenerazione:\n" + result.message);
     }
   } catch (err) {
     console.error(err);
-    alert("Impossibile contattare il backend. Assicurati che il server Python sia in esecuzione sulla porta 8000 (uvicorn api:app).");
+    if (isLocal) {
+      alert("Impossibile contattare il backend. Assicurati che il server Python sia in esecuzione (./start.sh).");
+    } else {
+      alert("Errore di rete. Riprova più tardi.");
+    }
   } finally {
     loadingOverlay.classList.add('hidden');
     signalsGrid.style.opacity = '1';

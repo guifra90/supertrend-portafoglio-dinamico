@@ -89,10 +89,17 @@ def main():
         history.to_csv('output/portfolio_history.csv')
         initial_equity = 100000.0
         final_equity = history['Equity'].iloc[-1]
+        
+        # Calcolo CAGR
+        days = (pd.to_datetime(history.index[-1]) - pd.to_datetime(history.index[0])).days
+        years = days / 365.25
+        cagr = ((final_equity / initial_equity) ** (1 / years) - 1) * 100 if years > 0 else 0
+        
         print(f"\nRisultati Portafoglio:")
         print(f"Capitale Iniziale: ${initial_equity:,.2f}")
         print(f"Capitale Finale: ${final_equity:,.2f}")
         print(f"Rendimento Totale: {((final_equity/initial_equity) - 1) * 100:.2f}%")
+        print(f"CAGR (Rendimento Annualizzato): {cagr:.2f}%")
         print("\nPosizioni aperte a fine simulazione:")
         for t, d in current_positions.items():
             print(f"- {t}: {d['shares']:.2f} quote a prezzo {d['buy_price']:.2f}")
@@ -109,9 +116,7 @@ def main():
         print("Scaricando il benchmark S&P 500 (^GSPC)...")
         benchmark_data = yf.download('^GSPC', start=returns.index[0], end=returns.index[-1], interval='1wk', progress=False)
         if isinstance(benchmark_data.columns, pd.MultiIndex):
-            # Nel caso di yfinance recente che restituisce multiindex anche per un solo ticker
             benchmark_close = benchmark_data.xs('^GSPC', level='Ticker', axis=1, drop_level=True)['Close'] if '^GSPC' in benchmark_data.columns.get_level_values(0) else benchmark_data['Close']
-            # Fallback
             if isinstance(benchmark_close, pd.DataFrame):
                 benchmark_close = benchmark_close.iloc[:, 0]
         else:
@@ -123,9 +128,8 @@ def main():
         returns.index = returns.index.tz_localize(None)
         benchmark_returns.index = benchmark_returns.index.tz_localize(None)
         
-        # Generiamo il report in html
         try:
-            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend Portfolio vs S&P 500", output='output/performance_report.html')
+            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend Portfolio vs S&P 500", output='output/performance_report.html', periods=52)
             print("Report HTML di performance generato in 'output/performance_report.html'!")
         except Exception as e:
             print(f"Errore nella generazione del report quantstats: {e}")
@@ -156,7 +160,6 @@ def main():
             else:
                 signal = 'WAIT'
             
-            # Gestione valori NaN (json.dumps non li supporta bene, meglio trasformare in null/None)
             price = last_row['Close']
             supertrend_val = last_row.get('Supertrend', 0)
             
@@ -171,8 +174,17 @@ def main():
                 'date': str(df.index[-1].date())
             })
             
+    # Prepara il payload esportato con anche le metriche
+    export_payload = {
+        "metrics": {
+            "cagr": round(cagr, 2) if 'cagr' in locals() else 0,
+            "total_return": round(((final_equity/initial_equity) - 1) * 100, 2) if 'final_equity' in locals() else 0
+        },
+        "signals": frontend_data
+    }
+            
     with open('output/current_signals.json', 'w') as f:
-        json.dump(frontend_data, f, indent=4)
+        json.dump(export_payload, f, indent=4)
     print("Dati frontend salvati in 'output/current_signals.json'!")
         
     print("\nStrategia completata con successo!")

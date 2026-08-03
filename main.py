@@ -117,17 +117,14 @@ def main():
         import quantstats as qs
         import yfinance as yf
         
-        # Calcoliamo i rendimenti del portafoglio convertendo la history settimanale in giornaliera lavorativa
-        # Questo è un trucco FONDAMENTALE per far calcolare a QuantStats i CAGR e le Volatilità corrette
-        # Usa freq='B' (Business days - 252 all'anno) che è il default implicito di QuantStats.
+        # Calcoliamo i rendimenti del portafoglio direttamente sui dati settimanali
+        # NOTA: Usare il ffill giornaliero abbassava artificialmente la volatilità e gonfiava lo Sharpe Ratio!
         history.index = pd.to_datetime(history.index)
-        daily_idx = pd.date_range(start=history.index[0], end=history.index[-1], freq='B')
-        daily_equity = history['Equity'].reindex(daily_idx).ffill()
-        returns = daily_equity.pct_change().dropna()
+        returns = history['Equity'].pct_change().dropna()
         
-        # Scarichiamo il benchmark in formato GIORNALIERO ('1d')
+        # Scarichiamo il benchmark in formato SETTIMANALE ('1wk') per coerenza
         print("Scaricando il benchmark S&P 500 (^GSPC) per il calcolo delle statistiche...")
-        benchmark_data = yf.download('^GSPC', start=returns.index[0], end=returns.index[-1], interval='1d', progress=False)
+        benchmark_data = yf.download('^GSPC', start=returns.index[0], end=returns.index[-1], interval='1wk', progress=False)
         if isinstance(benchmark_data.columns, pd.MultiIndex):
             benchmark_close = benchmark_data.xs('^GSPC', level='Ticker', axis=1, drop_level=True)['Close'] if '^GSPC' in benchmark_data.columns.get_level_values(0) else benchmark_data['Close']
             if isinstance(benchmark_close, pd.DataFrame):

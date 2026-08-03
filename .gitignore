@@ -22,6 +22,6 @@ node_modules/
 .vscode/
 
 # Project Specific
-data/sp500_weekly.csv
+data/
 # Not ignoriamo output/current_signals.json perchè vogliamo committarlo con le actions!
 output/portfolio_history.csv

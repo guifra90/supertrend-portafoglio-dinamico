@@ -141,7 +141,7 @@ def main():
         benchmark_returns = benchmark_returns.reindex(returns.index).fillna(0)
         
         try:
-            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend S&P500+MIB vs S&P500", output='output/performance_report.html')
+            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend S&P500+MIB vs S&P500", output='output/performance_report.html', periods_per_year=52)
             print("Report HTML di performance generato in 'output/performance_report.html'!")
         except Exception as e:
             print(f"Errore nella generazione del report quantstats: {e}")

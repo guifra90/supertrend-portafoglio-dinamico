@@ -1,1653 +1,2558 @@
 {
     "metrics": {
-        "cagr": 21.36,
-        "total_return": 590.95
+        "cagr": 22.17,
+        "total_return": 638.75
     },
     "signals": [
         {
             "ticker": "MSFT",
             "signal": "LONG",
             "price": 464.7200012207031,
-            "supertrend": 350.0088541218753,
-            "date": "2026-07-27"
+            "supertrend": 350.0088541506016,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 30.830195284164404,
+            "avg_giveback": -12.211187600434933
         },
         {
-            "ticker": "FANG",
+            "ticker": "JPM",
             "signal": "LONG",
-            "price": 202.9499969482422,
-            "supertrend": 157.87401890509375,
-            "date": "2026-07-27"
+            "price": 351.7900085449219,
+            "supertrend": 303.97873403069906,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 16.008895546461474,
+            "avg_giveback": -13.583081501368092
+        },
+        {
+            "ticker": "PST.MI",
+            "signal": "LONG",
+            "price": 26.209999084472656,
+            "supertrend": 25.744418728383465,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 40.75586095321548,
+            "avg_giveback": -14.25904593874322
+        },
+        {
+            "ticker": "HLT",
+            "signal": "LONG",
+            "price": 320.489990234375,
+            "supertrend": 298.9493844696185,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 33.755122546114,
+            "avg_giveback": -18.189956609092864
         },
         {
             "ticker": "AMD",
             "signal": "LONG",
             "price": 476.1499938964844,
             "supertrend": 368.9835597472518,
-            "date": "2026-07-27"
-        },
-        {
-            "ticker": "JPM",
-            "signal": "LONG",
-            "price": 351.7900085449219,
-            "supertrend": 303.97873418484346,
-            "date": "2026-07-27"
-        },
-        {
-            "ticker": "SYK",
-            "signal": "SHORT",
-            "price": 325.70001220703125,
-            "supertrend": 351.31416894704,
-            "date": "2026-07-27"
-        },
-        {
-            "ticker": "V",
-            "signal": "LONG",
-            "price": 366.1300048828125,
-            "supertrend": 316.3095262767303,
-            "date": "2026-07-27"
-        },
-        {
-            "ticker": "WELL",
-            "signal": "LONG",
-            "price": 234.44000244140625,
-            "supertrend": 209.70987379903926,
-            "date": "2026-07-27"
-        },
-        {
-            "ticker": "HLT",
-            "signal": "LONG",
-            "price": 320.489990234375,
-            "supertrend": 298.9493845556418,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 63.25722537160937,
+            "avg_giveback": -29.880392989389843
         },
         {
             "ticker": "NVDA",
             "signal": "LONG",
             "price": 200.75,
-            "supertrend": 176.32643879517366,
-            "date": "2026-07-27"
+            "supertrend": 176.32643880477445,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 166.70259675614034,
+            "avg_giveback": -31.56578229855408
+        },
+        {
+            "ticker": "FANG",
+            "signal": "LONG",
+            "price": 202.9499969482422,
+            "supertrend": 157.8740199557694,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 25.32243302686244,
+            "avg_giveback": -20.781918515275777
+        },
+        {
+            "ticker": "V",
+            "signal": "LONG",
+            "price": 366.1300048828125,
+            "supertrend": 316.3095259129942,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 19.78154997931695,
+            "avg_giveback": -11.350138498306732
+        },
+        {
+            "ticker": "SYK",
+            "signal": "SHORT",
+            "price": 325.70001220703125,
+            "supertrend": 351.3141729503451,
+            "date": "2026-07-27",
+            "win_rate": 100.0,
+            "avg_profit": 14.620170157168378,
+            "avg_giveback": -14.797136687577492
+        },
+        {
+            "ticker": "RACE.MI",
+            "signal": "NEW BUY",
+            "price": 340.1000061035156,
+            "supertrend": 270.63414068695306,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 29.671850081531893,
+            "avg_giveback": -17.264451838753384
+        },
+        {
+            "ticker": "BMED.MI",
+            "signal": "LONG",
+            "price": 23.170000076293945,
+            "supertrend": 19.70269218619087,
+            "date": "2026-07-27",
+            "win_rate": 85.71428571428571,
+            "avg_profit": 19.782069966612465,
+            "avg_giveback": -15.906081130890284
         },
         {
             "ticker": "AJG",
             "signal": "LONG",
             "price": 249.4199981689453,
-            "supertrend": 207.29264733843496,
-            "date": "2026-07-27"
+            "supertrend": 207.29264730658878,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 36.70545262489657,
+            "avg_giveback": -14.304317133735015
+        },
+        {
+            "ticker": "WELL",
+            "signal": "LONG",
+            "price": 234.44000244140625,
+            "supertrend": 209.70987377749253,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 76.1462000299943,
+            "avg_giveback": -13.24952182451004
         },
         {
             "ticker": "AFL",
             "signal": "LONG",
             "price": 127.4800033569336,
-            "supertrend": 114.23232261284059,
-            "date": "2026-07-27"
+            "supertrend": 114.23232259950922,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 13.67326312293268,
+            "avg_giveback": -12.073618523111918
         },
         {
             "ticker": "MOS",
             "signal": "SHORT",
             "price": 22.1200008392334,
-            "supertrend": 27.82684157749434,
-            "date": "2026-07-27"
+            "supertrend": 27.826841651059482,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 71.26266102633556,
+            "avg_giveback": -27.446675658827917
         },
         {
             "ticker": "CMS",
             "signal": "LONG",
             "price": 71.98999786376953,
-            "supertrend": 69.96467283105929,
-            "date": "2026-07-27"
+            "supertrend": 69.9646726854599,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 21.727340831104822,
+            "avg_giveback": -12.846228548828106
         },
         {
             "ticker": "KLAC",
             "signal": "LONG",
             "price": 182.82000732421875,
-            "supertrend": 182.46643647754786,
-            "date": "2026-07-27"
+            "supertrend": 182.46643635164523,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 51.63306403611556,
+            "avg_giveback": -24.52003421130043
         },
         {
             "ticker": "APP",
             "signal": "SHORT",
             "price": 395.8999938964844,
             "supertrend": 616.5251123131934,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 346.108645959637,
+            "avg_giveback": -41.57328667607697
         },
         {
             "ticker": "AVGO",
             "signal": "LONG",
             "price": 389.2799987792969,
-            "supertrend": 333.8221487175517,
-            "date": "2026-07-27"
+            "supertrend": 333.82215160254395,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 76.64261002177322,
+            "avg_giveback": -22.874731645414094
         },
         {
             "ticker": "NDAQ",
             "signal": "SHORT",
             "price": 94.19000244140625,
-            "supertrend": 96.17441983212139,
-            "date": "2026-07-27"
+            "supertrend": 96.1744182694868,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 19.9806511759209,
+            "avg_giveback": -15.867541910776852
         },
         {
             "ticker": "EME",
             "signal": "LONG",
             "price": 797.4299926757812,
-            "supertrend": 743.0695662374824,
-            "date": "2026-07-27"
+            "supertrend": 743.0695609818031,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 39.4189389386266,
+            "avg_giveback": -17.753169723003694
         },
         {
             "ticker": "WRB",
             "signal": "LONG",
             "price": 72.54000091552734,
-            "supertrend": 64.10760417702971,
-            "date": "2026-07-27"
+            "supertrend": 64.10760417818025,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 16.190530060151943,
+            "avg_giveback": -13.629233234740337
         },
         {
             "ticker": "OXY",
             "signal": "SHORT",
             "price": 57.06999969482422,
-            "supertrend": 62.0890321054077,
-            "date": "2026-07-27"
+            "supertrend": 62.08903220550821,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 24.693257854292423,
+            "avg_giveback": -21.188861830080448
         },
         {
             "ticker": "CVNA",
             "signal": "SHORT",
             "price": 62.36000061035156,
             "supertrend": 89.0746920430864,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 213.59745584738005,
+            "avg_giveback": -36.716004222787575
         },
         {
             "ticker": "D",
             "signal": "LONG",
             "price": 69.16999816894531,
-            "supertrend": 63.318900374685256,
-            "date": "2026-07-27"
+            "supertrend": 63.31890036800059,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 26.203805177684497,
+            "avg_giveback": -11.661690362582132
         },
         {
             "ticker": "META",
             "signal": "SHORT",
             "price": 556.7100219726562,
-            "supertrend": 696.5509493781217,
-            "date": "2026-07-27"
+            "supertrend": 696.550948896693,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 67.10062118411729,
+            "avg_giveback": -16.63785823458601
         },
         {
             "ticker": "MU",
             "signal": "LONG",
             "price": 823.030029296875,
-            "supertrend": 725.0393655123061,
-            "date": "2026-07-27"
+            "supertrend": 725.0393657642537,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 134.57109662430963,
+            "avg_giveback": -31.572423015648
         },
         {
             "ticker": "TFC",
             "signal": "LONG",
             "price": 51.84000015258789,
-            "supertrend": 44.66101986925953,
-            "date": "2026-07-27"
+            "supertrend": 44.66101988267298,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 9.562323327223572,
+            "avg_giveback": -14.694081635404807
         },
         {
             "ticker": "STX",
             "signal": "LONG",
             "price": 856.1300048828125,
-            "supertrend": 765.3036590432723,
-            "date": "2026-07-27"
+            "supertrend": 765.3036633651018,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 138.34231160768036,
+            "avg_giveback": -25.036013013889402
         },
         {
             "ticker": "AZO",
             "signal": "SHORT",
             "price": 3016.25,
             "supertrend": 3633.500925802705,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 20.724987697138367,
+            "avg_giveback": -16.297165355581132
+        },
+        {
+            "ticker": "ENEL.MI",
+            "signal": "LONG",
+            "price": 9.798999786376953,
+            "supertrend": 8.84526493677356,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 38.275356482805236,
+            "avg_giveback": -11.060335102251722
         },
         {
             "ticker": "ACGL",
             "signal": "LONG",
             "price": 100.52999877929688,
             "supertrend": 89.12214588737768,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 47.32387705530352,
+            "avg_giveback": -13.233470528955188
         },
         {
             "ticker": "GRMN",
             "signal": "LONG",
             "price": 293.7799987792969,
-            "supertrend": 214.75631187543638,
-            "date": "2026-07-27"
+            "supertrend": 214.75631192948677,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 29.44895072379103,
+            "avg_giveback": -15.25723031761321
         },
         {
             "ticker": "GL",
             "signal": "LONG",
             "price": 182.25,
-            "supertrend": 159.5636512460237,
-            "date": "2026-07-27"
+            "supertrend": 159.56365053102488,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 20.301628796384293,
+            "avg_giveback": -12.404594474550738
         },
         {
             "ticker": "CRH",
             "signal": "SHORT",
             "price": 95.01000213623047,
-            "supertrend": 122.93112325347163,
-            "date": "2026-07-27"
+            "supertrend": 122.93212429139938,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 31.966397486786548,
+            "avg_giveback": -18.30079133125621
         },
         {
             "ticker": "STT",
             "signal": "LONG",
             "price": 184.16000366210938,
-            "supertrend": 158.34568272236484,
-            "date": "2026-07-27"
+            "supertrend": 158.34568272889203,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 27.077291384275053,
+            "avg_giveback": -17.46930908271707
         },
         {
             "ticker": "INTU",
             "signal": "SHORT",
             "price": 316.07000732421875,
-            "supertrend": 397.3613050502274,
-            "date": "2026-07-27"
+            "supertrend": 397.3613040652881,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 22.901452712215125,
+            "avg_giveback": -21.694863172207114
         },
         {
             "ticker": "TRV",
             "signal": "LONG",
             "price": 374.3599853515625,
-            "supertrend": 327.2578175540784,
-            "date": "2026-07-27"
+            "supertrend": 327.2578176097726,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 16.897114077770695,
+            "avg_giveback": -11.022748779881141
         },
         {
             "ticker": "WSM",
             "signal": "LONG",
             "price": 228.66000366210938,
-            "supertrend": 185.59408222724073,
-            "date": "2026-07-27"
+            "supertrend": 185.59408326359934,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 54.224557383781836,
+            "avg_giveback": -19.949065588537255
         },
         {
             "ticker": "LRCX",
             "signal": "LONG",
             "price": 293.0199890136719,
-            "supertrend": 281.0313975998348,
-            "date": "2026-07-27"
+            "supertrend": 281.0313981261759,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 62.35943133512075,
+            "avg_giveback": -27.899844281990354
         },
         {
             "ticker": "IDXX",
             "signal": "SHORT",
             "price": 559.0700073242188,
             "supertrend": 645.0490135517979,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 25.456458129280275,
+            "avg_giveback": -18.115749702028847
         },
         {
             "ticker": "BR",
             "signal": "SHORT",
             "price": 153.9499969482422,
-            "supertrend": 170.87446285583556,
-            "date": "2026-07-27"
+            "supertrend": 170.87446280568724,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 20.26895421301663,
+            "avg_giveback": -15.483742656927038
         },
         {
             "ticker": "FISV",
             "signal": "SHORT",
             "price": 53.939998626708984,
             "supertrend": 62.66859794776819,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 19.89082464531746,
+            "avg_giveback": -15.465434134967005
         },
         {
             "ticker": "VRT",
             "signal": "NEW SELL",
             "price": 241.57000732421875,
-            "supertrend": 386.741695543152,
-            "date": "2026-07-27"
+            "supertrend": 386.74169693553324,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 96.94100138509549,
+            "avg_giveback": -32.1774155735061
         },
         {
             "ticker": "AMAT",
             "signal": "LONG",
             "price": 507.6700134277344,
-            "supertrend": 465.3360001420356,
-            "date": "2026-07-27"
+            "supertrend": 465.3359993699964,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 67.21939430763103,
+            "avg_giveback": -29.432618052252973
         },
         {
             "ticker": "GWW",
             "signal": "LONG",
             "price": 1382.219970703125,
-            "supertrend": 1197.1185569332147,
-            "date": "2026-07-27"
+            "supertrend": 1197.1185570346097,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 20.063773617727403,
+            "avg_giveback": -13.295115583271347
         },
         {
             "ticker": "FIX",
             "signal": "LONG",
             "price": 1729.68994140625,
-            "supertrend": 1545.08781972155,
-            "date": "2026-07-27"
+            "supertrend": 1545.0878195634198,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 63.27628820615805,
+            "avg_giveback": -19.75271507268923
+        },
+        {
+            "ticker": "LDO.MI",
+            "signal": "SHORT",
+            "price": 55.119998931884766,
+            "supertrend": 62.247598052023875,
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 81.86122938575829,
+            "avg_giveback": -24.589413478900216
         },
         {
             "ticker": "ARES",
             "signal": "SHORT",
             "price": 128.08999633789062,
-            "supertrend": 140.05945260805328,
-            "date": "2026-07-27"
+            "supertrend": 140.05945166095395,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 52.88776219224237,
+            "avg_giveback": -22.174480995502847
         },
         {
             "ticker": "WDC",
             "signal": "SHORT",
             "price": 544.8400268554688,
-            "supertrend": 808.1937458160623,
-            "date": "2026-07-27"
+            "supertrend": 808.1937458124718,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 145.56592600262104,
+            "avg_giveback": -32.39741504272878
         },
         {
             "ticker": "TRGP",
             "signal": "LONG",
             "price": 270.3699951171875,
-            "supertrend": 233.55451967250852,
-            "date": "2026-07-27"
+            "supertrend": 233.55451977779626,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 60.84705020699147,
+            "avg_giveback": -20.118359670125148
+        },
+        {
+            "ticker": "PRY.MI",
+            "signal": "LONG",
+            "price": 120.19999694824219,
+            "supertrend": 119.2412379786685,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 35.34738890630954,
+            "avg_giveback": -22.917269721687905
         },
         {
             "ticker": "BSX",
             "signal": "SHORT",
             "price": 46.72999954223633,
             "supertrend": 55.73382272988033,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 23.311571469022034,
+            "avg_giveback": -16.795111214296526
         },
         {
             "ticker": "OKE",
             "signal": "LONG",
             "price": 90.80999755859375,
-            "supertrend": 76.54459948600386,
-            "date": "2026-07-27"
+            "supertrend": 76.54459948927827,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 21.19234611359001,
+            "avg_giveback": -16.430132060387255
         },
         {
             "ticker": "FLEX",
             "signal": "LONG",
             "price": 113.75,
             "supertrend": 113.45386384605027,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 41.94105199487816,
+            "avg_giveback": -24.320042107360532
         },
         {
             "ticker": "CPT",
             "signal": "LONG",
             "price": 110.80999755859375,
-            "supertrend": 100.94519252219774,
-            "date": "2026-07-27"
+            "supertrend": 100.94519268760524,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 10.769754781668901,
+            "avg_giveback": -12.166237005927576
         },
         {
             "ticker": "MAA",
             "signal": "LONG",
             "price": 132.33999633789062,
-            "supertrend": 120.52316618168207,
-            "date": "2026-07-27"
+            "supertrend": 120.52316624912503,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 15.595543126674539,
+            "avg_giveback": -12.256708779643482
+        },
+        {
+            "ticker": "G.MI",
+            "signal": "LONG",
+            "price": 43.9900016784668,
+            "supertrend": 39.102689271822626,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 33.33960865997828,
+            "avg_giveback": -10.58456764203573
         },
         {
             "ticker": "KKR",
             "signal": "SHORT",
             "price": 101.43000030517578,
-            "supertrend": 116.81887173491913,
-            "date": "2026-07-27"
+            "supertrend": 116.81887179705319,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 45.32707332627278,
+            "avg_giveback": -20.95916525597789
         },
         {
             "ticker": "ETR",
             "signal": "LONG",
             "price": 107.62000274658203,
-            "supertrend": 100.4233392744174,
-            "date": "2026-07-27"
+            "supertrend": 100.42333939147235,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 41.57319182567233,
+            "avg_giveback": -13.63089034774967
         },
         {
             "ticker": "BRK-B",
             "signal": "SHORT",
             "price": 511.5400085449219,
             "supertrend": 516.4430756869066,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 14.526561330337124,
+            "avg_giveback": -11.37836700854339
         },
         {
             "ticker": "FITB",
             "signal": "LONG",
             "price": 56.5,
-            "supertrend": 48.550895012640616,
-            "date": "2026-07-27"
+            "supertrend": 48.55089511551965,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 20.394656789926835,
+            "avg_giveback": -16.66575881219842
         },
         {
             "ticker": "TDG",
             "signal": "SHORT",
             "price": 1254.3800048828125,
-            "supertrend": 1376.0271725312946,
-            "date": "2026-07-27"
+            "supertrend": 1376.027172532745,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 41.6403460757482,
+            "avg_giveback": -17.323657144648752
         },
         {
             "ticker": "HIG",
             "signal": "LONG",
             "price": 141.91000366210938,
-            "supertrend": 124.79187507981482,
-            "date": "2026-07-27"
+            "supertrend": 124.79187518583677,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 18.870254501151013,
+            "avg_giveback": -14.200617259629492
         },
         {
             "ticker": "KO",
             "signal": "LONG",
             "price": 87.58999633789062,
-            "supertrend": 75.2020393535864,
-            "date": "2026-07-27"
+            "supertrend": 75.2020393730853,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 9.611174428766239,
+            "avg_giveback": -9.726085375506925
         },
         {
             "ticker": "LLY",
             "signal": "LONG",
             "price": 1148.8399658203125,
-            "supertrend": 975.2976201359193,
-            "date": "2026-07-27"
+            "supertrend": 975.2976200773713,
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 31.796260126815184,
+            "avg_giveback": -15.764868731163478
         },
         {
             "ticker": "ANET",
             "signal": "LONG",
             "price": 180.35000610351562,
             "supertrend": 126.1062597242885,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 42.444409479424266,
+            "avg_giveback": -21.371805483705973
+        },
+        {
+            "ticker": "TRN.MI",
+            "signal": "LONG",
+            "price": 9.972000122070312,
+            "supertrend": 9.220497465041952,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 14.864474926094568,
+            "avg_giveback": -15.324104378780904
         },
         {
             "ticker": "GS",
             "signal": "LONG",
             "price": 1018.3800048828125,
-            "supertrend": 915.318270670766,
-            "date": "2026-07-27"
+            "supertrend": 915.318270087526,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 19.34234101584889,
+            "avg_giveback": -17.74676596048401
         },
         {
             "ticker": "CRM",
             "signal": "SHORT",
             "price": 184.02000427246094,
-            "supertrend": 208.54792722270264,
-            "date": "2026-07-27"
+            "supertrend": 208.54792732992308,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 16.498282465058733,
+            "avg_giveback": -22.871303965654295
         },
         {
             "ticker": "JBL",
             "signal": "LONG",
             "price": 315.04998779296875,
-            "supertrend": 297.03194031383157,
-            "date": "2026-07-27"
+            "supertrend": 297.03194031800683,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 34.480507150285575,
+            "avg_giveback": -21.08246573213409
         },
         {
             "ticker": "TSN",
             "signal": "SHORT",
             "price": 57.959999084472656,
-            "supertrend": 66.64025050491571,
-            "date": "2026-07-27"
+            "supertrend": 66.6402505081513,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 13.159184758965317,
+            "avg_giveback": -16.71830404520643
         },
         {
             "ticker": "WMB",
             "signal": "LONG",
             "price": 71.54000091552734,
-            "supertrend": 66.58571700427699,
-            "date": "2026-07-27"
+            "supertrend": 66.58571710184283,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 29.87041462923693,
+            "avg_giveback": -14.635449663178516
         },
         {
             "ticker": "ON",
             "signal": "SHORT",
             "price": 81.61000061035156,
             "supertrend": 125.6032917799662,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 40.20724397935644,
+            "avg_giveback": -29.020073075986407
         },
         {
             "ticker": "TT",
             "signal": "LONG",
             "price": 454.95001220703125,
-            "supertrend": 405.738666881425,
-            "date": "2026-07-27"
+            "supertrend": 405.73866865997803,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 28.356436209300096,
+            "avg_giveback": -15.138821431122858
+        },
+        {
+            "ticker": "A2A.MI",
+            "signal": "SHORT",
+            "price": 2.2690000534057617,
+            "supertrend": 2.4549047762692124,
+            "date": "2026-07-27",
+            "win_rate": 85.71428571428571,
+            "avg_profit": 12.701644358767124,
+            "avg_giveback": -14.92631787007754
         },
         {
             "ticker": "COR",
             "signal": "SHORT",
             "price": 311.3399963378906,
-            "supertrend": 323.9144967526189,
-            "date": "2026-07-27"
+            "supertrend": 323.914496811508,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 28.661636578205375,
+            "avg_giveback": -16.191179058729983
         },
         {
             "ticker": "MPC",
             "signal": "LONG",
             "price": 316.4700012207031,
-            "supertrend": 257.2165236098599,
-            "date": "2026-07-27"
+            "supertrend": 257.2165238816282,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 38.40430872699742,
+            "avg_giveback": -18.63652245180001
+        },
+        {
+            "ticker": "BC.MI",
+            "signal": "SHORT",
+            "price": 87.91999816894531,
+            "supertrend": 89.32476925631232,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 12.554221554847885,
+            "avg_giveback": -24.11996730576906
         },
         {
             "ticker": "DELL",
             "signal": "LONG",
             "price": 405.3699951171875,
-            "supertrend": 299.0973090290521,
-            "date": "2026-07-27"
+            "supertrend": 299.09730825327216,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 55.82575026706007,
+            "avg_giveback": -25.86154195863109
         },
         {
             "ticker": "FSLR",
             "signal": "SHORT",
             "price": 211.02999877929688,
             "supertrend": 284.9878955555049,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 24.00774217627025,
+            "avg_giveback": -30.594368761555597
         },
         {
             "ticker": "ORLY",
             "signal": "SHORT",
             "price": 89.3499984741211,
             "supertrend": 101.23404782441557,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 21.17445447433561,
+            "avg_giveback": -15.952002130297348
         },
         {
             "ticker": "AIZ",
             "signal": "LONG",
             "price": 279.19000244140625,
-            "supertrend": 248.27073655767344,
-            "date": "2026-07-27"
+            "supertrend": 248.27073652433904,
+            "date": "2026-07-27",
+            "win_rate": 88.88888888888889,
+            "avg_profit": 8.963725812502169,
+            "avg_giveback": -12.289275095443784
+        },
+        {
+            "ticker": "HER.MI",
+            "signal": "SHORT",
+            "price": 3.7920000553131104,
+            "supertrend": 4.070342447230455,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 18.30943300790927,
+            "avg_giveback": -17.20618971888886
         },
         {
             "ticker": "MRNA",
             "signal": "LONG",
             "price": 54.81999969482422,
             "supertrend": 46.74517029866085,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 84.71744803844642,
+            "avg_giveback": -44.22646370581821
         },
         {
             "ticker": "ROST",
             "signal": "LONG",
             "price": 251.07000732421875,
-            "supertrend": 206.70699225827948,
-            "date": "2026-07-27"
+            "supertrend": 206.7069921047811,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 20.722974650631247,
+            "avg_giveback": -14.804994025486337
         },
         {
             "ticker": "BX",
             "signal": "SHORT",
             "price": 127.75,
-            "supertrend": 139.674509298602,
-            "date": "2026-07-27"
+            "supertrend": 139.67450919751138,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 39.13069398375625,
+            "avg_giveback": -20.04126556178139
         },
         {
             "ticker": "BRO",
             "signal": "LONG",
             "price": 70.4000015258789,
-            "supertrend": 57.02692311310803,
-            "date": "2026-07-27"
+            "supertrend": 57.026923128149036,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 25.435291635492575,
+            "avg_giveback": -14.406794501758114
         },
         {
             "ticker": "LYV",
             "signal": "LONG",
             "price": 174.1300048828125,
             "supertrend": 150.58353443694216,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 14.402502554397683,
+            "avg_giveback": -19.040116486056377
         },
         {
             "ticker": "AMP",
             "signal": "LONG",
             "price": 545.8400268554688,
-            "supertrend": 459.0945070362849,
-            "date": "2026-07-27"
+            "supertrend": 459.09450727029866,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 20.93117074474388,
+            "avg_giveback": -15.65976032088559
         },
         {
             "ticker": "ERIE",
             "signal": "SHORT",
             "price": 242.0399932861328,
-            "supertrend": 266.5755400463185,
-            "date": "2026-07-27"
+            "supertrend": 266.57554130094815,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 13.235190799241305,
+            "avg_giveback": -19.240774818978696
         },
         {
             "ticker": "COST",
             "signal": "SHORT",
             "price": 951.8900146484375,
-            "supertrend": 1072.1875784618428,
-            "date": "2026-07-27"
+            "supertrend": 1072.1875783653622,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 18.629633713792515,
+            "avg_giveback": -15.398288117601783
         },
         {
             "ticker": "SMCI",
             "signal": "SHORT",
             "price": 28.399999618530273,
             "supertrend": 44.82969877364744,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 28.57142857142857,
+            "avg_profit": 123.11327298821236,
+            "avg_giveback": -37.17786178369336
         },
         {
             "ticker": "URI",
             "signal": "LONG",
             "price": 1079.260009765625,
-            "supertrend": 906.0622350250552,
-            "date": "2026-07-27"
+            "supertrend": 906.0622351425745,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 24.67937093223238,
+            "avg_giveback": -20.867722075717282
         },
         {
             "ticker": "WEC",
             "signal": "LONG",
             "price": 109.41999816894531,
-            "supertrend": 104.25219242481882,
-            "date": "2026-07-27"
+            "supertrend": 104.25219264927716,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 15.11274614210521,
+            "avg_giveback": -11.305984021465896
         },
         {
             "ticker": "PWR",
             "signal": "LONG",
             "price": 667.3599853515625,
-            "supertrend": 623.957121881485,
-            "date": "2026-07-27"
+            "supertrend": 623.9571215614513,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 36.93659739814891,
+            "avg_giveback": -20.622786262345297
         },
         {
             "ticker": "FTNT",
             "signal": "LONG",
             "price": 161.9499969482422,
             "supertrend": 131.05568983162226,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 34.47095419977953,
+            "avg_giveback": -21.574070902201452
         },
         {
             "ticker": "CINF",
             "signal": "LONG",
             "price": 177.67999267578125,
-            "supertrend": 162.43356081451645,
-            "date": "2026-07-27"
+            "supertrend": 162.43356082130097,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 17.251482891589575,
+            "avg_giveback": -16.597649331664282
         },
         {
             "ticker": "CME",
             "signal": "SHORT",
             "price": 267.7900085449219,
-            "supertrend": 284.6972470994686,
-            "date": "2026-07-27"
+            "supertrend": 284.6972470792666,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 24.415013182378544,
+            "avg_giveback": -20.362279363223674
         },
         {
             "ticker": "CB",
             "signal": "LONG",
             "price": 350.67999267578125,
-            "supertrend": 308.5638204416397,
-            "date": "2026-07-27"
+            "supertrend": 308.56382044168834,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 14.547517415245997,
+            "avg_giveback": -13.114411913845384
         },
         {
             "ticker": "TSLA",
             "signal": "SHORT",
             "price": 311.2099914550781,
             "supertrend": 424.7776193838308,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 44.617915251411596,
+            "avg_giveback": -34.41726925873921
         },
         {
             "ticker": "NUE",
             "signal": "LONG",
             "price": 257.2900085449219,
-            "supertrend": 212.38604119333723,
-            "date": "2026-07-27"
+            "supertrend": 212.38604119692863,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 30.87458755326035,
+            "avg_giveback": -19.093032282880497
         },
         {
             "ticker": "LIN",
             "signal": "LONG",
             "price": 478.3800048828125,
-            "supertrend": 461.6526732932372,
-            "date": "2026-07-27"
+            "supertrend": 461.6526730015293,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 15.121415326646906,
+            "avg_giveback": -13.001492806400417
         },
         {
             "ticker": "ABT",
             "signal": "LONG",
             "price": 105.69999694824219,
-            "supertrend": 87.67705205567877,
-            "date": "2026-07-27"
+            "supertrend": 87.6770520854328,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 16.69304644462831,
+            "avg_giveback": -14.431134914907485
         },
         {
             "ticker": "WFC",
             "signal": "SHORT",
             "price": 86.44999694824219,
-            "supertrend": 88.73908991946632,
-            "date": "2026-07-27"
+            "supertrend": 88.73909001182717,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 12.0477473942403,
+            "avg_giveback": -19.04044542250462
         },
         {
             "ticker": "CSCO",
             "signal": "LONG",
             "price": 115.98999786376953,
-            "supertrend": 102.42765103916072,
-            "date": "2026-07-27"
+            "supertrend": 102.42765084583397,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 17.203523251018353,
+            "avg_giveback": -16.62223492346186
         },
         {
             "ticker": "EVRG",
             "signal": "LONG",
             "price": 83.01000213623047,
-            "supertrend": 76.86675576694692,
-            "date": "2026-07-27"
+            "supertrend": 76.86675578520612,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 16.246217999107238,
+            "avg_giveback": -11.202140939995076
         },
         {
             "ticker": "HUBB",
             "signal": "LONG",
             "price": 472.54998779296875,
-            "supertrend": 446.6861848937999,
-            "date": "2026-07-27"
+            "supertrend": 446.6861860585914,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 16.26941780363415,
+            "avg_giveback": -18.10968421632307
         },
         {
             "ticker": "NTRS",
             "signal": "LONG",
             "price": 182.19000244140625,
-            "supertrend": 163.1653498082044,
-            "date": "2026-07-27"
+            "supertrend": 163.16534982242953,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 14.223925037490046,
+            "avg_giveback": -18.486426914105188
         },
         {
             "ticker": "GNRC",
             "signal": "SHORT",
             "price": 197.11000061035156,
             "supertrend": 280.20306677786687,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 26.60371062389377,
+            "avg_giveback": -26.15975867321854
         },
         {
             "ticker": "MCK",
             "signal": "SHORT",
             "price": 856.1900024414062,
-            "supertrend": 895.8068545184711,
-            "date": "2026-07-27"
+            "supertrend": 895.8068534372188,
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 40.53175108342435,
+            "avg_giveback": -20.22555401012116
         },
         {
             "ticker": "CRL",
             "signal": "LONG",
             "price": 232.50999450683594,
             "supertrend": 171.3649303648948,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 19.830234149271185,
+            "avg_giveback": -20.34035294681285
         },
         {
             "ticker": "HOOD",
             "signal": "LONG",
             "price": 86.55999755859375,
             "supertrend": 70.52959656018467,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 60.667357868821526,
+            "avg_giveback": -34.383350640592205
         },
         {
             "ticker": "NEM",
             "signal": "SHORT",
             "price": 93.70999908447266,
-            "supertrend": 121.251339714934,
-            "date": "2026-07-27"
+            "supertrend": 121.25133974669197,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 19.200263284080844,
+            "avg_giveback": -25.452564630008716
         },
         {
             "ticker": "CASY",
             "signal": "LONG",
             "price": 871.0,
-            "supertrend": 741.793374853421,
-            "date": "2026-07-27"
+            "supertrend": 741.7933757611613,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 37.20283797732397,
+            "avg_giveback": -15.503152855179708
         },
         {
             "ticker": "TJX",
             "signal": "LONG",
             "price": 157.33999633789062,
-            "supertrend": 144.26535379755092,
-            "date": "2026-07-27"
+            "supertrend": 144.2653537107034,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 27.68733278222644,
+            "avg_giveback": -17.91709680711567
         },
         {
             "ticker": "TMO",
             "signal": "LONG",
             "price": 574.2999877929688,
-            "supertrend": 458.0965786160351,
-            "date": "2026-07-27"
+            "supertrend": 458.09657858015714,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 14.233971927801598,
+            "avg_giveback": -15.055746723088662
         },
         {
             "ticker": "TXT",
             "signal": "LONG",
             "price": 85.26000213623047,
-            "supertrend": 84.24955172294824,
-            "date": "2026-07-27"
+            "supertrend": 84.24955201740491,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 15.147028714734928,
+            "avg_giveback": -16.144449935160857
         },
         {
             "ticker": "ODFL",
             "signal": "LONG",
             "price": 212.13999938964844,
-            "supertrend": 182.97140425056924,
-            "date": "2026-07-27"
+            "supertrend": 182.97140397995844,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 25.31484941782759,
+            "avg_giveback": -18.047369803734806
         },
         {
             "ticker": "PHM",
             "signal": "SHORT",
             "price": 126.47000122070312,
-            "supertrend": 138.66325487384572,
-            "date": "2026-07-27"
+            "supertrend": 138.66325495368773,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 21.58727091766106,
+            "avg_giveback": -20.129646918255464
         },
         {
             "ticker": "EXC",
             "signal": "SHORT",
             "price": 45.81999969482422,
-            "supertrend": 50.205022480581185,
-            "date": "2026-07-27"
+            "supertrend": 50.205022499703084,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 16.544358726019226,
+            "avg_giveback": -14.775135968667858
         },
         {
             "ticker": "CMI",
             "signal": "LONG",
             "price": 634.2000122070312,
-            "supertrend": 569.0377723452397,
-            "date": "2026-07-27"
+            "supertrend": 569.037772609701,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 17.9189404677819,
+            "avg_giveback": -16.287289130641813
         },
         {
             "ticker": "DECK",
             "signal": "LONG",
             "price": 96.87999725341797,
             "supertrend": 93.33147430904441,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 50.2116188982082,
+            "avg_giveback": -25.114030972371076
         },
         {
             "ticker": "INTC",
             "signal": "LONG",
             "price": 90.19999694824219,
-            "supertrend": 84.53100795227695,
-            "date": "2026-07-27"
+            "supertrend": 84.53100795227613,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 30.64948100983497,
+            "avg_giveback": -24.159535073578496
         },
         {
             "ticker": "RMD",
             "signal": "SHORT",
             "price": 210.97999572753906,
-            "supertrend": 231.6947577223882,
-            "date": "2026-07-27"
+            "supertrend": 231.69475769916104,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 16.877212212883485,
+            "avg_giveback": -17.83126874548934
         },
         {
             "ticker": "BLDR",
             "signal": "SHORT",
             "price": 66.44000244140625,
             "supertrend": 97.91183782432398,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 38.029098318844405,
+            "avg_giveback": -22.90200474012624
         },
         {
             "ticker": "LEN",
             "signal": "SHORT",
             "price": 82.3499984741211,
-            "supertrend": 103.08877252869122,
-            "date": "2026-07-27"
+            "supertrend": 103.08877212847622,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 16.602723240456125,
+            "avg_giveback": -22.018180964892526
+        },
+        {
+            "ticker": "UNI.MI",
+            "signal": "LONG",
+            "price": 27.06999969482422,
+            "supertrend": 22.722105368115212,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 28.278631451098168,
+            "avg_giveback": -18.49360312722115
         },
         {
             "ticker": "GE",
             "signal": "LONG",
             "price": 360.07000732421875,
-            "supertrend": 304.18816711938365,
-            "date": "2026-07-27"
+            "supertrend": 304.18816660986204,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 36.60600298007761,
+            "avg_giveback": -22.32076008886033
         },
         {
             "ticker": "TSCO",
             "signal": "SHORT",
             "price": 30.770000457763672,
-            "supertrend": 37.88910951172364,
-            "date": "2026-07-27"
+            "supertrend": 37.88910951765065,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 15.75832362964708,
+            "avg_giveback": -16.56483225670537
         },
         {
             "ticker": "XOM",
             "signal": "SHORT",
             "price": 155.44000244140625,
-            "supertrend": 164.16740463113754,
-            "date": "2026-07-27"
+            "supertrend": 164.1674049749176,
+            "date": "2026-07-27",
+            "win_rate": 33.33333333333333,
+            "avg_profit": 18.455976747993184,
+            "avg_giveback": -15.133324704482993
         },
         {
             "ticker": "TPL",
             "signal": "SHORT",
             "price": 402.5799865722656,
-            "supertrend": 480.79818456180254,
-            "date": "2026-07-27"
+            "supertrend": 480.7981847140391,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 26.809597511104904,
+            "avg_giveback": -28.231550608537564
         },
         {
             "ticker": "HWM",
             "signal": "LONG",
             "price": 282.260009765625,
-            "supertrend": 226.53417369786575,
-            "date": "2026-07-27"
+            "supertrend": 226.53417372744502,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 25.549431885538947,
+            "avg_giveback": -19.884424380137283
+        },
+        {
+            "ticker": "TEN.MI",
+            "signal": "LONG",
+            "price": 24.940000534057617,
+            "supertrend": 22.430059378124355,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 22.319145077394236,
+            "avg_giveback": -20.91911134413258
         },
         {
             "ticker": "DASH",
             "signal": "SHORT",
             "price": 196.16000366210938,
             "supertrend": 210.09301970315033,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 20.868605990467056,
+            "avg_giveback": -25.233271341118837
         },
         {
             "ticker": "PSX",
             "signal": "LONG",
             "price": 211.67999267578125,
-            "supertrend": 172.4209879802218,
-            "date": "2026-07-27"
+            "supertrend": 172.4209877824369,
+            "date": "2026-07-27",
+            "win_rate": 87.5,
+            "avg_profit": 15.989058148090852,
+            "avg_giveback": -19.1856699816208
+        },
+        {
+            "ticker": "ISP.MI",
+            "signal": "LONG",
+            "price": 6.539000034332275,
+            "supertrend": 5.689662202664671,
+            "date": "2026-07-27",
+            "win_rate": 83.33333333333334,
+            "avg_profit": 21.089155717353403,
+            "avg_giveback": -18.333429246786444
         },
         {
             "ticker": "LULU",
             "signal": "SHORT",
             "price": 118.87000274658203,
             "supertrend": 151.4803352503364,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 21.84831778396236,
+            "avg_giveback": -23.588186340259305
         },
         {
             "ticker": "SPGI",
             "signal": "SHORT",
             "price": 411.92999267578125,
-            "supertrend": 455.2833678071158,
-            "date": "2026-07-27"
+            "supertrend": 455.2833702501835,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 13.298648538506056,
+            "avg_giveback": -15.750892160781966
         },
         {
             "ticker": "MCO",
             "signal": "SHORT",
             "price": 478.3800048828125,
-            "supertrend": 518.2748225596179,
-            "date": "2026-07-27"
+            "supertrend": 518.2748225055707,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 17.95166107491378,
+            "avg_giveback": -16.688337304882246
         },
         {
             "ticker": "TER",
             "signal": "LONG",
             "price": 367.69000244140625,
-            "supertrend": 292.6360137754972,
-            "date": "2026-07-27"
+            "supertrend": 292.6360136433849,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 36.49789892213754,
+            "avg_giveback": -27.453522279068032
         },
         {
             "ticker": "HCA",
             "signal": "SHORT",
             "price": 402.5899963378906,
-            "supertrend": 455.2181437083005,
-            "date": "2026-07-27"
+            "supertrend": 455.21814463112116,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 18.39802207623832,
+            "avg_giveback": -18.19526587386952
         },
         {
             "ticker": "ALL",
             "signal": "LONG",
             "price": 264.0799865722656,
-            "supertrend": 228.23166795896523,
-            "date": "2026-07-27"
+            "supertrend": 228.23166796102697,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 21.134707392813958,
+            "avg_giveback": -14.199110548198849
         },
         {
             "ticker": "RSG",
             "signal": "SHORT",
             "price": 210.5500030517578,
-            "supertrend": 229.46463495305818,
-            "date": "2026-07-27"
+            "supertrend": 229.46463259723393,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 16.355408418592553,
+            "avg_giveback": -12.72388155648472
         },
         {
             "ticker": "CTVA",
             "signal": "LONG",
             "price": 78.70999908447266,
-            "supertrend": 75.83412475840629,
-            "date": "2026-07-27"
+            "supertrend": 75.83412488694348,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 15.422988854864647,
+            "avg_giveback": -17.135797834677447
         },
         {
             "ticker": "FE",
             "signal": "SHORT",
             "price": 48.310001373291016,
-            "supertrend": 50.77454818230633,
-            "date": "2026-07-27"
+            "supertrend": 50.774548196031475,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 11.325579256741864,
+            "avg_giveback": -14.266043822360617
         },
         {
             "ticker": "NI",
             "signal": "LONG",
             "price": 44.43000030517578,
-            "supertrend": 42.3705959756216,
-            "date": "2026-07-27"
+            "supertrend": 42.370596537309915,
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 13.633440934090027,
+            "avg_giveback": -12.847166446531011
         },
         {
             "ticker": "DHI",
             "signal": "SHORT",
             "price": 143.05999755859375,
-            "supertrend": 168.57018936264166,
-            "date": "2026-07-27"
+            "supertrend": 168.5701893968008,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 15.079237865360467,
+            "avg_giveback": -19.460365821169347
         },
         {
             "ticker": "BNY",
             "signal": "LONG",
             "price": 156.3300018310547,
-            "supertrend": 137.79802957847437,
-            "date": "2026-07-27"
+            "supertrend": 137.79803001316563,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 20.274607105097466,
+            "avg_giveback": -15.543749706277707
         },
         {
             "ticker": "AME",
             "signal": "LONG",
             "price": 241.7100067138672,
-            "supertrend": 206.70918268377665,
-            "date": "2026-07-27"
+            "supertrend": 206.70918251486742,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 11.939028773208877,
+            "avg_giveback": -11.485926207073808
         },
         {
             "ticker": "LNT",
             "signal": "LONG",
             "price": 70.77999877929688,
-            "supertrend": 67.82540250148645,
-            "date": "2026-07-27"
+            "supertrend": 67.82540240926377,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 8.13629042646902,
+            "avg_giveback": -12.051754832474426
         },
         {
             "ticker": "LITE",
             "signal": "LONG",
             "price": 713.9400024414062,
             "supertrend": 584.9524111875226,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 27.27272727272727,
+            "avg_profit": 52.57855400868392,
+            "avg_giveback": -30.652282759596645
         },
         {
             "ticker": "ESS",
             "signal": "LONG",
             "price": 284.1400146484375,
-            "supertrend": 261.90502734677915,
-            "date": "2026-07-27"
+            "supertrend": 261.905027007642,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 9.901240266990367,
+            "avg_giveback": -12.826256818570403
         },
         {
             "ticker": "PNC",
             "signal": "LONG",
             "price": 249.8699951171875,
-            "supertrend": 220.18337521076623,
-            "date": "2026-07-27"
+            "supertrend": 220.18337562432174,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 11.901813430009732,
+            "avg_giveback": -14.678194150631377
         },
         {
             "ticker": "C",
             "signal": "LONG",
             "price": 132.4499969482422,
-            "supertrend": 120.64338085919643,
-            "date": "2026-07-27"
+            "supertrend": 120.64338093429387,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 18.864846168416825,
+            "avg_giveback": -16.136104809724387
         },
         {
             "ticker": "APO",
             "signal": "LONG",
             "price": 125.58999633789062,
-            "supertrend": 109.95413182892449,
-            "date": "2026-07-27"
+            "supertrend": 109.9541316119544,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 16.187325858008773,
+            "avg_giveback": -19.296958254404224
         },
         {
             "ticker": "EBAY",
             "signal": "LONG",
             "price": 114.01000213623047,
-            "supertrend": 94.62022156476814,
-            "date": "2026-07-27"
+            "supertrend": 94.62022162159029,
+            "date": "2026-07-27",
+            "win_rate": 87.5,
+            "avg_profit": 8.896136541047046,
+            "avg_giveback": -18.162968648200163
         },
         {
             "ticker": "VST",
             "signal": "SHORT",
             "price": 148.19000244140625,
-            "supertrend": 192.36185057247022,
-            "date": "2026-07-27"
+            "supertrend": 192.36185055889413,
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 20.692067578440717,
+            "avg_giveback": -24.760216311416013
         },
         {
             "ticker": "VICI",
             "signal": "SHORT",
             "price": 26.350000381469727,
-            "supertrend": 29.973472846655966,
-            "date": "2026-07-27"
+            "supertrend": 29.973474196253967,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 8.647493978619021,
+            "avg_giveback": -13.97584056635502
         },
         {
             "ticker": "EQR",
             "signal": "LONG",
             "price": 66.44999694824219,
-            "supertrend": 60.653691649758855,
-            "date": "2026-07-27"
+            "supertrend": 60.653691643693634,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 11.410806614086484,
+            "avg_giveback": -13.401562668995668
         },
         {
             "ticker": "DGX",
             "signal": "LONG",
             "price": 233.00999450683594,
-            "supertrend": 192.02470096470148,
-            "date": "2026-07-27"
+            "supertrend": 192.02470079923788,
+            "date": "2026-07-27",
+            "win_rate": 33.33333333333333,
+            "avg_profit": 13.112009834435675,
+            "avg_giveback": -14.800018103464271
         },
         {
             "ticker": "FFIV",
             "signal": "LONG",
             "price": 402.57000732421875,
             "supertrend": 343.8347432106792,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 11.823052337085516,
+            "avg_giveback": -19.398840182675432
+        },
+        {
+            "ticker": "BZU.MI",
+            "signal": "SHORT",
+            "price": 41.11000061035156,
+            "supertrend": 51.02585640237196,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 15.765559440321192,
+            "avg_giveback": -19.95345955522691
         },
         {
             "ticker": "DD",
             "signal": "SHORT",
             "price": 137.0,
-            "supertrend": 159.79113582911276,
-            "date": "2026-07-27"
+            "supertrend": 159.79113698029664,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 14.80322006300436,
+            "avg_giveback": -16.72558798931104
         },
         {
             "ticker": "CHD",
             "signal": "LONG",
             "price": 98.80999755859375,
-            "supertrend": 90.94379406074272,
-            "date": "2026-07-27"
+            "supertrend": 90.94379405788666,
+            "date": "2026-07-27",
+            "win_rate": 85.71428571428571,
+            "avg_profit": 5.793360366239762,
+            "avg_giveback": -13.666981328483299
         },
         {
             "ticker": "MRVL",
             "signal": "SHORT",
             "price": 187.55999755859375,
-            "supertrend": 300.3584642548607,
-            "date": "2026-07-27"
+            "supertrend": 300.3584641579197,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 24.175717524332573,
+            "avg_giveback": -30.74638385751628
         },
         {
             "ticker": "MS",
             "signal": "LONG",
             "price": 210.4199981689453,
-            "supertrend": 187.05646076291856,
-            "date": "2026-07-27"
+            "supertrend": 187.05646067508445,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 13.048560953038866,
+            "avg_giveback": -17.430036997690102
         },
         {
             "ticker": "SHW",
             "signal": "SHORT",
             "price": 340.8500061035156,
-            "supertrend": 357.50575918370987,
-            "date": "2026-07-27"
+            "supertrend": 357.5057587920886,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 12.457709138407896,
+            "avg_giveback": -14.716325099588701
         },
         {
             "ticker": "TKO",
             "signal": "LONG",
             "price": 181.80999755859375,
-            "supertrend": 178.1822032756024,
-            "date": "2026-07-27"
+            "supertrend": 178.182200215522,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 13.807212156340807,
+            "avg_giveback": -23.750816471893266
         },
         {
             "ticker": "PNR",
             "signal": "SHORT",
             "price": 65.44000244140625,
-            "supertrend": 80.75611502676715,
-            "date": "2026-07-27"
+            "supertrend": 80.75611487968511,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 15.614902544004346,
+            "avg_giveback": -17.49296168384103
         },
         {
             "ticker": "NTAP",
             "signal": "LONG",
             "price": 178.5,
-            "supertrend": 132.91624198536903,
-            "date": "2026-07-27"
+            "supertrend": 132.91624186778841,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 21.307024023730367,
+            "avg_giveback": -16.88694150290374
         },
         {
             "ticker": "MPWR",
             "signal": "LONG",
             "price": 1426.030029296875,
-            "supertrend": 1224.259427330354,
-            "date": "2026-07-27"
+            "supertrend": 1224.2594276602526,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 28.526063214398746,
+            "avg_giveback": -27.696108642465383
         },
         {
             "ticker": "CNP",
             "signal": "LONG",
             "price": 42.040000915527344,
-            "supertrend": 39.39190000964931,
-            "date": "2026-07-27"
+            "supertrend": 39.39189998290094,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 13.410442016642566,
+            "avg_giveback": -12.264911313094382
         },
         {
             "ticker": "FICO",
             "signal": "SHORT",
             "price": 1122.969970703125,
             "supertrend": 1489.1739288922272,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 41.836308122425365,
+            "avg_giveback": -24.44736752129046
         },
         {
             "ticker": "RTX",
             "signal": "LONG",
             "price": 215.22000122070312,
-            "supertrend": 181.16542360153773,
-            "date": "2026-07-27"
+            "supertrend": 181.16542362148664,
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 13.273217746739508,
+            "avg_giveback": -13.992433400330883
         },
         {
             "ticker": "L",
             "signal": "LONG",
             "price": 116.01000213623047,
-            "supertrend": 103.5185194065588,
-            "date": "2026-07-27"
+            "supertrend": 103.51851936383645,
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 18.84492608956975,
+            "avg_giveback": -11.985778131659794
         },
         {
             "ticker": "AAPL",
             "signal": "LONG",
             "price": 308.9100036621094,
-            "supertrend": 275.6029489282265,
-            "date": "2026-07-27"
+            "supertrend": 275.6029491422891,
+            "date": "2026-07-27",
+            "win_rate": 70.0,
+            "avg_profit": 12.566900123221286,
+            "avg_giveback": -15.386437636454572
         },
         {
             "ticker": "DVN",
             "signal": "LONG",
             "price": 45.130001068115234,
-            "supertrend": 39.769689132074454,
-            "date": "2026-07-27"
+            "supertrend": 39.76968919335087,
+            "date": "2026-07-27",
+            "win_rate": 28.57142857142857,
+            "avg_profit": 39.76544046122957,
+            "avg_giveback": -24.103019330538192
         },
         {
             "ticker": "FRT",
             "signal": "LONG",
             "price": 124.08999633789062,
-            "supertrend": 112.21935341393862,
-            "date": "2026-07-27"
+            "supertrend": 112.21935338727448,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 7.735328492349355,
+            "avg_giveback": -12.558434218903544
         },
         {
             "ticker": "CIEN",
             "signal": "SHORT",
             "price": 377.04998779296875,
             "supertrend": 580.8914966255998,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 29.680642254112065,
+            "avg_giveback": -26.588853928400468
         },
         {
             "ticker": "UDR",
             "signal": "LONG",
             "price": 38.15999984741211,
-            "supertrend": 35.04383618109564,
-            "date": "2026-07-27"
+            "supertrend": 35.043836199971075,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 8.898863520448144,
+            "avg_giveback": -12.972208874166085
         },
         {
             "ticker": "AVB",
             "signal": "LONG",
             "price": 185.61000061035156,
-            "supertrend": 168.66775564668302,
-            "date": "2026-07-27"
+            "supertrend": 168.66775465890015,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 6.95463119423433,
+            "avg_giveback": -14.59487485026558
         },
         {
             "ticker": "SRE",
             "signal": "LONG",
             "price": 88.55000305175781,
-            "supertrend": 84.4785264246195,
-            "date": "2026-07-27"
+            "supertrend": 84.47852559032832,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 6.42541729184793,
+            "avg_giveback": -14.998783306570465
         },
         {
             "ticker": "ALB",
             "signal": "SHORT",
             "price": 117.63999938964844,
-            "supertrend": 167.64835087547266,
-            "date": "2026-07-27"
+            "supertrend": 167.6483508824601,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 39.07957028779428,
+            "avg_giveback": -37.12713526593171
         },
         {
             "ticker": "AEP",
             "signal": "LONG",
             "price": 127.8499984741211,
-            "supertrend": 120.40909077533786,
-            "date": "2026-07-27"
+            "supertrend": 120.40909068977625,
+            "date": "2026-07-27",
+            "win_rate": 40.0,
+            "avg_profit": 14.608627781363026,
+            "avg_giveback": -13.187564210917685
+        },
+        {
+            "ticker": "UCG.MI",
+            "signal": "LONG",
+            "price": 81.61000061035156,
+            "supertrend": 67.4245290187679,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 17.075030779609346,
+            "avg_giveback": -23.879774771182547
         },
         {
             "ticker": "IBKR",
             "signal": "LONG",
             "price": 87.98999786376953,
-            "supertrend": 73.5437720752104,
-            "date": "2026-07-27"
+            "supertrend": 73.54377195596639,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 20.911175019375698,
+            "avg_giveback": -22.818584351530184
         },
         {
             "ticker": "CF",
             "signal": "LONG",
             "price": 125.19000244140625,
-            "supertrend": 97.35259615767902,
-            "date": "2026-07-27"
+            "supertrend": 97.35259649066876,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 20.050937613176828,
+            "avg_giveback": -21.366833328989426
         },
         {
             "ticker": "A",
             "signal": "LONG",
             "price": 138.3699951171875,
-            "supertrend": 110.47943431581713,
-            "date": "2026-07-27"
+            "supertrend": 110.47943450239848,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 9.305088321931068,
+            "avg_giveback": -15.292757984817381
+        },
+        {
+            "ticker": "AZM.MI",
+            "signal": "LONG",
+            "price": 36.709999084472656,
+            "supertrend": 32.37079076162222,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 14.039160202123435,
+            "avg_giveback": -16.217680803095753
         },
         {
             "ticker": "ISRG",
             "signal": "SHORT",
             "price": 353.3299865722656,
             "supertrend": 445.14585425101615,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 23.805873143922476,
+            "avg_giveback": -20.94136839136274
         },
         {
             "ticker": "CTAS",
             "signal": "LONG",
             "price": 204.6300048828125,
-            "supertrend": 175.58450964859014,
-            "date": "2026-07-27"
+            "supertrend": 175.5885013347627,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 13.93845796859248,
+            "avg_giveback": -18.510753805647962
         },
         {
             "ticker": "LII",
             "signal": "SHORT",
             "price": 415.8800048828125,
-            "supertrend": 632.9184077523271,
-            "date": "2026-07-27"
+            "supertrend": 632.9184078135725,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 19.074947179848763,
+            "avg_giveback": -17.59861666762654
         },
         {
             "ticker": "NFLX",
             "signal": "SHORT",
             "price": 71.70999908447266,
             "supertrend": 87.4403243695759,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 19.92657897992187,
+            "avg_giveback": -24.168122046100493
         },
         {
             "ticker": "KEYS",
             "signal": "LONG",
             "price": 319.0799865722656,
             "supertrend": 288.71512567603173,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 13.046822497350572,
+            "avg_giveback": -18.032519920653055
         },
         {
             "ticker": "AXON",
             "signal": "LONG",
             "price": 527.760009765625,
             "supertrend": 388.81078727104085,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 44.44444444444444,
+            "avg_profit": 26.231475065531907,
+            "avg_giveback": -29.423653938986515
         },
         {
             "ticker": "DTE",
             "signal": "LONG",
             "price": 141.8699951171875,
-            "supertrend": 135.6550331650171,
-            "date": "2026-07-27"
+            "supertrend": 135.65503315548284,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 11.401176661216399,
+            "avg_giveback": -12.284289897026046
         },
         {
             "ticker": "DRI",
             "signal": "LONG",
             "price": 203.5800018310547,
-            "supertrend": 178.5094627186976,
-            "date": "2026-07-27"
+            "supertrend": 178.50946062277927,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 6.712143973203913,
+            "avg_giveback": -14.316572442056058
         },
         {
             "ticker": "MRSH",
             "signal": "NEW BUY",
             "price": 189.69000244140625,
-            "supertrend": 157.94158465130187,
-            "date": "2026-07-27"
+            "supertrend": 157.94158419158214,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 12.005216093293312,
+            "avg_giveback": -14.153590314149772
         },
         {
             "ticker": "GOOGL",
             "signal": "SHORT",
             "price": 356.1300048828125,
-            "supertrend": 418.0368317502665,
-            "date": "2026-07-27"
+            "supertrend": 418.03683212750747,
+            "date": "2026-07-27",
+            "win_rate": 55.55555555555556,
+            "avg_profit": 16.937988396661517,
+            "avg_giveback": -16.17196787041735
         },
         {
             "ticker": "CFG",
             "signal": "LONG",
             "price": 71.6500015258789,
-            "supertrend": 60.75714393280337,
-            "date": "2026-07-27"
+            "supertrend": 60.757144129201734,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 15.292896917241569,
+            "avg_giveback": -18.977865283184826
         },
         {
             "ticker": "AVY",
             "signal": "SHORT",
             "price": 169.72999572753906,
-            "supertrend": 181.31061596564064,
-            "date": "2026-07-27"
+            "supertrend": 181.31061575856776,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 10.517626230892729,
+            "avg_giveback": -15.104760504253317
         },
         {
             "ticker": "ITW",
             "signal": "LONG",
             "price": 286.95001220703125,
-            "supertrend": 253.41285381714766,
-            "date": "2026-07-27"
+            "supertrend": 253.41285457501772,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 6.256700429510592,
+            "avg_giveback": -10.96199811861602
         },
         {
             "ticker": "HSY",
             "signal": "SHORT",
             "price": 175.0500030517578,
-            "supertrend": 205.02037744537137,
-            "date": "2026-07-27"
+            "supertrend": 205.0203769810239,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 14.601683888828582,
+            "avg_giveback": -12.968574699995392
+        },
+        {
+            "ticker": "STMMI.MI",
+            "signal": "SHORT",
+            "price": 45.68000030517578,
+            "supertrend": 65.96439950974947,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 18.099784158307628,
+            "avg_giveback": -27.464548972020282
         },
         {
             "ticker": "TPR",
             "signal": "LONG",
             "price": 152.3699951171875,
-            "supertrend": 127.15876600563767,
-            "date": "2026-07-27"
+            "supertrend": 127.15876566285083,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 18.281110323186386,
+            "avg_giveback": -21.855747990906593
         },
         {
             "ticker": "CBRE",
             "signal": "SHORT",
             "price": 146.80999755859375,
             "supertrend": 159.20588312228472,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 15.910174777036937,
+            "avg_giveback": -18.06144467995511
         },
         {
             "ticker": "AIG",
             "signal": "SHORT",
             "price": 78.58000183105469,
-            "supertrend": 83.58767648473143,
-            "date": "2026-07-27"
+            "supertrend": 83.58767712200031,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 13.222996208640145,
+            "avg_giveback": -16.08722056330794
         },
         {
             "ticker": "TYL",
             "signal": "SHORT",
             "price": 309.6000061035156,
             "supertrend": 367.12625204513853,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 11.637310099767317,
+            "avg_giveback": -19.372637181757604
         },
         {
             "ticker": "GLW",
             "signal": "NEW SELL",
             "price": 138.25,
-            "supertrend": 225.44675626747573,
-            "date": "2026-07-27"
+            "supertrend": 225.4467562718553,
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 22.458843900100593,
+            "avg_giveback": -23.05793359831931
+        },
+        {
+            "ticker": "IVG.MI",
+            "signal": "LONG",
+            "price": 13.895000457763672,
+            "supertrend": 13.65377843298757,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 23.439053247467314,
+            "avg_giveback": -16.94836765020812
         },
         {
             "ticker": "SO",
             "signal": "LONG",
             "price": 94.54000091552734,
-            "supertrend": 86.24192415733896,
-            "date": "2026-07-27"
+            "supertrend": 86.24192484102932,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 6.893637516202837,
+            "avg_giveback": -11.399760732366516
         },
         {
             "ticker": "MRK",
             "signal": "LONG",
             "price": 130.1999969482422,
-            "supertrend": 108.16661526379814,
-            "date": "2026-07-27"
+            "supertrend": 108.16661522689787,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 10.49488369747537,
+            "avg_giveback": -11.958959514635605
         },
         {
             "ticker": "CRWD",
             "signal": "LONG",
             "price": 190.86000061035156,
             "supertrend": 145.41969446051883,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 32.611221887346865,
+            "avg_giveback": -31.225765928719813
         },
         {
             "ticker": "JCI",
             "signal": "LONG",
             "price": 146.66000366210938,
-            "supertrend": 122.2126254618489,
-            "date": "2026-07-27"
+            "supertrend": 122.21262547562048,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 16.132720994156802,
+            "avg_giveback": -16.45677517675824
         },
         {
             "ticker": "EQT",
             "signal": "SHORT",
             "price": 53.290000915527344,
-            "supertrend": 59.467135674349535,
-            "date": "2026-07-27"
+            "supertrend": 59.46713589276084,
+            "date": "2026-07-27",
+            "win_rate": 33.33333333333333,
+            "avg_profit": 41.926960589114344,
+            "avg_giveback": -27.304583460371962
         },
         {
             "ticker": "PG",
             "signal": "SHORT",
             "price": 144.49000549316406,
-            "supertrend": 159.89601995226982,
-            "date": "2026-07-27"
+            "supertrend": 159.89601768889068,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 8.286961924101357,
+            "avg_giveback": -12.111179816788386
         },
         {
             "ticker": "WDAY",
             "signal": "SHORT",
             "price": 160.33999633789062,
             "supertrend": 169.6093687742378,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 11.592270636162276,
+            "avg_giveback": -21.91234631766786
+        },
+        {
+            "ticker": "AVIO.MI",
+            "signal": "LONG",
+            "price": 29.030000686645508,
+            "supertrend": 26.022117949265606,
+            "date": "2026-07-27",
+            "win_rate": 12.5,
+            "avg_profit": 36.9273818326387,
+            "avg_giveback": -26.12602997327118
         },
         {
             "ticker": "BKNG",
             "signal": "SHORT",
             "price": 192.89999389648438,
-            "supertrend": 201.1906429913514,
-            "date": "2026-07-27"
+            "supertrend": 201.19064361259854,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 7.716918437006905,
+            "avg_giveback": -18.423103414931305
         },
         {
             "ticker": "ECHO",
             "signal": "SHORT",
             "price": 84.08999633789062,
             "supertrend": 123.2033054356651,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 33.33333333333333,
+            "avg_profit": 30.7156920872149,
+            "avg_giveback": -27.28548829338609
         },
         {
             "ticker": "AMZN",
             "signal": "LONG",
             "price": 271.5799865722656,
             "supertrend": 224.5694975179295,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 13.914277916239262,
+            "avg_giveback": -19.253832903441378
         },
         {
             "ticker": "PKG",
             "signal": "LONG",
             "price": 245.83999633789062,
-            "supertrend": 206.6236734873742,
-            "date": "2026-07-27"
+            "supertrend": 206.6236734896362,
+            "date": "2026-07-27",
+            "win_rate": 28.57142857142857,
+            "avg_profit": 9.123595456585075,
+            "avg_giveback": -13.643181775526012
         },
         {
             "ticker": "DVA",
             "signal": "LONG",
             "price": 240.08999633789062,
             "supertrend": 200.68601195440613,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 13.814265500964357,
+            "avg_giveback": -18.88514264499247
         },
         {
             "ticker": "YUM",
             "signal": "LONG",
             "price": 153.27999877929688,
-            "supertrend": 145.64162068563613,
-            "date": "2026-07-27"
+            "supertrend": 145.6416193166288,
+            "date": "2026-07-27",
+            "win_rate": 20.0,
+            "avg_profit": 5.705791603655784,
+            "avg_giveback": -12.318261872211252
         },
         {
             "ticker": "PYPL",
             "signal": "LONG",
             "price": 57.209999084472656,
-            "supertrend": 45.7103718026116,
-            "date": "2026-07-27"
+            "supertrend": 45.710372086647254,
+            "date": "2026-07-27",
+            "win_rate": 80.0,
+            "avg_profit": 14.160499513889036,
+            "avg_giveback": -17.260910705205294
         },
         {
             "ticker": "ACN",
             "signal": "SHORT",
             "price": 165.9199981689453,
-            "supertrend": 184.52503404678092,
-            "date": "2026-07-27"
+            "supertrend": 184.52503293174848,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 12.054765108451122,
+            "avg_giveback": -15.953512438578855
         },
         {
             "ticker": "SPG",
             "signal": "LONG",
             "price": 229.3699951171875,
-            "supertrend": 203.3654838805437,
-            "date": "2026-07-27"
+            "supertrend": 203.3654840004485,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 14.037804613393796,
+            "avg_giveback": -14.25988706626823
         },
         {
             "ticker": "TRMB",
             "signal": "SHORT",
             "price": 56.58000183105469,
             "supertrend": 63.617333577515,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 28.57142857142857,
+            "avg_profit": 13.573931078821143,
+            "avg_giveback": -18.083492514228606
         },
         {
             "ticker": "PGR",
             "signal": "LONG",
             "price": 211.4199981689453,
-            "supertrend": 199.34485768598506,
-            "date": "2026-07-27"
+            "supertrend": 199.34485755056897,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 11.198012846244932,
+            "avg_giveback": -16.32015610685823
         },
         {
             "ticker": "MAR",
             "signal": "LONG",
             "price": 372.8299865722656,
-            "supertrend": 339.15475186052026,
-            "date": "2026-07-27"
+            "supertrend": 339.15475224933823,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 8.614383341674483,
+            "avg_giveback": -18.061838986632274
         },
         {
             "ticker": "WTW",
             "signal": "NEW BUY",
             "price": 335.9200134277344,
-            "supertrend": 256.6238450324161,
-            "date": "2026-07-27"
+            "supertrend": 256.62384444306844,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 8.521185440877806,
+            "avg_giveback": -14.799391349377384
         },
         {
             "ticker": "DHR",
             "signal": "LONG",
             "price": 194.97999572753906,
-            "supertrend": 165.32072173366987,
-            "date": "2026-07-27"
+            "supertrend": 165.3207211017184,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 12.281909323455055,
+            "avg_giveback": -14.700002979875284
         },
         {
             "ticker": "DDOG",
             "signal": "LONG",
             "price": 267.9700012207031,
             "supertrend": 186.61409945551827,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 10.188962784922188,
+            "avg_giveback": -23.566081457290483
         },
         {
             "ticker": "NWS",
             "signal": "LONG",
             "price": 31.270000457763672,
-            "supertrend": 26.598148101362163,
-            "date": "2026-07-27"
+            "supertrend": 26.598148098971794,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 13.729632147890506,
+            "avg_giveback": -15.791832120394975
         },
         {
             "ticker": "PODD",
             "signal": "SHORT",
             "price": 165.35000610351562,
             "supertrend": 197.7095617003295,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 16.9823439355986,
+            "avg_giveback": -23.085238359760655
         },
         {
             "ticker": "VTR",
             "signal": "LONG",
             "price": 93.51000213623047,
-            "supertrend": 83.11579890891049,
-            "date": "2026-07-27"
+            "supertrend": 83.11579890484953,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 10.26937020464236,
+            "avg_giveback": -15.547052793231428
         },
         {
             "ticker": "LDOS",
             "signal": "SHORT",
             "price": 115.5999984741211,
-            "supertrend": 134.62780593973048,
-            "date": "2026-07-27"
+            "supertrend": 134.62780702427546,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 15.138500905575485,
+            "avg_giveback": -17.59213727435612
         },
         {
             "ticker": "TGT",
             "signal": "LONG",
             "price": 144.49000549316406,
-            "supertrend": 112.6871775509221,
-            "date": "2026-07-27"
+            "supertrend": 112.68717772658417,
+            "date": "2026-07-27",
+            "win_rate": 62.5,
+            "avg_profit": 16.506502093567615,
+            "avg_giveback": -18.205978196124104
         },
         {
             "ticker": "COP",
             "signal": "SHORT",
             "price": 120.4800033569336,
-            "supertrend": 127.79419059737857,
-            "date": "2026-07-27"
+            "supertrend": 127.79419071886177,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 12.874434853307118,
+            "avg_giveback": -20.296259117850816
         },
         {
             "ticker": "GOOG",
             "signal": "SHORT",
             "price": 356.6499938964844,
-            "supertrend": 416.1318432750118,
-            "date": "2026-07-27"
+            "supertrend": 416.13184343706985,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 15.513935797657243,
+            "avg_giveback": -16.78524710617227
         },
         {
             "ticker": "KIM",
             "signal": "LONG",
             "price": 25.479999542236328,
-            "supertrend": 22.814746873033535,
-            "date": "2026-07-27"
+            "supertrend": 22.814746875255196,
+            "date": "2026-07-27",
+            "win_rate": 66.66666666666666,
+            "avg_profit": 10.407805252973017,
+            "avg_giveback": -16.127005639158686
         },
         {
             "ticker": "CEG",
             "signal": "SHORT",
             "price": 262.75,
-            "supertrend": 334.1746213968071,
-            "date": "2026-07-27"
+            "supertrend": 334.17462120059,
+            "date": "2026-07-27",
+            "win_rate": 33.33333333333333,
+            "avg_profit": 21.07294999678075,
+            "avg_giveback": -32.63956273932285
         },
         {
             "ticker": "MSI",
             "signal": "SHORT",
             "price": 435.75,
-            "supertrend": 463.14664902125674,
-            "date": "2026-07-27"
+            "supertrend": 463.1466487184905,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 12.605540354636084,
+            "avg_giveback": -18.43719016597544
         },
         {
             "ticker": "FCX",
             "signal": "LONG",
             "price": 62.630001068115234,
-            "supertrend": 51.445153205283056,
-            "date": "2026-07-27"
+            "supertrend": 51.445153081275784,
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 21.363876304152683,
+            "avg_giveback": -24.914166622081506
         },
         {
             "ticker": "CAT",
             "signal": "LONG",
             "price": 814.8099975585938,
-            "supertrend": 812.3180553260568,
-            "date": "2026-07-27"
+            "supertrend": 812.318055183049,
+            "date": "2026-07-27",
+            "win_rate": 44.44444444444444,
+            "avg_profit": 15.682399932816676,
+            "avg_giveback": -18.28636469471225
         },
         {
             "ticker": "PEG",
             "signal": "SHORT",
             "price": 76.68000030517578,
-            "supertrend": 85.86898420098836,
-            "date": "2026-07-27"
+            "supertrend": 85.86899073262367,
+            "date": "2026-07-27",
+            "win_rate": 75.0,
+            "avg_profit": 8.853783507592638,
+            "avg_giveback": -17.6710416969324
         },
         {
             "ticker": "STLD",
             "signal": "LONG",
             "price": 251.25999450683594,
-            "supertrend": 217.59040148040512,
-            "date": "2026-07-27"
+            "supertrend": 217.5904011626942,
+            "date": "2026-07-27",
+            "win_rate": 42.857142857142854,
+            "avg_profit": 20.472824684125314,
+            "avg_giveback": -23.43336155834097
         },
         {
             "ticker": "CDNS",
             "signal": "LONG",
             "price": 340.0199890136719,
             "supertrend": 312.57799775328033,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 37.5,
+            "avg_profit": 14.09446993303605,
+            "avg_giveback": -20.951271346504114
         },
         {
             "ticker": "ED",
             "signal": "LONG",
             "price": 108.8499984741211,
-            "supertrend": 99.17657488566937,
-            "date": "2026-07-27"
+            "supertrend": 99.17657539017817,
+            "date": "2026-07-27",
+            "win_rate": 60.0,
+            "avg_profit": 4.6424345386059125,
+            "avg_giveback": -12.637343354508074
         },
         {
             "ticker": "EXR",
             "signal": "LONG",
             "price": 148.0399932861328,
-            "supertrend": 129.59406943085202,
-            "date": "2026-07-27"
+            "supertrend": 129.5940694846742,
+            "date": "2026-07-27",
+            "win_rate": 57.14285714285714,
+            "avg_profit": 9.013351497514517,
+            "avg_giveback": -14.915569893157127
         },
         {
             "ticker": "GIS",
             "signal": "SHORT",
             "price": 35.75,
-            "supertrend": 38.66355349999675,
-            "date": "2026-07-27"
+            "supertrend": 38.66355363797476,
+            "date": "2026-07-27",
+            "win_rate": 25.0,
+            "avg_profit": 14.295021947649431,
+            "avg_giveback": -13.90145119843299
         },
         {
             "ticker": "COF",
             "signal": "SHORT",
             "price": 209.00999450683594,
-            "supertrend": 216.4549539005627,
-            "date": "2026-07-27"
+            "supertrend": 216.4549540530724,
+            "date": "2026-07-27",
+            "win_rate": 71.42857142857143,
+            "avg_profit": 12.359193907227063,
+            "avg_giveback": -18.588473591631743
         },
         {
             "ticker": "CSGP",
             "signal": "SHORT",
             "price": 28.760000228881836,
             "supertrend": 39.60304073994378,
-            "date": "2026-07-27"
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 11.888786410061392,
+            "avg_giveback": -19.728190710238177
         },
         {
             "ticker": "SNA",
             "signal": "LONG",
             "price": 410.4100036621094,
-            "supertrend": 358.5414020054903,
-            "date": "2026-07-27"
+            "supertrend": 358.541401993717,
+            "date": "2026-07-27",
+            "win_rate": 50.0,
+            "avg_profit": 7.717871587841987,
+            "avg_giveback": -11.596962542317488
         }
     ]
 }

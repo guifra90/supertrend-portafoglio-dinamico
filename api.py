@@ -21,7 +21,7 @@ async def regenerate_strategy():
     esegue l'intero algoritmo main.py, e copia i risultati nel frontend.
     """
     # 1. Elimina la cache per forzare l'uso di dati aggiornati
-    cache_path = "data/sp500_weekly.csv"
+    cache_path = "data/stocks_weekly.csv"
     if os.path.exists(cache_path):
         try:
             os.remove(cache_path)

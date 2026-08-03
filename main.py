@@ -6,7 +6,7 @@ from screener import backtest_single_stock, filter_wishlist
 from portfolio_manager import simulate_portfolio
 
 def main():
-    print("--- Avvio Strategia Supertrend S&P 500 ---")
+    print("--- Avvio Strategia Supertrend S&P 500 & FTSE MIB ---")
     
     # 1. Caricamento Dati
     sp500_tickers = get_sp500_tickers()
@@ -144,7 +144,7 @@ def main():
         benchmark_returns = benchmark_returns.reindex(returns.index).fillna(0)
         
         try:
-            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend Portfolio vs S&P 500", output='output/performance_report.html')
+            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend S&P500+MIB vs S&P500", output='output/performance_report.html')
             print("Report HTML di performance generato in 'output/performance_report.html'!")
         except Exception as e:
             print(f"Errore nella generazione del report quantstats: {e}")

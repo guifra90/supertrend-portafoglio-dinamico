@@ -24,6 +24,28 @@ def get_sp500_tickers():
     tickers = [ticker.replace('.', '-') for ticker in tickers]
     return tickers
 
+def get_ftsemib_tickers():
+    print("Scaricando la lista dei ticker FTSE MIB da Wikipedia...")
+    url = 'https://en.wikipedia.org/wiki/FTSE_MIB'
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+    }
+    response = requests.get(url, headers=headers)
+    tables = pd.read_html(io.StringIO(response.text))
+    # Il FTSE MIB è nella seconda tabella
+    df = tables[1]
+    
+    if 'Ticker' in df.columns:
+        tickers = df['Ticker'].tolist()
+    elif 'Alphanumeric code' in df.columns:
+        tickers = df['Alphanumeric code'].tolist()
+    else:
+        tickers = df.iloc[:, 0].tolist()
+        
+    # Assicurati che i ticker italiani abbiano il suffisso .MI per yfinance
+    tickers = [t if str(t).endswith('.MI') else f"{t}.MI" for t in tickers]
+    return tickers
+
 def download_weekly_data(tickers, years=10, save_path='data/sp500_weekly.csv'):
     if os.path.exists(save_path):
         print(f"File {save_path} trovato. Caricamento dati da cache...")
@@ -56,8 +78,9 @@ def download_weekly_data(tickers, years=10, save_path='data/sp500_weekly.csv'):
     return data
 
 if __name__ == "__main__":
-    tickers = get_sp500_tickers()
-    print(f"Trovati {len(tickers)} ticker.")
+    sp500 = get_sp500_tickers()
+    mib = get_ftsemib_tickers()
+    print(f"Trovati {len(sp500)} ticker S&P 500 e {len(mib)} ticker FTSE MIB.")
     # Esempio test veloce con 5 ticker
-    df = download_weekly_data(tickers[:5], years=1, save_path='data/test_weekly.csv')
+    df = download_weekly_data(sp500[:3] + mib[:2], years=1, save_path='data/test_weekly.csv')
     print(df.head())

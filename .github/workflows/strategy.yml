@@ -31,8 +31,8 @@ jobs:
 
       - name: Elimina la cache precedente
         run: |
-          if [ -f data/sp500_weekly.csv ]; then
-            rm data/sp500_weekly.csv
+          if [ -f data/stocks_weekly.csv ]; then
+            rm data/stocks_weekly.csv
             echo "Cache eliminata per scaricare i dati freschi."
           fi
 

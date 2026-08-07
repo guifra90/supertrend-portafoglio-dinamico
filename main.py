@@ -208,7 +208,7 @@ def main():
             "total_return": round(((final_equity/initial_equity) - 1) * 100, 2) if 'final_equity' in locals() else 0
         },
         "signals": frontend_data,
-        "last_updated": datetime.now().strftime("%d/%m/%Y %H:%M:%S")
+        "last_updated": datetime.now().strftime("%d/%m/%Y")
     }
             
     with open('output/current_signals.json', 'w') as f:

@@ -184,8 +184,9 @@ def main():
                 w_rate = float(ticker_stats['Win_Rate'].iloc[0])
                 a_profit = float(ticker_stats['Avg_Profit'].iloc[0])
                 a_giveback = float(ticker_stats['Avg_Giveback'].iloc[0])
+                p_factor = float(ticker_stats['Profit_Factor'].iloc[0])
             else:
-                w_rate, a_profit, a_giveback = 0.0, 0.0, 0.0
+                w_rate, a_profit, a_giveback, p_factor = 0.0, 0.0, 0.0, 0.0
             
             frontend_data.append({
                 'ticker': ticker,
@@ -195,16 +196,19 @@ def main():
                 'date': str(df.index[-1].date()),
                 'win_rate': w_rate,
                 'avg_profit': a_profit,
-                'avg_giveback': a_giveback
+                'avg_giveback': a_giveback,
+                'profit_factor': p_factor
             })
             
     # Prepara il payload esportato con anche le metriche
+    from datetime import datetime
     export_payload = {
         "metrics": {
             "cagr": round(cagr, 2) if 'cagr' in locals() else 0,
             "total_return": round(((final_equity/initial_equity) - 1) * 100, 2) if 'final_equity' in locals() else 0
         },
-        "signals": frontend_data
+        "signals": frontend_data,
+        "last_updated": datetime.now().strftime("%d/%m/%Y %H:%M:%S")
     }
             
     with open('output/current_signals.json', 'w') as f:

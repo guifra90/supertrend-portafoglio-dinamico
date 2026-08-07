@@ -8,6 +8,10 @@ async function loadData() {
     // Support sia al vecchio formato (array) che al nuovo formato (oggetto con metrics e signals)
     if (data.signals) {
       allData = data.signals;
+      if (data.last_updated) {
+        const lastUpdatedEl = document.getElementById('global-last-updated');
+        if (lastUpdatedEl) lastUpdatedEl.textContent = `Ultimo aggiornamento strategia: ${data.last_updated}`;
+      }
     } else {
       allData = data;
     }
@@ -42,35 +46,31 @@ function updateDashboard(filter) {
     card.className = `signal-card ${className}`;
     card.style.animationDelay = `${index * 0.02}s`;
     
-    // Format date to Italian format (DD/MM/YYYY)
-    let displayDate = item.date;
-    if (item.date && item.date.includes('-')) {
-      const [year, month, day] = item.date.split('-');
-      displayDate = `${day}/${month}/${year}`;
-    }
-    
     let statsHtml = '';
-    if (item.signal === 'NEW BUY' || item.signal === 'NEW SELL') {
-      const winRate = item.win_rate !== undefined ? item.win_rate.toFixed(0) : '--';
-      const avgProfit = item.avg_profit !== undefined ? item.avg_profit.toFixed(1) : '--';
-      const avgGiveback = item.avg_giveback !== undefined ? item.avg_giveback.toFixed(1) : '--';
-      
-      statsHtml = `
-      <div class="stats-row" style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: #a1a1aa; display: flex; flex-direction: column; gap: 0.35rem;">
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span title="Percentuale di trade andati in profitto">Win Rate Storico</span>
-          <b style="color: #f8fafc; font-size: 0.8rem;">${winRate}%</b>
-        </div>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span title="Profitto percentuale medio per singolo trade">Profitto Medio</span>
-          <b style="color: #34d399; font-size: 0.8rem;">${avgProfit > 0 ? '+' : ''}${avgProfit}%</b>
-        </div>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span title="Ritracciamento medio sopportato dai massimi prima di chiudere">Giveback Medio</span>
-          <b style="color: #f87171; font-size: 0.8rem;">${avgGiveback}%</b>
-        </div>
-      </div>`;
-    }
+    const winRate = item.win_rate !== undefined ? item.win_rate.toFixed(0) : '--';
+    const avgProfit = item.avg_profit !== undefined ? item.avg_profit.toFixed(1) : '--';
+    const avgGiveback = item.avg_giveback !== undefined ? item.avg_giveback.toFixed(1) : '--';
+    const profitFactor = item.profit_factor !== undefined ? item.profit_factor.toFixed(2) : '--';
+    
+    statsHtml = `
+    <div class="stats-row" style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: #a1a1aa; display: flex; flex-direction: column; gap: 0.35rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <span title="Percentuale di trade andati in profitto">Win Rate Storico</span>
+        <b style="color: #f8fafc; font-size: 0.8rem;">${winRate}%</b>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <span title="Profitto percentuale medio per singolo trade">Profitto Medio</span>
+        <b style="color: #34d399; font-size: 0.8rem;">${avgProfit > 0 ? '+' : ''}${avgProfit}%</b>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <span title="Rapporto tra vincite e perdite lorde">Profit Factor</span>
+        <b style="color: #60a5fa; font-size: 0.8rem;">${profitFactor}</b>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <span title="Ritracciamento medio sopportato dai massimi prima di chiudere">Giveback Medio</span>
+        <b style="color: #f87171; font-size: 0.8rem;">${avgGiveback}%</b>
+      </div>
+    </div>`;
     
     card.innerHTML = `
       <div class="card-header">
@@ -86,9 +86,6 @@ function updateDashboard(filter) {
         <span class="value">$${item.supertrend.toFixed(2)}</span>
       </div>
       ${statsHtml}
-      <div class="price-row" style="margin-top: 1rem; font-size: 0.75rem; color: var(--text-secondary)">
-        <span>Ultimo aggiornamento: ${displayDate}</span>
-      </div>
     `;
     grid.appendChild(card);
   });

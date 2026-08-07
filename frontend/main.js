@@ -64,7 +64,8 @@ function updateDashboard(filter) {
     const winRate = item.win_rate !== undefined ? item.win_rate.toFixed(0) : '--';
     const avgProfit = item.avg_profit !== undefined ? item.avg_profit.toFixed(1) : '--';
     const avgGiveback = item.avg_giveback !== undefined ? item.avg_giveback.toFixed(1) : '--';
-    const profitFactor = item.profit_factor !== undefined ? item.profit_factor.toFixed(2) : '--';
+    const profitFactor = item.profit_factor !== undefined ? 
+      (item.profit_factor >= 999 ? '∞' : item.profit_factor.toFixed(2)) : '--';
     
     statsHtml = `
     <div class="stats-row" style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: #a1a1aa; display: flex; flex-direction: column; gap: 0.35rem;">

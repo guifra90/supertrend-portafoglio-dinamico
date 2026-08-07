@@ -26,9 +26,9 @@ def send_email():
         print(f"Errore nella lettura del JSON dei segnali: {e}")
         return
 
-    # Filtra solo i nuovi segnali
-    new_buys = [s for s in signals if s.get('signal') == 'NEW BUY']
-    new_sells = [s for s in signals if s.get('signal') == 'NEW SELL']
+    # Filtra solo i nuovi segnali e ordinali per Profit Factor decrescente (e in caso di parità, per Profitto Medio)
+    new_buys = sorted([s for s in signals if s.get('signal') == 'NEW BUY'], key=lambda x: (x.get('profit_factor', 0), x.get('avg_profit', 0)), reverse=True)
+    new_sells = sorted([s for s in signals if s.get('signal') == 'NEW SELL'], key=lambda x: (x.get('profit_factor', 0), x.get('avg_profit', 0)), reverse=True)
 
     # Se non ci sono nuovi segnali, non c'è bisogno di mandare l'email per evitare spam
     if not new_buys and not new_sells:

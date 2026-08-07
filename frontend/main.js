@@ -34,10 +34,22 @@ function updateDashboard(filter) {
     filtered = allData.filter(s => s.signal === filter);
   }
 
-  // Sort by NEW BUY, LONG, NEW SELL, SHORT
+  // Sort by NEW BUY, LONG, WAIT, NEW SELL, SHORT
   const order = { 'NEW BUY': 1, 'LONG': 2, 'WAIT': 3, 'NEW SELL': 4, 'SHORT': 5 };
   filtered.sort((a, b) => {
     if (a.signal !== b.signal) return (order[a.signal] || 9) - (order[b.signal] || 9);
+    
+    // Sort by Profit Factor descending
+    const pfA = a.profit_factor || 0;
+    const pfB = b.profit_factor || 0;
+    if (pfB !== pfA) return pfB - pfA;
+    
+    // Sort by Average Profit descending
+    const apA = a.avg_profit || 0;
+    const apB = b.avg_profit || 0;
+    if (apB !== apA) return apB - apA;
+    
+    // Fallback to alphabetical ticker
     return a.ticker.localeCompare(b.ticker);
   });
 

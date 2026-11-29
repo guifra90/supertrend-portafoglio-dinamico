@@ -1,11 +1,16 @@
-"""Riepilogo settimanale via email, solo se ci sono operazioni programmate."""
+"""Riepilogo settimanale via email, solo se ci sono operazioni programmate.
+
+Con --test invia comunque un messaggio di prova. Se l'invio non riesce lo script
+termina con errore, così l'esecuzione su GitHub risulta fallita.
+"""
 import json
 import os
 import smtplib
+import sys
 from email.mime.text import MIMEText
 from html import escape
 
-DASHBOARD_URL = "https://guifra90.github.io/supertrend-portafoglio-dinamico"
+DASHBOARD_URL = "https://supertrend-portafoglio-dinamico.vercel.app"
 
 
 def build_html(data):
@@ -13,7 +18,7 @@ def build_html(data):
         f"<li><b>{'Acquisto' if o['side'] == 'BUY' else 'Vendita'}</b> "
         f"{escape(o['ticker'])} · {escape(o['name'])}</li>"
         for o in data["orders"]
-    )
+    ) or "<li>Nessuna operazione in programma.</li>"
     return f"""
     <html><body style="font-family: Arial, sans-serif; color: #222;">
       <h2>Portafoglio modello · dati al {data['data_through']}</h2>
@@ -26,30 +31,30 @@ def build_html(data):
     """
 
 
-def send_email():
+def send_email(test=False):
     sender = os.environ.get("EMAIL_SENDER")
     password = os.environ.get("EMAIL_PASSWORD")
     if not sender or not password:
-        print("Credenziali email mancanti. Lo script termina qui.")
-        return
+        raise SystemExit("Errore: secret EMAIL_SENDER o EMAIL_PASSWORD mancanti.")
 
     with open("frontend/public/portfolio.json") as f:
         data = json.load(f)
-    if not data["orders"]:
+    if not data["orders"] and not test:
         print("Nessuna operazione programmata. Nessuna email inviata.")
         return
 
     message = MIMEText(build_html(data), "html")
-    message["Subject"] = f"Portafoglio Supertrend: {len(data['orders'])} operazioni programmate"
+    subject = f"Portafoglio Supertrend: {len(data['orders'])} operazioni programmate"
+    message["Subject"] = f"[PROVA] {subject}" if test else subject
     message["From"] = message["To"] = sender
     try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:
             server.login(sender, password)
             server.sendmail(sender, sender, message.as_string())
-        print("Email inviata con successo!")
-    except Exception as e:
-        print(f"Errore durante l'invio dell'email: {e}")
+    except Exception as error:
+        raise SystemExit(f"Errore durante l'invio dell'email: {error}")
+    print("Email inviata con successo!")
 
 
 if __name__ == "__main__":
-    send_email()
+    send_email(test="--test" in sys.argv[1:])

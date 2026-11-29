@@ -1,22 +1,17 @@
 import os
 import pandas as pd
-from data_loader import get_sp500_tickers, get_ftsemib_tickers, download_weekly_data
+from data_loader import get_sp500_tickers, download_weekly_data
 from indicator import calculate_supertrend
 from screener import backtest_single_stock, filter_wishlist
 from portfolio_manager import simulate_portfolio
 
 def main():
-    print("--- Avvio Strategia Supertrend S&P 500 & FTSE MIB ---")
+    print("--- Avvio Strategia Supertrend S&P 500 ---")
     
     # 1. Caricamento Dati
-    sp500_tickers = get_sp500_tickers()
-    ftsemib_tickers = get_ftsemib_tickers()
+    tickers = get_sp500_tickers()
     
-    tickers = sp500_tickers + ftsemib_tickers
-    # Rimuovi eventuali duplicati
-    tickers = list(set(tickers))
-    
-    print(f"L'universo iniziale è composto da {len(tickers)} titoli ({len(sp500_tickers)} S&P 500, {len(ftsemib_tickers)} FTSE MIB).")
+    print(f"L'universo iniziale è composto da {len(tickers)} titoli S&P 500.")
     
     # Per test rapido, possiamo limitare i ticker.
     # Scommentare questa riga per testare con solo 50 titoli e velocizzare
@@ -141,7 +136,7 @@ def main():
         benchmark_returns = benchmark_returns.reindex(returns.index).fillna(0)
         
         try:
-            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend S&P500+MIB vs S&P500", output='output/performance_report.html', periods_per_year=52)
+            qs.reports.html(returns, benchmark=benchmark_returns, title="Supertrend S&P500 vs S&P500", output='output/performance_report.html', periods_per_year=52)
             print("Report HTML di performance generato in 'output/performance_report.html'!")
         except Exception as e:
             print(f"Errore nella generazione del report quantstats: {e}")

@@ -1,210 +1,171 @@
-let allData = [];
+const $ = (id) => document.getElementById(id);
 
-async function loadData() {
+const usd = (v, digits = 0) =>
+  new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol', useGrouping: 'always', minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v);
+const num = (v, digits = 1) =>
+  new Intl.NumberFormat('it-IT', { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v);
+const pct = (v) => (v == null ? '—' : `${num(v)}%`);
+const signed = (v) => `${v > 0.0049 ? '+' : ''}${num(v, 2)}%`;
+const tone = (v) => (v > 0.0049 ? 'up' : v < -0.0049 ? 'down' : '');
+const parseDate = (iso) => new Date(`${iso}T12:00:00`);
+const date = (iso) => parseDate(iso).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+
+// I testi passano sempre da textContent: nessun dato viene interpretato come HTML
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function row(title, subtitle, value, detail, valueClass) {
+  const item = el('li');
+  const left = el('div');
+  left.append(el('strong', title), el('span', subtitle, 'muted'));
+  const right = el('div', null, 'right');
+  right.append(el('strong', value, valueClass), el('span', detail, 'muted'));
+  item.append(left, right);
+  return item;
+}
+
+function fill(list, items, emptyText) {
+  $(list).replaceChildren(...(items.length ? items : [el('li', emptyText, 'empty')]));
+}
+
+function summaryText(d) {
+  const buys = d.orders.filter((o) => o.side === 'BUY').length;
+  const sells = d.orders.length - buys;
+  const parts = [];
+  if (sells) parts.push(sells === 1 ? '1 vendita' : `${sells} vendite`);
+  if (buys) parts.push(buys === 1 ? '1 acquisto' : `${buys} acquisti`);
+  const plan = parts.length
+    ? `Alla prossima apertura: ${parts.join(' e ')}.`
+    : 'Nessuna operazione in programma: il portafoglio resta invariato.';
+  const state = d.positions.length
+    ? `${d.positions.length} titoli in portafoglio, ${pct(d.invested_pct)} del capitale investito.`
+    : 'Il capitale è per ora tutto in liquidità.';
+  return `${state} ${plan}`;
+}
+
+function drawChart(history) {
+  if (history.length < 2) return;
+  $('chart-section').hidden = false;
+  const values = history.flatMap((h) => [h.equity, h.benchmark]);
+  const min = Math.min(...values);
+  const range = Math.max(...values) - min || 1;
+  const line = (key, className) => {
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
+    path.setAttribute('points', history
+      .map((h, i) => `${(i / (history.length - 1)) * 720},${210 - ((h[key] - min) / range) * 200}`)
+      .join(' '));
+    path.setAttribute('class', className);
+    return path;
+  };
+  $('chart').replaceChildren(line('benchmark', 'bench'), line('equity', 'portfolio'));
+}
+
+function render(d) {
+  const late = (Date.now() - parseDate(d.next_update)) / 86400000 > 2;
+  $('status').textContent = late
+    ? `Aggiornamento in ritardo · ultimi dati al ${date(d.data_through)}`
+    : `Aggiornato in automatico ogni sabato · dati al ${date(d.data_through)} · prossimo controllo ${date(d.next_update)}`;
+  $('status').classList.toggle('warning', late);
+
+  $('equity').textContent = usd(d.equity);
+  const started = d.history.length > 1;
+  const perf = $('performance');
+  if (started) {
+    perf.replaceChildren(
+      el('span', signed(d.metrics.total_return), tone(d.metrics.total_return)),
+      el('span', ` dal ${date(d.start_date)} · S&P 500 ${signed(d.benchmark_metrics.total_return)}`, 'muted'),
+    );
+  } else {
+    perf.replaceChildren(el('span', `Capitale iniziale ${usd(d.initial_capital)} · avvio il ${date(d.start_date)}`, 'muted'));
+  }
+  $('summary').textContent = summaryText(d);
+  drawChart(d.history);
+
+  const closed = d.closed_trades;
+  const stats = [
+    ['Liquidità', usd(d.cash)],
+    ['Posizioni', `${d.positions.length} / ${d.max_positions}`],
+    ['Perdita massima', started ? pct(d.metrics.max_drawdown) : '—'],
+    ['Operazioni chiuse', String(closed.num_trades)],
+    ['Chiuse in utile', closed.num_trades ? pct(closed.win_rate) : '—'],
+    ['Profit Factor', closed.num_trades ? (closed.profit_factor == null ? '∞' : num(closed.profit_factor, 2)) : '—'],
+    ['Rendimento annuo', pct(d.metrics.cagr)],
+    ['Volatilità', pct(d.metrics.volatility)],
+    ['Sharpe', d.metrics.sharpe == null ? '—' : num(d.metrics.sharpe, 2)],
+  ];
+  $('stats').replaceChildren(...stats.map(([k, v]) => {
+    const box = el('div');
+    box.append(el('dt', k), el('dd', v));
+    return box;
+  }));
+  $('stats-note').textContent = d.metrics.cagr == null
+    ? 'Rendimento annuo, volatilità e Sharpe compariranno dopo il primo anno di attività.'
+    : '';
+
+  fill('orders', d.orders.map((o) => row(
+    o.ticker, o.name,
+    o.side === 'BUY' ? 'Acquisto' : 'Vendita',
+    o.side === 'BUY' ? `${num(d.rules.allocation_pct, 0)}% del capitale` : 'tutta la posizione',
+    o.side === 'BUY' ? 'up' : 'down',
+  )), 'Nessuna operazione in programma.');
+
+  fill('positions', d.positions.map((p) => row(
+    p.ticker,
+    `${p.name} · peso ${pct(p.weight)}${p.exit_level ? ` · soglia di uscita ${usd(p.exit_level, 2)}` : ''}`,
+    signed(p.return_pct),
+    `${usd(p.value)} · ${usd(p.price, 2)}`,
+    tone(p.return_pct),
+  )), 'Nessun titolo in portafoglio.');
+
+  $('trades-section').hidden = !d.trades.length;
+  fill('trades', d.trades.map((t) => row(
+    `${t.side === 'BUY' ? 'Acquisto' : 'Vendita'} ${t.ticker}`,
+    `${date(t.date)} · ${usd(t.price, 2)}`,
+    t.side === 'SELL' ? signed(t.return_pct) : usd(t.shares * t.price),
+    t.side === 'SELL' ? usd(t.pnl) : '',
+    t.side === 'SELL' ? tone(t.return_pct) : '',
+  )), '');
+
+  const r = d.rules;
+  $('rules').replaceChildren(...[
+    `Universo: i titoli dell'S&P 500.`,
+    `Selezione: Profit Factor di almeno ${num(r.min_profit_factor, 0)} e almeno ${r.min_trades} operazioni concluse negli ultimi 10 anni.`,
+    `Segnale: Supertrend settimanale (${r.period}, ${num(r.multiplier, 0)}). Si compra quando diventa verde e si vende quando diventa rosso, all'apertura della settimana successiva.`,
+    `Gestione: al massimo ${d.max_positions} titoli, ${num(r.allocation_pct, 0)}% del capitale per ogni acquisto. Se i segnali sono troppi, ha la precedenza il Profit Factor più alto.`,
+    `Costi stimati: ${num(r.cost_pct)}% per operazione. Dividendi incassati in liquidità. Tasse e cambio non considerati.`,
+  ].map((t) => el('li', t)));
+
+  const s = d.simulation;
+  $('simulation-period').textContent = `Dal ${date(s.start)} al ${date(s.end)}.`;
+  $('simulation').replaceChildren(...[
+    ['Rendimento annuo', 'cagr', pct],
+    ['Rendimento totale', 'total_return', pct],
+    ['Volatilità', 'volatility', pct],
+    ['Perdita massima', 'max_drawdown', pct],
+    ['Sharpe', 'sharpe', (v) => num(v, 2)],
+  ].map(([label, key, format]) => {
+    const tr = el('tr');
+    tr.append(el('th', label), el('td', format(s.strategy[key])), el('td', format(s.benchmark[key])));
+    return tr;
+  }));
+
+  $('content').hidden = false;
+}
+
+async function load() {
   try {
-    const response = await fetch('/current_signals.json');
-    const data = await response.json();
-    
-    // Support sia al vecchio formato (array) che al nuovo formato (oggetto con metrics e signals)
-    if (data.signals) {
-      allData = data.signals;
-      if (data.last_updated) {
-        const lastUpdatedEl = document.getElementById('global-last-updated');
-        if (lastUpdatedEl) {
-          lastUpdatedEl.innerHTML = `<svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Ultimo aggiornamento strategia: ${data.last_updated}`;
-        }
-      }
-    } else {
-      allData = data;
-    }
-    
-    updateDashboard('all');
+    const response = await fetch(`${import.meta.env.BASE_URL}portfolio.json`, { cache: 'no-store' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    render(await response.json());
   } catch (error) {
-    console.error('Error loading signals:', error);
-    document.getElementById('signals-grid').innerHTML = `<p style="color:var(--sell-color); text-align:center; grid-column: 1/-1">Error loading data. Ensure the Python script has run and copied current_signals.json to frontend/public/.</p>`;
+    console.error(error);
+    $('status').textContent = 'Dati momentaneamente non disponibili. Riprova più tardi.';
+    $('status').classList.add('warning');
   }
 }
 
-function updateDashboard(filter) {
-  const grid = document.getElementById('signals-grid');
-  grid.innerHTML = '';
-
-  let filtered = allData;
-  if (filter !== 'all') {
-    filtered = allData.filter(s => s.signal === filter);
-  }
-
-  // Sort by NEW BUY, LONG, WAIT, NEW SELL, SHORT
-  const order = { 'NEW BUY': 1, 'LONG': 2, 'WAIT': 3, 'NEW SELL': 4, 'SHORT': 5 };
-  filtered.sort((a, b) => {
-    if (a.signal !== b.signal) return (order[a.signal] || 9) - (order[b.signal] || 9);
-    
-    // Sort by Profit Factor descending
-    const pfA = a.profit_factor || 0;
-    const pfB = b.profit_factor || 0;
-    if (pfB !== pfA) return pfB - pfA;
-    
-    // Sort by Average Profit descending
-    const apA = a.avg_profit || 0;
-    const apB = b.avg_profit || 0;
-    if (apB !== apA) return apB - apA;
-    
-    // Fallback to alphabetical ticker
-    return a.ticker.localeCompare(b.ticker);
-  });
-
-  filtered.forEach((item, index) => {
-    const card = document.createElement('div');
-    // Sanitize class name (e.g. 'NEW BUY' -> 'new_buy')
-    const className = item.signal.toLowerCase().replace(' ', '_');
-    card.className = `signal-card ${className}`;
-    card.style.animationDelay = `${index * 0.02}s`;
-    
-    let statsHtml = '';
-    const winRate = item.win_rate !== undefined ? item.win_rate.toFixed(0) : '--';
-    const avgProfit = item.avg_profit !== undefined ? item.avg_profit.toFixed(1) : '--';
-    const avgGiveback = item.avg_giveback !== undefined ? item.avg_giveback.toFixed(1) : '--';
-    const profitFactor = item.profit_factor !== undefined ? 
-      (item.profit_factor >= 999 ? '∞' : item.profit_factor.toFixed(2)) : '--';
-    
-    statsHtml = `
-    <div class="stats-row" style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: #a1a1aa; display: flex; flex-direction: column; gap: 0.35rem;">
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-        <span title="Percentuale di trade andati in profitto">Win Rate Storico</span>
-        <b style="color: #f8fafc; font-size: 0.8rem;">${winRate}%</b>
-      </div>
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-        <span title="Profitto percentuale medio per singolo trade">Profitto Medio</span>
-        <b style="color: #34d399; font-size: 0.8rem;">${avgProfit > 0 ? '+' : ''}${avgProfit}%</b>
-      </div>
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-        <span title="Rapporto tra vincite e perdite lorde">Profit Factor</span>
-        <b style="color: #60a5fa; font-size: 0.8rem;">${profitFactor}</b>
-      </div>
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-        <span title="Ritracciamento medio sopportato dai massimi prima di chiudere">Giveback Medio</span>
-        <b style="color: #f87171; font-size: 0.8rem;">${avgGiveback}%</b>
-      </div>
-    </div>`;
-    
-    card.innerHTML = `
-      <div class="card-header">
-        <div class="ticker">${item.ticker}</div>
-        <div class="badge">${item.signal}</div>
-      </div>
-      <div class="price-row">
-        <span class="label">Price</span>
-        <span class="value">$${item.price.toFixed(2)}</span>
-      </div>
-      <div class="price-row">
-        <span class="label">Supertrend</span>
-        <span class="value">$${item.supertrend.toFixed(2)}</span>
-      </div>
-      ${statsHtml}
-    `;
-    grid.appendChild(card);
-  });
-
-  // Update Stats
-  if (filter === 'all') {
-    document.getElementById('total-count').textContent = allData.length;
-    document.getElementById('new-buy-count').textContent = allData.filter(s => s.signal === 'NEW BUY').length;
-    document.getElementById('new-sell-count').textContent = allData.filter(s => s.signal === 'NEW SELL').length;
-    document.getElementById('long-count').textContent = allData.filter(s => s.signal === 'LONG').length;
-    document.getElementById('short-count').textContent = allData.filter(s => s.signal === 'SHORT').length;
-  }
-}
-
-document.querySelectorAll('.filter-btn').forEach(btn => {
-  btn.addEventListener('click', (e) => {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    e.target.classList.add('active');
-    updateDashboard(e.target.dataset.filter);
-  });
-});
-
-// Regenerate API logic
-const regenerateBtn = document.getElementById('regenerate-btn');
-const loadingOverlay = document.getElementById('loading-overlay');
-const signalsGrid = document.getElementById('signals-grid');
-const loadingText = document.getElementById('loading-text');
-
-regenerateBtn.addEventListener('click', async () => {
-  loadingOverlay.classList.remove('hidden');
-  document.getElementById('loading-spinner').style.display = 'block';
-  document.getElementById('progress-wrapper').classList.add('hidden');
-  document.getElementById('loading-title').textContent = "Sincronizzazione in corso";
-  
-  signalsGrid.style.opacity = '0.3';
-  regenerateBtn.disabled = true;
-  
-  const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-  const endpoint = isLocal ? 'http://localhost:8000/api/regenerate' : '/api/regenerate';
-  
-  loadingText.textContent = isLocal 
-    ? "Scaricando e calcolando nuovi dati storici sul tuo Mac..." 
-    : "Invio richiesta a GitHub per calcolare i dati...";
-  
-  try {
-    const res = await fetch(endpoint, { method: 'POST' });
-    const result = await res.json();
-    
-    if (result.status === 'success') {
-      if (isLocal) {
-        loadingText.textContent = "Dati caricati! Aggiornamento dashboard...";
-        await loadData();
-        closeOverlay();
-      } else {
-        startCloudProgress();
-      }
-    } else {
-      alert("Errore durante la rigenerazione:\n" + (result.message || result.error));
-      closeOverlay();
-    }
-  } catch (err) {
-    console.error(err);
-    alert(isLocal ? "Impossibile contattare il backend (./start.sh)." : "Errore di rete. Riprova più tardi.");
-    closeOverlay();
-  }
-});
-
-function closeOverlay() {
-  loadingOverlay.classList.add('hidden');
-  signalsGrid.style.opacity = '1';
-  regenerateBtn.disabled = false;
-}
-
-function startCloudProgress() {
-  document.getElementById('loading-spinner').style.display = 'none';
-  document.getElementById('loading-title').textContent = "Calcolo Cloud Avviato";
-  loadingText.textContent = "I server stanno elaborando 500 titoli...";
-  
-  const progressWrapper = document.getElementById('progress-wrapper');
-  const progressBar = document.getElementById('progress-bar');
-  progressWrapper.classList.remove('hidden');
-  progressBar.style.width = '0%';
-  
-  let progress = 0;
-  const totalSeconds = 120; // 2 minutes estimation for GitHub Actions + Vercel deploy
-  
-  const interval = setInterval(() => {
-    progress += 1;
-    const percentage = Math.min((progress / totalSeconds) * 100, 99);
-    progressBar.style.width = `${percentage}%`;
-    
-    if (progress === 30) loadingText.textContent = "Analisi Supertrend in corso...";
-    if (progress === 60) loadingText.textContent = "Generazione segnali e backtest...";
-    if (progress === 90) loadingText.textContent = "Salvando i dati e pubblicando...";
-    
-    if (progress >= totalSeconds) {
-      clearInterval(interval);
-      loadingText.textContent = "Completato! Ricaricando la dashboard...";
-      progressBar.style.width = `100%`;
-      setTimeout(() => {
-         window.location.reload(true);
-      }, 2000);
-    }
-  }, 1000);
-}
-
-loadData();
+load();

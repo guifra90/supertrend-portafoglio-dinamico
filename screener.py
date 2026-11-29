@@ -1,95 +1,62 @@
-import pandas as pd
+"""Backtest del singolo titolo e criteri della wishlist."""
 import numpy as np
 
-def backtest_single_stock(df):
-    """
-    Simula la strategia su un singolo titolo.
-    Regole:
-    - BUY: apertura della candela successiva al primo segnale verde (Direction passa a 1)
-    - SELL: apertura della candela successiva al primo segnale rosso (Direction passa a -1)
-    
-    Ritorna le metriche del backtest: 
-    num_trades, gross_profit, gross_loss, profit_factor, win_rate, avg_profit, avg_giveback
-    """
-    if 'Direction' not in df.columns or len(df) < 2:
-        return 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
-        
-    trades = []
-    givebacks = []
-    in_position = False
-    buy_price = 0.0
-    max_price = 0.0
-    
-    # Identifica i cambi di direzione (segnali)
-    signals = df['Direction'].diff()
-    trade_signals = signals.shift(1)
-    
-    for date, row in df.iterrows():
-        signal = trade_signals.loc[date]
-        
-        if pd.isna(signal):
-            continue
-            
-        # Segnale di BUY
-        if signal > 0 and not in_position:
-            buy_price = row['Open']
-            max_price = row['High']
-            in_position = True
-            
-        # Segnale di SELL
-        elif signal < 0 and in_position:
-            sell_price = row['Open']
-            trade_return = (sell_price - buy_price) / buy_price
-            trades.append(trade_return)
-            
-            # Calcolo giveback solo per trade che sono andati in profitto
-            if max_price > buy_price:
-                giveback = (max_price - sell_price) / max_price
-                givebacks.append(giveback)
-                
-            in_position = False
-            
-        # Aggiornamento picco massimo durante il trade
-        if in_position:
-            if row['High'] > max_price:
-                max_price = row['High']
-            
-    # Trade aperto a fine simulazione
-    if in_position:
-        sell_price = df.iloc[-1]['Close']
-        trade_return = (sell_price - buy_price) / buy_price
-        trades.append(trade_return)
-        # Anche qui diamo un'idea del giveback latente se in profitto
-        if max_price > buy_price:
-            giveback = (max_price - sell_price) / max_price
-            givebacks.append(giveback)
-        
-    num_trades = len(trades)
-    if num_trades == 0:
-        return 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
-        
-    trades_arr = np.array(trades)
-    winning_trades = trades_arr[trades_arr > 0]
-    losing_trades = trades_arr[trades_arr <= 0]
-    
-    gross_profit = winning_trades.sum() if len(winning_trades) > 0 else 0.0
-    gross_loss = abs(losing_trades.sum()) if len(losing_trades) > 0 else 0.0
-    
-    if gross_loss == 0:
-        profit_factor = 999.0 if gross_profit > 0 else 0.0
-    else:
-        profit_factor = gross_profit / gross_loss
-        
-    # Nuove Metriche Statistiche
-    win_rate = (len(winning_trades) / num_trades * 100) if num_trades > 0 else 0.0
-    avg_profit = (trades_arr.mean() * 100) if num_trades > 0 else 0.0
-    avg_giveback = -(np.mean(givebacks) * 100) if len(givebacks) > 0 else 0.0 # Valore negativo
-        
-    return num_trades, gross_profit, gross_loss, profit_factor, win_rate, avg_profit, avg_giveback
+import config
 
-def filter_wishlist(results_df, min_pf=3.0, min_trades=3):
+
+def trade_returns(df, cost=config.COST):
+    """Elenco (data di uscita, rendimento netto) dei trade chiusi.
+
+    Acquisto all'apertura della settimana successiva al segnale verde, vendita
+    all'apertura della settimana successiva al segnale rosso.
     """
-    Filtra i risultati dei singoli titoli per ottenere la wishlist.
-    """
-    filtered = results_df[(results_df['Profit_Factor'] >= min_pf) & (results_df['Num_Trades'] >= min_trades)]
-    return filtered.sort_values(by='Profit_Factor', ascending=False)
+    if "Direction" not in df.columns:
+        return []
+    signals = df["Direction"].diff().shift(1)
+    trades, entry = [], None
+    for date, signal, open_price in zip(df.index, signals, df["Open"]):
+        if signal > 0 and entry is None:
+            entry = open_price
+        elif signal < 0 and entry is not None:
+            trades.append((date, open_price * (1 - cost) / (entry * (1 + cost)) - 1))
+            entry = None
+    return trades
+
+
+def trade_stats(returns):
+    """Statistiche su una lista di rendimenti. Profit Factor None = nessuna perdita."""
+    r = np.asarray(returns, dtype=float)
+    if len(r) == 0:
+        return {"num_trades": 0, "profit_factor": 0.0, "win_rate": 0.0, "avg_return": 0.0}
+    gains, losses = r[r > 0].sum(), -r[r <= 0].sum()
+    if losses > 0:
+        profit_factor = float(gains / losses)
+    else:
+        profit_factor = None if gains > 0 else 0.0
+    return {
+        "num_trades": int(len(r)),
+        "profit_factor": profit_factor,
+        "win_rate": float((r > 0).mean() * 100),
+        "avg_return": float(r.mean() * 100),
+    }
+
+
+def qualifies(stats):
+    pf = stats["profit_factor"]
+    return stats["num_trades"] >= config.MIN_TRADES and (pf is None or pf >= config.MIN_PROFIT_FACTOR)
+
+
+def rank_key(ticker, stats):
+    """Priorità quando i segnali superano i posti: Profit Factor, poi rendimento medio."""
+    pf = stats["profit_factor"]
+    return (-(float("inf") if pf is None else pf), -stats["avg_return"], ticker)
+
+
+def is_new_buy(df, week):
+    d = df["Direction"].loc[:week].dropna()
+    return len(d) >= 2 and d.index[-1] == week and d.iloc[-1] > 0 and d.iloc[-2] < 0
+
+
+def is_red(df, week):
+    d = df["Direction"].loc[:week].dropna()
+    return len(d) >= 1 and d.index[-1] == week and d.iloc[-1] < 0

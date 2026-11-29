@@ -2,16 +2,20 @@ name: Supertrend Strategy Automation
 
 on:
   schedule:
-    # Esegue ogni Sabato alle 04:00 UTC (dopo la chiusura settimanale dei mercati USA)
+    # Ogni sabato alle 04:00 UTC (dopo la chiusura settimanale dei mercati USA).
+    # La seconda esecuzione, la domenica, recupera un eventuale errore del sabato.
     - cron: '0 4 * * 6'
+    - cron: '0 4 * * 0'
   workflow_dispatch:
-    # Permette di avviarlo manualmente dal bottone "Run workflow" su GitHub, o tramite API
+
+concurrency:
+  group: strategy
+  cancel-in-progress: false
 
 jobs:
   run-strategy:
     runs-on: ubuntu-latest
-    
-    # Questo permesso serve per poter pushare i nuovi file sul repository
+
     permissions:
       contents: write
 
@@ -29,33 +33,27 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Elimina la cache precedente
-        run: |
-          if [ -f data/stocks_weekly.csv ]; then
-            rm data/stocks_weekly.csv
-            echo "Cache eliminata per scaricare i dati freschi."
-          fi
+      - name: Test
+        run: python -m unittest discover -s tests -t .
 
-      - name: Esegui lo script della strategia (main.py)
-        run: python main.py
-
-      - name: Copia i risultati nel frontend
+      - name: Aggiorna il portafoglio
+        id: update
         run: |
-          cp output/current_signals.json frontend/public/
-          cp output/performance_report.html frontend/public/
+          before=$(sha256sum portfolio/ledger.json 2>/dev/null || true)
+          python main.py
+          after=$(sha256sum portfolio/ledger.json)
+          if [ "$before" != "$after" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add portfolio/ output/ frontend/public/portfolio.json
+          git diff --staged --quiet || (git commit -m "Auto-update strategy data" && git pull --rebase origin main && git push)
 
       - name: Invia Notifica Email
+        if: steps.update.outputs.changed == 'true'
         env:
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
         run: python send_email.py
-
-      - name: Commit and push changes
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/
-          git add frontend/public/current_signals.json
-          git add frontend/public/performance_report.html
-          # Commit solo se ci sono modifiche effettive, raggruppiamo ed eseguiamo rebase prima del push
-          git diff --staged --quiet || (git commit -m "Auto-update strategy data [skip ci]" && git pull --rebase origin main && git push)

@@ -23,5 +23,5 @@ node_modules/
 
 # Project Specific
 data/
-# Not ignoriamo output/current_signals.json perchè vogliamo committarlo con le actions!
+# portfolio/ledger.json va committato: è il registro permanente
 output/portfolio_history.csv

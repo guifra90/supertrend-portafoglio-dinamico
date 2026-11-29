@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-11-29",
+  "next_update": "2026-12-05",
+  "data_through": "2026-11-27",
+  "start_date": "2026-11-30",
+  "initial_capital": 100000.0,
+  "equity": 100000.0,
+  "cash": 100000.0,
+  "invested_pct": 0.0,
+  "max_positions": 20,
+  "metrics": {
+    "total_return": 0.0,
+    "max_drawdown": 0.0,
+    "weeks": 0,
+    "cagr": null,
+    "volatility": null,
+    "sharpe": null
+  },
+  "benchmark_metrics": {
+    "total_return": 0.0,
+    "max_drawdown": 0.0,
+    "weeks": 0,
+    "cagr": null,
+    "volatility": null,
+    "sharpe": null
+  },
+  "closed_trades": {
+    "num_trades": 0,
+    "profit_factor": 0.0,
+    "win_rate": 0.0,
+    "avg_return": 0.0
+  },
+  "positions": [],
+  "orders": [
+    {
+      "ticker": "CMS",
+      "side": "BUY",
+      "signal_week": "2026-11-23",
+      "num_trades": 3,
+      "profit_factor": 44.2645110899437,
+      "win_rate": 66.66666666666666,
+      "avg_return": 19.769495814712958,
+      "name": "CMS Energy"
+    },
+    {
+      "ticker": "AZO",
+      "side": "BUY",
+      "signal_week": "2026-11-23",
+      "num_trades": 6,
+      "profit_factor": 21.116131988822747,
+      "win_rate": 83.33333333333334,
+      "avg_return": 20.483778930510724,
+      "name": "AutoZone"
+    },
+    {
+      "ticker": "FERG",
+      "side": "BUY",
+      "signal_week": "2026-11-23",
+      "num_trades": 8,
+      "profit_factor": 12.98054221888252,
+      "win_rate": 62.5,
+      "avg_return": 27.286607438604083,
+      "name": "Ferguson Enterprises"
+    },
+    {
+      "ticker": "PHM",
+      "side": "BUY",
+      "signal_week": "2026-11-23",
+      "num_trades": 6,
+      "profit_factor": 5.807143148017878,
+      "win_rate": 66.66666666666666,
+      "avg_return": 21.344335640638423,
+      "name": "PulteGroup"
+    }
+  ],
+  "trades": [],
+  "history": [
+    {
+      "date": "2026-11-27",
+      "equity": 100000.0,
+      "benchmark": 100000.0
+    }
+  ],
+  "simulation": {
+    "start": "2020-01-06",
+    "end": "2026-11-27",
+    "strategy": {
+      "total_return": 96.12873152523109,
+      "max_drawdown": -25.420195776686995,
+      "weeks": 359,
+      "cagr": 10.248746039550927,
+      "volatility": 15.35207331915314,
+      "sharpe": 0.713047686676262
+    },
+    "benchmark": {
+      "total_return": 147.34732402928623,
+      "max_drawdown": -31.655631811558006,
+      "weeks": 359,
+      "cagr": 14.016916160741388,
+      "volatility": 19.192057921005155,
+      "sharpe": 0.7810109242599171
+    }
+  },
+  "rules": {
+    "period": 10,
+    "multiplier": 3.0,
+    "min_profit_factor": 3.0,
+    "min_trades": 3,
+    "allocation_pct": 5.0,
+    "cost_pct": 0.1
+  }
+}

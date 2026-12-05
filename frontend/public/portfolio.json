@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-29",
-  "next_update": "2026-12-05",
-  "data_through": "2026-11-27",
+  "generated_at": "2026-12-05",
+  "next_update": "2026-12-12",
+  "data_through": "2026-12-04",
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "equity": 100000.0,
-  "cash": 100000.0,
-  "invested_pct": 0.0,
+  "equity": 99272.8933844484,
+  "cash": 80001.49845159898,
+  "invested_pct": 19.412544830559337,
   "max_positions": 20,
   "metrics": {
-    "total_return": 0.0,
-    "max_drawdown": 0.0,
-    "weeks": 0,
+    "total_return": -0.7271066155515982,
+    "max_drawdown": -0.7271066155515982,
+    "weeks": 1,
     "cagr": null,
     "volatility": null,
     "sharpe": null
   },
   "benchmark_metrics": {
-    "total_return": 0.0,
+    "total_return": 0.043985600553564375,
     "max_drawdown": 0.0,
-    "weeks": 0,
+    "weeks": 1,
     "cagr": null,
     "volatility": null,
     "sharpe": null
@@ -30,75 +30,128 @@
     "win_rate": 0.0,
     "avg_return": 0.0
   },
-  "positions": [],
-  "orders": [
+  "positions": [
     {
       "ticker": "CMS",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 3,
-      "profit_factor": 44.2645110899437,
-      "win_rate": 66.66666666666666,
-      "avg_return": 19.769495814712958,
-      "name": "CMS Energy"
-    },
-    {
-      "ticker": "AZO",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 6,
-      "profit_factor": 21.116131988822747,
-      "win_rate": 83.33333333333334,
-      "avg_return": 20.483778930510724,
-      "name": "AutoZone"
+      "name": "CMS Energy",
+      "entry_date": "2026-11-30",
+      "entry_price": 71.81999969482422,
+      "price": 71.27999877929688,
+      "value": 4957.448502637582,
+      "weight": 4.993758450697269,
+      "return_pct": -0.851029947248353,
+      "exit_level": 62.88207406828019
     },
     {
       "ticker": "FERG",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 8,
-      "profit_factor": 12.98054221888252,
-      "win_rate": 62.5,
-      "avg_return": 27.286607438604083,
-      "name": "Ferguson Enterprises"
+      "name": "Ferguson Enterprises",
+      "entry_date": "2026-11-30",
+      "entry_price": 262.7900085449219,
+      "price": 258.8299865722656,
+      "value": 4919.243047397756,
+      "weight": 4.955273166409372,
+      "return_pct": -1.605309658145604,
+      "exit_level": 210.8440951473368
     },
     {
       "ticker": "PHM",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 6,
-      "profit_factor": 5.807143148017878,
-      "win_rate": 66.66666666666666,
-      "avg_return": 21.344335640638423,
-      "name": "PulteGroup"
+      "name": "PulteGroup",
+      "entry_date": "2026-11-30",
+      "entry_price": 134.69000244140625,
+      "price": 128.16000366210938,
+      "value": 4752.126539394443,
+      "weight": 4.786932643326066,
+      "return_pct": -4.943225651721038,
+      "exit_level": 101.99401714370457
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "entry_date": "2026-11-30",
+      "entry_price": 3384.639892578125,
+      "price": 3145.989990234375,
+      "value": 4642.57684341963,
+      "weight": 4.676580570126621,
+      "return_pct": -7.143824961026043,
+      "exit_level": 2787.647435988267
     }
   ],
-  "trades": [],
+  "orders": [
+    {
+      "ticker": "D",
+      "side": "BUY",
+      "signal_week": "2026-11-30",
+      "num_trades": 3,
+      "profit_factor": 21.193391698683076,
+      "win_rate": 66.66666666666666,
+      "avg_return": 19.86772054828897,
+      "name": "Dominion Energy"
+    }
+  ],
+  "trades": [
+    {
+      "date": "2026-11-30",
+      "ticker": "PHM",
+      "side": "BUY",
+      "price": 134.69000244140625,
+      "shares": 37.07963798068628,
+      "name": "PulteGroup"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "FERG",
+      "side": "BUY",
+      "price": 262.7900085449219,
+      "shares": 19.00569216320033,
+      "name": "Ferguson Enterprises"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "AZO",
+      "side": "BUY",
+      "price": 3384.639892578125,
+      "shares": 1.4757125285938242,
+      "name": "AutoZone"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "CMS",
+      "side": "BUY",
+      "price": 71.81999969482422,
+      "shares": 69.54894202491853,
+      "name": "CMS Energy"
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",
       "equity": 100000.0,
       "benchmark": 100000.0
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 99272.8933844484,
+      "benchmark": 100043.98560055355
     }
   ],
   "simulation": {
     "start": "2020-01-06",
-    "end": "2026-11-27",
+    "end": "2026-12-04",
     "strategy": {
-      "total_return": 96.12873814830269,
-      "max_drawdown": -25.42018984509131,
-      "weeks": 359,
-      "cagr": 10.248746578814139,
-      "volatility": 15.352070470018761,
-      "sharpe": 0.7130478220312029
+      "total_return": 82.83772338967994,
+      "max_drawdown": -28.98799804735168,
+      "weeks": 360,
+      "cagr": 9.107335393131798,
+      "volatility": 15.086183430853255,
+      "sharpe": 0.6538266928576039
     },
     "benchmark": {
-      "total_return": 147.34732402928623,
+      "total_return": 147.4561212352137,
       "max_drawdown": -31.655631811558006,
-      "weeks": 359,
-      "cagr": 14.016916160741388,
-      "volatility": 19.192057921005155,
-      "sharpe": 0.7810109242599171
+      "weeks": 360,
+      "cagr": 13.982618331842534,
+      "volatility": 19.165534242154944,
+      "sharpe": 0.7802508135806521
     }
   },
   "rules": {

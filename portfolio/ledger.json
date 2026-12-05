@@ -1,54 +1,98 @@
 {
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "cash": 100000.0,
+  "cash": 80001.49845159898,
   "benchmark_start": 16393.859375,
-  "last_week": "2026-11-23",
-  "positions": {},
+  "last_week": "2026-11-30",
+  "positions": {
+    "CMS": {
+      "shares": 69.54894202491853,
+      "entry_date": "2026-11-30",
+      "entry_price": 71.81999969482422,
+      "cost_basis": 5000.0,
+      "dividends": 0.0,
+      "last_price": 71.27999877929688,
+      "missing_weeks": 0
+    },
+    "AZO": {
+      "shares": 1.4757125285938242,
+      "entry_date": "2026-11-30",
+      "entry_price": 3384.639892578125,
+      "cost_basis": 4999.75024975025,
+      "dividends": 0.0,
+      "last_price": 3145.989990234375,
+      "missing_weeks": 0
+    },
+    "FERG": {
+      "shares": 19.00569216320033,
+      "entry_date": "2026-11-30",
+      "entry_price": 262.7900085449219,
+      "cost_basis": 4999.500511975538,
+      "dividends": 0.0,
+      "last_price": 258.8299865722656,
+      "missing_weeks": 0
+    },
+    "PHM": {
+      "shares": 37.07963798068628,
+      "entry_date": "2026-11-30",
+      "entry_price": 134.69000244140625,
+      "cost_basis": 4999.250786675239,
+      "dividends": 0.0,
+      "last_price": 128.16000366210938,
+      "missing_weeks": 0
+    }
+  },
   "orders": [
     {
-      "ticker": "CMS",
+      "ticker": "D",
       "side": "BUY",
-      "signal_week": "2026-11-23",
+      "signal_week": "2026-11-30",
       "num_trades": 3,
-      "profit_factor": 44.2645110899437,
+      "profit_factor": 21.193391698683076,
       "win_rate": 66.66666666666666,
-      "avg_return": 19.769495814712958
-    },
-    {
-      "ticker": "AZO",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 6,
-      "profit_factor": 21.116131988822747,
-      "win_rate": 83.33333333333334,
-      "avg_return": 20.483778930510724
-    },
-    {
-      "ticker": "FERG",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 8,
-      "profit_factor": 12.98054221888252,
-      "win_rate": 62.5,
-      "avg_return": 27.286607438604083
-    },
-    {
-      "ticker": "PHM",
-      "side": "BUY",
-      "signal_week": "2026-11-23",
-      "num_trades": 6,
-      "profit_factor": 5.807143148017878,
-      "win_rate": 66.66666666666666,
-      "avg_return": 21.344335640638423
+      "avg_return": 19.86772054828897
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "date": "2026-11-30",
+      "ticker": "CMS",
+      "side": "BUY",
+      "price": 71.81999969482422,
+      "shares": 69.54894202491853
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "AZO",
+      "side": "BUY",
+      "price": 3384.639892578125,
+      "shares": 1.4757125285938242
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "FERG",
+      "side": "BUY",
+      "price": 262.7900085449219,
+      "shares": 19.00569216320033
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "PHM",
+      "side": "BUY",
+      "price": 134.69000244140625,
+      "shares": 37.07963798068628
+    }
+  ],
   "history": [
     {
       "date": "2026-11-27",
       "equity": 100000.0,
       "benchmark": 100000.0
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 99272.8933844484,
+      "benchmark": 100043.98560055355
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-06",
-  "next_update": "2026-12-12",
-  "data_through": "2026-12-04",
+  "generated_at": "2026-12-12",
+  "next_update": "2026-12-19",
+  "data_through": "2026-12-11",
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "equity": 99272.8933844484,
-  "cash": 80001.49845159898,
-  "invested_pct": 19.412544830559337,
+  "equity": 98383.5765727816,
+  "cash": 75035.0027019658,
+  "invested_pct": 23.732186493081127,
   "max_positions": 20,
   "metrics": {
-    "total_return": -0.7271066155515982,
-    "max_drawdown": -0.7271066155515982,
-    "weeks": 1,
+    "total_return": -1.6164234272183942,
+    "max_drawdown": -1.6164234272183942,
+    "weeks": 2,
     "cagr": null,
     "volatility": null,
     "sharpe": null
   },
   "benchmark_metrics": {
-    "total_return": 0.043985600553564375,
-    "max_drawdown": 0.0,
-    "weeks": 1,
+    "total_return": -3.1001210914528787,
+    "max_drawdown": -3.142724345829173,
+    "weeks": 2,
     "cagr": null,
     "volatility": null,
     "sharpe": null
@@ -36,59 +36,88 @@
       "name": "CMS Energy",
       "entry_date": "2026-11-30",
       "entry_price": 71.81999969482422,
-      "price": 71.27999877929688,
-      "value": 4957.448502637582,
-      "weight": 4.993758450697269,
-      "return_pct": -0.851029947248353,
-      "exit_level": 62.882074060026206
+      "price": 69.19000244140625,
+      "value": 4812.091468501335,
+      "weight": 4.891153214928586,
+      "return_pct": -3.7581706299733018,
+      "exit_level": 62.882074070996126
     },
     {
       "ticker": "FERG",
       "name": "Ferguson Enterprises",
       "entry_date": "2026-11-30",
       "entry_price": 262.7900085449219,
-      "price": 258.8299865722656,
-      "value": 4919.243047397756,
-      "weight": 4.955273166409372,
-      "return_pct": -1.605309658145604,
-      "exit_level": 210.84409534661364
-    },
-    {
-      "ticker": "PHM",
-      "name": "PulteGroup",
-      "entry_date": "2026-11-30",
-      "entry_price": 134.69000244140625,
-      "price": 128.16000366210938,
-      "value": 4752.126539394443,
-      "weight": 4.786932643326066,
-      "return_pct": -4.943225651721038,
-      "exit_level": 101.99401714375135
+      "price": 248.3300018310547,
+      "value": 4719.683569688,
+      "weight": 4.797227071935631,
+      "return_pct": -5.5968979624520365,
+      "exit_level": 210.8440952197468
     },
     {
       "ticker": "AZO",
       "name": "AutoZone",
       "entry_date": "2026-11-30",
       "entry_price": 3384.639892578125,
-      "price": 3145.989990234375,
-      "value": 4642.57684341963,
-      "weight": 4.676580570126621,
-      "return_pct": -7.143824961026043,
+      "price": 3165.590087890625,
+      "value": 4671.50095309262,
+      "weight": 4.748252824125341,
+      "return_pct": -6.565313870908391,
       "exit_level": 2787.647435988267
+    },
+    {
+      "ticker": "PHM",
+      "name": "PulteGroup",
+      "entry_date": "2026-11-30",
+      "entry_price": 134.69000244140625,
+      "price": 123.95999908447266,
+      "value": 4596.391890138449,
+      "weight": 4.671909733570376,
+      "return_pct": -8.058385420682463,
+      "exit_level": 101.99401716163396
+    },
+    {
+      "ticker": "D",
+      "name": "Dominion Energy",
+      "entry_date": "2026-12-07",
+      "entry_price": 69.5,
+      "price": 63.720001220703125,
+      "value": 4548.9059893954,
+      "weight": 4.623643648521192,
+      "return_pct": -8.408136869313225,
+      "exit_level": 60.67446178547719
     }
   ],
   "orders": [
     {
-      "ticker": "D",
+      "ticker": "TDG",
       "side": "BUY",
-      "signal_week": "2026-11-30",
-      "num_trades": 3,
-      "profit_factor": 21.193391698683076,
-      "win_rate": 66.66666666666666,
-      "avg_return": 19.86772054828897,
-      "name": "Dominion Energy"
+      "signal_week": "2026-12-07",
+      "num_trades": 5,
+      "profit_factor": 10.992781347774596,
+      "win_rate": 80.0,
+      "avg_return": 41.357357592330644,
+      "name": "TransDigm Group"
+    },
+    {
+      "ticker": "TKO",
+      "side": "BUY",
+      "signal_week": "2026-12-07",
+      "num_trades": 6,
+      "profit_factor": 4.058913169628629,
+      "win_rate": 50.0,
+      "avg_return": 12.987259451180647,
+      "name": "TKO Group Holdings"
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-07",
+      "ticker": "D",
+      "side": "BUY",
+      "price": 69.5,
+      "shares": 71.38898151680237,
+      "name": "Dominion Energy"
+    },
     {
       "date": "2026-11-30",
       "ticker": "PHM",
@@ -132,26 +161,31 @@
       "date": "2026-12-04",
       "equity": 99272.8933844484,
       "benchmark": 100043.98560055355
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 98383.5765727816,
+      "benchmark": 96899.87890854712
     }
   ],
   "simulation": {
     "start": "2020-01-06",
-    "end": "2026-12-04",
+    "end": "2026-12-11",
     "strategy": {
-      "total_return": 82.8377188792514,
-      "max_drawdown": -28.987996645481097,
-      "weeks": 360,
-      "cagr": 9.107335004349215,
-      "volatility": 15.086183123558495,
-      "sharpe": 0.6538266795012576
+      "total_return": 63.753628714069556,
+      "max_drawdown": -29.446205265569503,
+      "weeks": 361,
+      "cagr": 7.362591904862326,
+      "volatility": 15.30223471442627,
+      "sharpe": 0.5413210544844487
     },
     "benchmark": {
-      "total_return": 147.4561212352137,
+      "total_return": 139.67925746791002,
       "max_drawdown": -31.655631811558006,
-      "weeks": 360,
-      "cagr": 13.982618331842534,
-      "volatility": 19.165534242154944,
-      "sharpe": 0.7802508135806521
+      "weeks": 361,
+      "cagr": 13.418424609315016,
+      "volatility": 19.183126417006864,
+      "sharpe": 0.7537774690100852
     }
   },
   "rules": {

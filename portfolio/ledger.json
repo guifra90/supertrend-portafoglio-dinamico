@@ -1,9 +1,9 @@
 {
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "cash": 80001.49845159898,
+  "cash": 75035.0027019658,
   "benchmark_start": 16393.859375,
-  "last_week": "2026-11-30",
+  "last_week": "2026-12-07",
   "positions": {
     "CMS": {
       "shares": 69.54894202491853,
@@ -11,7 +11,7 @@
       "entry_price": 71.81999969482422,
       "cost_basis": 5000.0,
       "dividends": 0.0,
-      "last_price": 71.27999877929688,
+      "last_price": 69.19000244140625,
       "missing_weeks": 0
     },
     "AZO": {
@@ -20,7 +20,7 @@
       "entry_price": 3384.639892578125,
       "cost_basis": 4999.75024975025,
       "dividends": 0.0,
-      "last_price": 3145.989990234375,
+      "last_price": 3165.590087890625,
       "missing_weeks": 0
     },
     "FERG": {
@@ -29,7 +29,7 @@
       "entry_price": 262.7900085449219,
       "cost_basis": 4999.500511975538,
       "dividends": 0.0,
-      "last_price": 258.8299865722656,
+      "last_price": 248.3300018310547,
       "missing_weeks": 0
     },
     "PHM": {
@@ -38,19 +38,37 @@
       "entry_price": 134.69000244140625,
       "cost_basis": 4999.250786675239,
       "dividends": 0.0,
-      "last_price": 128.16000366210938,
+      "last_price": 123.95999908447266,
+      "missing_weeks": 0
+    },
+    "D": {
+      "shares": 71.38898151680237,
+      "entry_date": "2026-12-07",
+      "entry_price": 69.5,
+      "cost_basis": 4966.495749633182,
+      "dividends": 0.0,
+      "last_price": 63.720001220703125,
       "missing_weeks": 0
     }
   },
   "orders": [
     {
-      "ticker": "D",
+      "ticker": "TDG",
       "side": "BUY",
-      "signal_week": "2026-11-30",
-      "num_trades": 3,
-      "profit_factor": 21.193391698683076,
-      "win_rate": 66.66666666666666,
-      "avg_return": 19.86772054828897
+      "signal_week": "2026-12-07",
+      "num_trades": 5,
+      "profit_factor": 10.992781347774596,
+      "win_rate": 80.0,
+      "avg_return": 41.357357592330644
+    },
+    {
+      "ticker": "TKO",
+      "side": "BUY",
+      "signal_week": "2026-12-07",
+      "num_trades": 6,
+      "profit_factor": 4.058913169628629,
+      "win_rate": 50.0,
+      "avg_return": 12.987259451180647
     }
   ],
   "trades": [
@@ -81,6 +99,13 @@
       "side": "BUY",
       "price": 134.69000244140625,
       "shares": 37.07963798068628
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "D",
+      "side": "BUY",
+      "price": 69.5,
+      "shares": 71.38898151680237
     }
   ],
   "history": [
@@ -93,6 +118,11 @@
       "date": "2026-12-04",
       "equity": 99272.8933844484,
       "benchmark": 100043.98560055355
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 98383.5765727816,
+      "benchmark": 96899.87890854712
     }
   ]
 }

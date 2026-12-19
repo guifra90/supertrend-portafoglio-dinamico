@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-13",
-  "next_update": "2026-12-19",
-  "data_through": "2026-12-11",
+  "generated_at": "2026-12-19",
+  "next_update": "2026-12-26",
+  "data_through": "2026-12-18",
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "equity": 98383.5765727816,
-  "cash": 75035.0027019658,
-  "invested_pct": 23.732186493081127,
+  "equity": 97489.46299064631,
+  "cash": 65207.11119051656,
+  "invested_pct": 33.11368306873031,
   "max_positions": 20,
   "metrics": {
-    "total_return": -1.6164234272183942,
-    "max_drawdown": -1.6164234272183942,
-    "weeks": 2,
+    "total_return": -2.510537009353686,
+    "max_drawdown": -2.510537009353686,
+    "weeks": 3,
     "cagr": null,
     "volatility": null,
     "sharpe": null
   },
   "benchmark_metrics": {
-    "total_return": -3.1001210914528787,
+    "total_return": 0.15061374924110194,
     "max_drawdown": -3.142724345829173,
-    "weeks": 2,
+    "weeks": 3,
     "cagr": null,
     "volatility": null,
     "sharpe": null
@@ -32,36 +32,69 @@
   },
   "positions": [
     {
+      "ticker": "TDG",
+      "name": "TransDigm Group",
+      "entry_date": "2026-12-14",
+      "entry_price": 1284.18994140625,
+      "price": 1268.5,
+      "value": 4863.134634676643,
+      "weight": 4.988369497063739,
+      "return_pct": -1.320456859747215,
+      "exit_level": 1025.7783364444763
+    },
+    {
+      "ticker": "TKO",
+      "name": "TKO Group Holdings",
+      "entry_date": "2026-12-14",
+      "entry_price": 215.57000732421875,
+      "price": 212.8800048828125,
+      "value": 4861.607875699259,
+      "weight": 4.986803421171485,
+      "return_pct": -0.9757707047748528,
+      "exit_level": 174.40868565226953
+    },
+    {
       "ticker": "CMS",
       "name": "CMS Energy",
       "entry_date": "2026-11-30",
       "entry_price": 71.81999969482422,
-      "price": 69.19000244140625,
-      "value": 4812.091468501335,
-      "weight": 4.891153214928586,
-      "return_pct": -3.7581706299733018,
-      "exit_level": 62.882074062919536
+      "price": 68.91999816894531,
+      "value": 4793.312957009469,
+      "weight": 4.916749779890947,
+      "return_pct": -4.133740859810623,
+      "exit_level": 62.88207430282043
+    },
+    {
+      "ticker": "D",
+      "name": "Dominion Energy",
+      "entry_date": "2026-12-07",
+      "entry_price": 69.5,
+      "price": 65.37999725341797,
+      "value": 4667.411415492846,
+      "weight": 4.787606036911562,
+      "return_pct": -6.022039466406993,
+      "exit_level": 60.674461778043145
     },
     {
       "ticker": "FERG",
       "name": "Ferguson Enterprises",
       "entry_date": "2026-11-30",
       "entry_price": 262.7900085449219,
-      "price": 248.3300018310547,
-      "value": 4719.683569688,
-      "weight": 4.797227071935631,
-      "return_pct": -5.5968979624520365,
-      "exit_level": 210.84409530536948
+      "price": 239.3300018310547,
+      "value": 4548.6323402191965,
+      "weight": 4.66576817707532,
+      "return_pct": -9.018264338134493,
+      "exit_level": 210.84409531581028
     },
     {
       "ticker": "AZO",
       "name": "AutoZone",
       "entry_date": "2026-11-30",
       "entry_price": 3384.639892578125,
-      "price": 3165.590087890625,
-      "value": 4671.50095309262,
-      "weight": 4.748252824125341,
-      "return_pct": -6.565313870908391,
+      "price": 2929.199951171875,
+      "value": 4322.657066700754,
+      "weight": 4.4339736152977824,
+      "return_pct": -13.542540111544952,
       "exit_level": 2787.647435988267
     },
     {
@@ -69,47 +102,62 @@
       "name": "PulteGroup",
       "entry_date": "2026-11-30",
       "entry_price": 134.69000244140625,
-      "price": 123.95999908447266,
-      "value": 4596.391890138449,
-      "weight": 4.671909733570376,
-      "return_pct": -8.058385420682463,
-      "exit_level": 101.99401718354386
-    },
-    {
-      "ticker": "D",
-      "name": "Dominion Energy",
-      "entry_date": "2026-12-07",
-      "entry_price": 69.5,
-      "price": 63.720001220703125,
-      "value": 4548.9059893954,
-      "weight": 4.623643648521192,
-      "return_pct": -8.408136869313225,
-      "exit_level": 60.67446165543955
+      "price": 113.95999908447266,
+      "value": 4225.5955103315855,
+      "weight": 4.3344125413194785,
+      "return_pct": -15.275164353111625,
+      "exit_level": 101.76428029512607
     }
   ],
   "orders": [
     {
-      "ticker": "TDG",
+      "ticker": "CSCO",
       "side": "BUY",
-      "signal_week": "2026-12-07",
-      "num_trades": 5,
-      "profit_factor": 10.992781347774596,
-      "win_rate": 80.0,
-      "avg_return": 41.357357592330644,
-      "name": "TransDigm Group"
+      "signal_week": "2026-12-14",
+      "num_trades": 7,
+      "profit_factor": 5.3860716651949,
+      "win_rate": 71.42857142857143,
+      "avg_return": 12.513897306084946,
+      "name": "Cisco"
     },
     {
-      "ticker": "TKO",
+      "ticker": "FTNT",
       "side": "BUY",
-      "signal_week": "2026-12-07",
+      "signal_week": "2026-12-14",
       "num_trades": 6,
-      "profit_factor": 4.058913169628629,
-      "win_rate": 50.0,
-      "avg_return": 12.987259451180647,
-      "name": "TKO Group Holdings"
+      "profit_factor": 4.510481513436948,
+      "win_rate": 66.66666666666666,
+      "avg_return": 20.454598365576977,
+      "name": "Fortinet"
+    },
+    {
+      "ticker": "FFIV",
+      "side": "BUY",
+      "signal_week": "2026-12-14",
+      "num_trades": 7,
+      "profit_factor": 3.5276699949021353,
+      "win_rate": 71.42857142857143,
+      "avg_return": 8.545717202125989,
+      "name": "F5, Inc."
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-14",
+      "ticker": "TKO",
+      "side": "BUY",
+      "price": 215.57000732421875,
+      "shares": 22.83731569047787,
+      "name": "TKO Group Holdings"
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "TDG",
+      "side": "BUY",
+      "price": 1284.18994140625,
+      "shares": 3.833767942196802,
+      "name": "TransDigm Group"
+    },
     {
       "date": "2026-12-07",
       "ticker": "D",
@@ -166,26 +214,31 @@
       "date": "2026-12-11",
       "equity": 98383.5765727816,
       "benchmark": 96899.87890854712
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 97489.46299064631,
+      "benchmark": 100150.61374924109
     }
   ],
   "simulation": {
     "start": "2020-01-06",
-    "end": "2026-12-11",
+    "end": "2026-12-18",
     "strategy": {
-      "total_return": 63.753656213966295,
-      "max_drawdown": -29.446205451375786,
-      "weeks": 361,
-      "cagr": 7.362594501965658,
-      "volatility": 15.302235194202401,
-      "sharpe": 0.5413212010592882
+      "total_return": 62.139889232491406,
+      "max_drawdown": -29.44620976839377,
+      "weeks": 362,
+      "cagr": 7.188927706939308,
+      "volatility": 15.323229721567861,
+      "sharpe": 0.5302561458766746
     },
     "benchmark": {
-      "total_return": 139.67925746791002,
+      "total_return": 147.71986310765425,
       "max_drawdown": -31.655631811558006,
-      "weeks": 361,
-      "cagr": 13.418424609315016,
-      "volatility": 19.183126417006864,
-      "sharpe": 0.7537774690100852
+      "weeks": 362,
+      "cagr": 13.917660831649181,
+      "volatility": 19.191995868337123,
+      "sharpe": 0.7764570238330142
     }
   },
   "rules": {

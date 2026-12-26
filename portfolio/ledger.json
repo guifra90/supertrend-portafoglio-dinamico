@@ -1,9 +1,9 @@
 {
   "start_date": "2026-11-30",
   "initial_capital": 100000.0,
-  "cash": 65207.11119051656,
+  "cash": 50580.26395268083,
   "benchmark_start": 16393.859375,
-  "last_week": "2026-12-14",
+  "last_week": "2026-12-21",
   "positions": {
     "CMS": {
       "shares": 69.54894202491853,
@@ -11,7 +11,7 @@
       "entry_price": 71.81999969482422,
       "cost_basis": 5000.0,
       "dividends": 0.0,
-      "last_price": 68.91999816894531,
+      "last_price": 70.94999694824219,
       "missing_weeks": 0
     },
     "AZO": {
@@ -20,7 +20,7 @@
       "entry_price": 3384.639892578125,
       "cost_basis": 4999.75024975025,
       "dividends": 0.0,
-      "last_price": 2929.199951171875,
+      "last_price": 3055.06005859375,
       "missing_weeks": 0
     },
     "FERG": {
@@ -29,7 +29,7 @@
       "entry_price": 262.7900085449219,
       "cost_basis": 4999.500511975538,
       "dividends": 0.0,
-      "last_price": 239.3300018310547,
+      "last_price": 241.88999938964844,
       "missing_weeks": 0
     },
     "PHM": {
@@ -38,7 +38,7 @@
       "entry_price": 134.69000244140625,
       "cost_basis": 4999.250786675239,
       "dividends": 10.011502254785295,
-      "last_price": 113.95999908447266,
+      "last_price": 113.93000030517578,
       "missing_weeks": 0
     },
     "D": {
@@ -47,7 +47,7 @@
       "entry_price": 69.5,
       "cost_basis": 4966.495749633182,
       "dividends": 0.0,
-      "last_price": 65.37999725341797,
+      "last_price": 66.9800033569336,
       "missing_weeks": 0
     },
     "TDG": {
@@ -56,7 +56,7 @@
       "entry_price": 1284.18994140625,
       "cost_basis": 4928.209515283925,
       "dividends": 0.0,
-      "last_price": 1268.5,
+      "last_price": 1298.2900390625,
       "missing_weeks": 0
     },
     "TKO": {
@@ -65,37 +65,46 @@
       "entry_price": 215.57000732421875,
       "cost_basis": 4927.963350972472,
       "dividends": 18.269852552382297,
-      "last_price": 212.8800048828125,
+      "last_price": 227.0500030517578,
+      "missing_weeks": 0
+    },
+    "CSCO": {
+      "shares": 37.345615092614764,
+      "entry_date": "2026-12-21",
+      "entry_price": 130.42999267578125,
+      "cost_basis": 4875.859291305292,
+      "dividends": 0.0,
+      "last_price": 133.22999572753906,
+      "missing_weeks": 0
+    },
+    "FTNT": {
+      "shares": 25.167906927173004,
+      "entry_date": "2026-12-21",
+      "entry_price": 193.52999877929688,
+      "cost_basis": 4875.615741890141,
+      "dividends": 0.0,
+      "last_price": 202.13999938964844,
+      "missing_weeks": 0
+    },
+    "FFIV": {
+      "shares": 10.674370377767156,
+      "entry_date": "2026-12-21",
+      "entry_price": 456.2799987792969,
+      "cost_basis": 4875.372204640297,
+      "dividends": 0.0,
+      "last_price": 450.1000061035156,
       "missing_weeks": 0
     }
   },
   "orders": [
     {
-      "ticker": "CSCO",
+      "ticker": "RTX",
       "side": "BUY",
-      "signal_week": "2026-12-14",
-      "num_trades": 7,
-      "profit_factor": 5.3860716651949,
-      "win_rate": 71.42857142857143,
-      "avg_return": 12.513897306084946
-    },
-    {
-      "ticker": "FTNT",
-      "side": "BUY",
-      "signal_week": "2026-12-14",
-      "num_trades": 6,
-      "profit_factor": 4.510481513436948,
-      "win_rate": 66.66666666666666,
-      "avg_return": 20.454598365576977
-    },
-    {
-      "ticker": "FFIV",
-      "side": "BUY",
-      "signal_week": "2026-12-14",
-      "num_trades": 7,
-      "profit_factor": 3.5276699949021353,
-      "win_rate": 71.42857142857143,
-      "avg_return": 8.545717202125989
+      "signal_week": "2026-12-21",
+      "num_trades": 8,
+      "profit_factor": 3.0618158233589865,
+      "win_rate": 25.0,
+      "avg_return": 11.489064103896935
     }
   ],
   "trades": [
@@ -147,6 +156,27 @@
       "side": "BUY",
       "price": 215.57000732421875,
       "shares": 22.83731569047787
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CSCO",
+      "side": "BUY",
+      "price": 130.42999267578125,
+      "shares": 37.345615092614764
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "FTNT",
+      "side": "BUY",
+      "price": 193.52999877929688,
+      "shares": 25.167906927173004
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "FFIV",
+      "side": "BUY",
+      "price": 456.2799987792969,
+      "shares": 10.674370377767156
     }
   ],
   "history": [
@@ -169,6 +199,11 @@
       "date": "2026-12-18",
       "equity": 97489.46299064631,
       "benchmark": 100150.61374924109
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 98656.64216599216,
+      "benchmark": 101942.37171501906
     }
   ]
 }
